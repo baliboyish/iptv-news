@@ -27,6 +27,7 @@ Semua file `.m3u` di repo ini **sudah menyertakan link EPG otomatis** di baris `
 | **`news.m3u`** | Semua 46 stream terverifikasi (lengkap dengan backup) | `https://raw.githubusercontent.com/baliboyish/iptv-news/main/news.m3u` | `https://baliboyish.github.io/iptv-news/news.m3u` |
 | **`id.m3u`** | 23 stream khusus **Indonesia National News** | `https://raw.githubusercontent.com/baliboyish/iptv-news/main/id.m3u` | `https://baliboyish.github.io/iptv-news/id.m3u` |
 | **`us.m3u`** | 23 stream khusus **US News** | `https://raw.githubusercontent.com/baliboyish/iptv-news/main/us.m3u` | `https://baliboyish.github.io/iptv-news/us.m3u` |
+| **`nasional.m3u`** | 9 channel **Nasional TV (Entertainment)** terverifikasi | `https://raw.githubusercontent.com/baliboyish/iptv-news/main/nasional.m3u` | `https://baliboyish.github.io/iptv-news/nasional.m3u` |
 
 ---
 

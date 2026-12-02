@@ -33,7 +33,17 @@ const CHANNEL_MAP = [
   { id: 'TVRI.id', displayName: 'TVRI Nasional', candidates: [['ID1', 'TVRI.id'], ['DHANY', '17']] },
   { id: 'CNBCIndonesia.id', displayName: 'CNBC Indonesia', candidates: [['ID1', 'CNBC.id'], ['DHANY', 'CNBCIndonesia.id@SD']] },
   { id: 'GarudaTV.id', displayName: 'Garuda TV', candidates: [['ID1', 'Garuda.TV.id'], ['DHANY', 'GarudaTV.id']] },
-  { id: 'NusantaraTV.id', displayName: 'Nusantara TV', candidates: [['ID1', 'Nusantara.TV.id'], ['DHANY', 'NusantaraTV.id'], ['DHANY', '30']] }
+  { id: 'NusantaraTV.id', displayName: 'Nusantara TV', candidates: [['ID1', 'Nusantara.TV.id'], ['DHANY', 'NusantaraTV.id'], ['DHANY', '30']] },
+
+  { id: 'SCTV.id', displayName: 'SCTV', candidates: [['ID1', 'SCTV.id'], ['DHANY', 'SCTV.id']] },
+  { id: 'TransTV.id', displayName: 'Trans TV', candidates: [['ID1', 'Trans.TV.id'], ['DHANY', 'TransTV.id']] },
+  { id: 'Trans7.id', displayName: 'Trans7', candidates: [['ID1', 'Trans7.id'], ['DHANY', 'Trans7.id']] },
+  { id: 'MNCTV.id', displayName: 'MNCTV', candidates: [['ID1', 'MNCTV.id'], ['DHANY', 'MNCTV.id']] },
+  { id: 'GTV.id', displayName: 'GTV (Global TV)', candidates: [['ID1', 'GTV.id'], ['DHANY', 'GTV.id']] },
+  { id: 'Indosiar.id', displayName: 'Indosiar', candidates: [['ID1', 'Indosiar.id'], ['DHANY', 'Indosiar.id']] },
+  { id: 'NET.id', displayName: 'MDTV / NET.', candidates: [['ID1', 'NET.id'], ['DHANY', 'NET.id']] },
+  { id: 'RTV.id', displayName: 'RTV', candidates: [['ID1', 'RTV.id'], ['DHANY', 'RTV.id']] },
+  { id: 'Moji.id', displayName: 'Moji', candidates: [['ID1', 'Moji.id'], ['DHANY', 'Moji.id']] }
 ];
 
 function escapeXml(str = '') {
