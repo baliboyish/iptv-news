@@ -49,3 +49,7 @@ https://p13.usnlive.com/stream/cnn.m3u8
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 #EXTINF:-1 tvg-id="FoxBusiness.us" group-title="US News",Fox Business Network (Preview - Kadang Macet)
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNY.us" group-title="US News",CBS News New York
+https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNY.us" group-title="US News",CBS News New York (Backup)
+https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8

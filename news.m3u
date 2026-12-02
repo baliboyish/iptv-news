@@ -49,6 +49,10 @@ https://p13.usnlive.com/stream/cnn.m3u8
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 #EXTINF:-1 tvg-id="FoxBusiness.us" group-title="US News",Fox Business Network (Preview - Kadang Macet)
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNY.us" group-title="US News",CBS News New York
+https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNY.us" group-title="US News",CBS News New York (Backup)
+https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8
 #EXTINF:-1 tvg-id="TVRI.id" tvg-logo="https://astatv.karaa.web.id/api/lg?t=hlWXenroWt7-wEs3iR0hN7UDcuvb4zmmFOXbH2RT6pQSq1QU043ka59DIBo-Ud6CGeOHWnPvYYT_8svB7qUP0r1iFAgSXCYpnXeOHYvIL-nks2KL8FMEAZcIVhC0oqGkOtj5L9yVlx0VCK85GXSdIglR71i4bh6uciaqsnAect-EDU9wSTl5FSzHQC5kfAP7SHKgq4XzfSGDvP6oktkl0qR4_L_Sr_DPfg" group-title="Indonesia National News",TVRI Nasional (Backup)
 https://astatv.karaa.web.id/api/s/17.m3u8
 #EXTINF:-1 tvg-id="BeritaSatu.id" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Indonesia National News",BeritaSatu (DensTV)

@@ -21,6 +21,8 @@ https://tvsen6.aynaott.com/foxnews/index.m3u8
 https://tvsen6.aynaott.com/foxbusiness/index.m3u8
 #EXTINF:-1 tvg-id="CNNHeadlines.us" group-title="US News",CNN Headlines
 https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNY.us" group-title="US News",CBS News New York
+https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
 #EXTINF:-1 tvg-id="TVRI.id" tvg-logo="https://astatv.karaa.web.id/api/lg?t=hlWXenroWt7-wEs3iR0hN7UDcuvb4zmmFOXbH2RT6pQSq1QU043ka59DIBo-Ud6CGeOHWnPvYYT_8svB7qUP0r1iFAgSXCYpnXeOHYvIL-nks2KL8FMEAZcIVhC0oqGkOtj5L9yVlx0VCK85GXSdIglR71i4bh6uciaqsnAect-EDU9wSTl5FSzHQC5kfAP7SHKgq4XzfSGDvP6oktkl0qR4_L_Sr_DPfg" group-title="Indonesia National News",TVRI Nasional
 https://astatv.karaa.web.id/api/s/17.m3u8
 #EXTINF:-1 tvg-id="BeritaSatu.id" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Indonesia National News",BeritaSatu (DensTV)

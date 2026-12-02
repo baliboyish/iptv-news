@@ -21,6 +21,7 @@ const CHANNEL_MAP = [
   { id: 'FoxBusiness.us', displayName: 'Fox Business Network', candidates: [['US2', 'Fox.Business.HD.us2']] },
   { id: 'ABCNewsLive.us', displayName: 'ABC News Live', candidates: [['US2', 'ABC.News.Live.us2'], ['DHANY', 'abc.news']] },
   { id: 'CBSNews.us', displayName: 'CBS News 24/7', candidates: [['PLEX1', 'plex.tv.CBS.News.24/7.plex'], ['US2', 'CBS.News.National.Stream.us2']] },
+  { id: 'CBSNewsNY.us', displayName: 'CBS News New York', candidates: [['PLEX1', 'plex.tv.CBS.News.New.York.plex'], ['US2', 'CBS.News.National.Stream.us2']] },
 
   { id: 'MetroTV.id', displayName: 'Metro TV', candidates: [['ID1', 'Metro.TV.id'], ['DHANY', 'MetroTV.id']] },
   { id: 'tvOne.id', displayName: 'tvOne', candidates: [['ID1', 'TVOne.id'], ['ID1', 'tvOne.id'], ['DHANY', 'tvOne.id']] },
