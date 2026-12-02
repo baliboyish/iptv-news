@@ -4,9 +4,22 @@ Playlist IPTV terverifikasi untuk channel berita **US / International** dan **Be
 
 ---
 
-## Link Import Langsung (Direct M3U URLs)
+## Single EPG URL (Gabungan US + Indonesia)
 
-Gunakan URL **`raw.githubusercontent.com`** (langsung aktif) atau URL pendek **GitHub Pages** (`baliboyish.github.io`):
+Semua file `.m3u` di repo ini **sudah menyertakan link EPG otomatis** di baris `#EXTM3U` (`url-tvg` & `x-tvg-url`) dan seluruh `tvg-id` sudah disinkronkan. Jika aplikasi IPTV meminta URL EPG terpisah, cukup tempel **1 link ini**:
+
+- **EPG XML (Kompatibel semua player):**
+  `https://raw.githubusercontent.com/baliboyish/iptv-news/main/epg.xml`
+- **EPG Gzip (Lebih ringan/cepat):**
+  `https://raw.githubusercontent.com/baliboyish/iptv-news/main/epg.xml.gz`
+- **GitHub Pages Mirror:**
+  `https://baliboyish.github.io/iptv-news/epg.xml`
+
+> Jadwal EPG di-update otomatis setiap **12 jam** melalui GitHub Actions (`scripts/build-epg.mjs`).
+
+---
+
+## Link Import Langsung (Direct M3U URLs)
 
 | File | Isi Playlist | Raw GitHub URL | Short GitHub Pages URL |
 | :--- | :--- | :--- | :--- |
@@ -20,26 +33,26 @@ Gunakan URL **`raw.githubusercontent.com`** (langsung aktif) atau URL pendek **G
 ## Daftar Channel Utama (`main.m3u`)
 
 ### US News
-- CNN (US)
-- CNN International (Europe)
-- MSNBC / MS NOW
-- NBC News NOW
-- Fox News Channel
-- LiveNOW from FOX
-- Fox Business Network
-- ABC News Live
-- CBS News 24/7
+- CNN (US) (`CNN.us`)
+- CNN International (Europe) (`CNNIntl.us`)
+- MSNBC / MS NOW (`MSNBC.us`)
+- NBC News NOW (`NBCNewsNOW.us`)
+- Fox News Channel (`FoxNews.us`)
+- LiveNOW from FOX (`LiveNOWFox.us`)
+- Fox Business Network (`FoxBusiness.us`)
+- ABC News Live (`ABCNewsLive.us`)
+- CBS News 24/7 (`CBSNews.us`)
 
 ### Indonesia National News
-- Metro TV
-- tvOne
-- iNews
-- Kompas TV
-- CNN Indonesia
-- BTV (BeritaSatu) & BeritaSatu (DensTV)
-- TVRI World & TVRI Nasional
-- CNBC Indonesia
-- Garuda TV
-- Nusantara TV
+- Metro TV (`MetroTV.id`)
+- tvOne (`tvOne.id`)
+- iNews (`iNews.id`)
+- Kompas TV (`KompasTV.id`)
+- CNN Indonesia (`CNNIndonesia.id`)
+- BTV (`BTV.id`) & BeritaSatu (`BeritaSatu.id`)
+- TVRI World (`TVRIWorld.id`) & TVRI Nasional (`TVRI.id`)
+- CNBC Indonesia (`CNBCIndonesia.id`)
+- Garuda TV (`GarudaTV.id`)
+- Nusantara TV (`NusantaraTV.id`)
 
 > **Catatan Player:** Beberapa channel (`tvOne`, `CNN Indonesia`, `CNBC Indonesia`, serta backup `p13/p14.usnlive.com`) menyertakan tag `#EXTVLCOPT:http-user-agent` dan `#EXTVLCOPT:http-referrer` di dalam M3U agar tidak terkena HTTP 403. Gunakan player yang mendukung `#EXTVLCOPT` (seperti Nuvio IPTV, TiviMate, OTT Navigator, atau VLC).
