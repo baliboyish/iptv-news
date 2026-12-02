@@ -27,3 +27,10 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 https://astatv.karaa.web.id/api/s/871.m3u8
 #EXTINF:-1 tvg-id="RTV.id" tvg-logo="https://astatv.karaa.web.id/api/lg?t=_IKDZqZdNNDJG8xIO5u14oKTpcLSEhEk_BD2BxhnxfSCmoEfTFVlC2uBHaijaEhrIjrDn16juitqohTbTMtOq9CmCCKwJgUwOK7Dtcmagi4lSioaiY87dGo2j9C3SKdoxEoXiJRQXOQuyHY3ZTo90X4l2oj4p6CKu-C4K49yPkauiF7JusyTyNTUWJxiQv6O5XGgrz55gZzSTuUcK8svk_im9rWyn2GXdA" group-title="Nasional TV",RTV
 https://astatv.karaa.web.id/api/s/21.m3u8
+#EXTINF:-1 tvg-id="RCTI.id" group-title="Nasional TV",RCTI
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/rcti.m3u8
+#EXTINF:-1 tvg-id="ANTV.id" group-title="Nasional TV",ANTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+http://103.58.160.157:8278/720-ANTV/playlist.m3u8

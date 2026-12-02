@@ -44,7 +44,9 @@ const CHANNEL_MAP = [
   { id: 'Indosiar.id', displayName: 'Indosiar', candidates: [['ID1', 'Indosiar.id'], ['DHANY', 'Indosiar.id']] },
   { id: 'NET.id', displayName: 'MDTV / NET.', candidates: [['ID1', 'NET.id'], ['DHANY', 'NET.id']] },
   { id: 'RTV.id', displayName: 'RTV', candidates: [['ID1', 'RTV.id'], ['DHANY', 'RTV.id']] },
-  { id: 'Moji.id', displayName: 'Moji', candidates: [['ID1', 'Moji.id'], ['DHANY', 'Moji.id']] }
+  { id: 'Moji.id', displayName: 'Moji', candidates: [['ID1', 'Moji.id'], ['DHANY', 'Moji.id']] },
+  { id: 'RCTI.id', displayName: 'RCTI', candidates: [['ID1', 'RCTI.id'], ['DHANY', 'RCTI.id']] },
+  { id: 'ANTV.id', displayName: 'ANTV', candidates: [['ID1', 'ANTV.id'], ['DHANY', 'ANTV.id']] }
 ];
 
 function escapeXml(str = '') {
