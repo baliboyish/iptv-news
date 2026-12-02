@@ -1,51 +1,51 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/baliboyish/iptv-news/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/baliboyish/iptv-news/main/epg.xml"
-#EXTINF:-1 tvg-id="CNN.us" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="US News",CNN (US)
-https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1 tvg-id="CNN.us" tvg-logo="https://astatv.karaa.web.id/api/lg?t=wh7gqUkLn9R0tQyEDUrBlZQXBECN0QpzYkIgnKzB7gOHcPZkRMM9boQP8_RWXF_qs0t6S1GBSIjLDYiWSoKP0q6DZsjpzR3iTbLKYT6C5-LSH8f3iJhy3_YTB6y5eP8PuoQZTpjEEHeEgAB5Qqnb8gsYKtVUCNHx7tv6Kj7o9rUN0ogytjrWwBb217gqMZaUy0HKazpBKiCZX1D5_LtrEX2_k7uxIEvOhg" group-title="US News",CNN (Backup 1)
-https://astatv.karaa.web.id/api/s/26.m3u8
-#EXTINF:-1 tvg-id="CNN.us" group-title="US News",CNN (Backup 2 - Headers)
-#EXTVLCOPT:http-referrer=https://usnewson.com
-https://p13.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="CNNIntl.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="US News",CNN International (Europe)
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 tvg-id="CNNIntl.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="US News",CNN International (North America)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="US News",NBC News NOW (MS News alt)
+https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="CNNOriginals.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="US News",CNN Originals
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNHeadlines.us" group-title="US News",CNN Headlines (Pluto)
-https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="US News",NBC News NOW (Backup)
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:-1 tvg-id="LiveNOWFox.us" tvg-logo="https://i.imgur.com/1JnyzHv.png" group-title="US News",LiveNOW from FOX (1080p)
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="US News",ABC News Live (1080p Feed 3)
+https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="US News",ABC News Live
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="CNN.us" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="US News",CNN (US)
+https://tvsen6.aynaott.com/cnn/index.m3u8
+#EXTINF:-1 tvg-id="CBSNews.us" group-title="US News",CBS News 24/7
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-id="LiveNOWFox.us" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" group-title="US News",LiveNOW from FOX
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MSNBC.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png" group-title="US News",MSNBC / MS NOW
 https://tvsen6.aynaott.com/msnbc/index.m3u8
+#EXTINF:-1 tvg-id="FoxNews.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="US News",Fox News Channel
+https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-id="FoxBusiness.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" group-title="US News",Fox Business Network
+https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+#EXTINF:-1 tvg-id="FoxNews.us" tvg-logo="https://astatv.karaa.web.id/api/lg?t=EY6MmSPs9gFlxPIpvhenR_9M76np4ShGQV8bzEcqVOc3OFU_s3Sn4HrRFApgzCup3XqIez3DmIJKyabI33F6FkSSonCsxZfWbwLCttmoDrA8R2yxfKXjfYeCmPPGOrOkG7HQgn5UU9F0K68D5SwFcsZH_WivxAza4aJdQjVXSx-D838YfkcuoogdUZo_xN4JqOmVGP-1lDrcUy7v66VsbYDjCY5MMWnImQ" group-title="US News",Fox News Channel (Backup 1)
+https://astatv.karaa.web.id/api/s/703.m3u8
+#EXTINF:-1 tvg-id="CNN.us" tvg-logo="https://astatv.karaa.web.id/api/lg?t=wh7gqUkLn9R0tQyEDUrBlZQXBECN0QpzYkIgnKzB7gOHcPZkRMM9boQP8_RWXF_qs0t6S1GBSIjLDYiWSoKP0q6DZsjpzR3iTbLKYT6C5-LSH8f3iJhy3_YTB6y5eP8PuoQZTpjEEHeEgAB5Qqnb8gsYKtVUCNHx7tv6Kj7o9rUN0ogytjrWwBb217gqMZaUy0HKazpBKiCZX1D5_LtrEX2_k7uxIEvOhg" group-title="US News",CNN (Backup 1)
+https://astatv.karaa.web.id/api/s/26.m3u8
 #EXTINF:-1 tvg-id="MSNBC.us" group-title="US News",MSNBC / MS NOW (Backup - Headers)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTVLCOPT:http-referrer=https://usnewson.com/
 https://p13.usnlive.com/stream/msnbc.m3u8
-#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="US News",NBC News NOW (MS News alt)
-https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="US News",NBC News NOW (Backup)
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
-#EXTINF:-1 tvg-id="FoxNews.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="US News",Fox News Channel
-https://tvsen6.aynaott.com/foxnews/index.m3u8
-#EXTINF:-1 tvg-id="FoxNews.us" tvg-logo="https://astatv.karaa.web.id/api/lg?t=EY6MmSPs9gFlxPIpvhenR_9M76np4ShGQV8bzEcqVOc3OFU_s3Sn4HrRFApgzCup3XqIez3DmIJKyabI33F6FkSSonCsxZfWbwLCttmoDrA8R2yxfKXjfYeCmPPGOrOkG7HQgn5UU9F0K68D5SwFcsZH_WivxAza4aJdQjVXSx-D838YfkcuoogdUZo_xN4JqOmVGP-1lDrcUy7v66VsbYDjCY5MMWnImQ" group-title="US News",Fox News Channel (Backup 1)
-https://astatv.karaa.web.id/api/s/703.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="US News",ABC News Live (Pluto)
+https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlines.us" group-title="US News",CNN Headlines (Pluto)
+https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
 #EXTINF:-1 tvg-id="FoxNews.us" group-title="US News",Fox News Channel (Backup 2 - Headers)
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
-#EXTINF:-1 tvg-id="LiveNOWFox.us" tvg-logo="https://graph.facebook.com/livenowfox/picture?width=200&height=200" group-title="US News",LiveNOW from FOX
-https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="LiveNOWFox.us" tvg-logo="https://i.imgur.com/1JnyzHv.png" group-title="US News",LiveNOW from FOX (1080p)
-https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="FoxBusiness.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" group-title="US News",Fox Business Network
-https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-#EXTINF:-1 tvg-id="FoxBusiness.us" group-title="US News",Fox Business Network (Preview - Kadang Macet)
-https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="US News",ABC News Live
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="US News",ABC News Live (1080p Feed 3)
-https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="US News",ABC News Live (Pluto)
-https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
+#EXTINF:-1 tvg-id="CNN.us" group-title="US News",CNN (Backup 2 - Headers)
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p13.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="US News",ABC News Live 1 (Kadang Buffering)
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
-#EXTINF:-1 tvg-id="CBSNews.us" group-title="US News",CBS News 24/7
-https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-id="FoxBusiness.us" group-title="US News",Fox Business Network (Preview - Kadang Macet)
+https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
