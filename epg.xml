@@ -9712,101 +9712,62 @@
     <icon src="https://metadata-static.plex.tv/c/gracenote/ce67023b14e0ec2258df9b341ddc7bec.jpg" />
     <episode-num system="onscreen">S26 E51</episode-num>
   </programme>
-  <programme start="20261215190000 +0700" stop="20261215200000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
-  </programme>
-  <programme start="20261215200000 +0700" stop="20261215210000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
-  </programme>
-  <programme start="20261215210000 +0700" stop="20261215220000 +0700" channel="FoxNews.us">
-    <title>America's Newsroom</title>
-    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
-  </programme>
-  <programme start="20261215220000 +0700" stop="20261215230000 +0700" channel="FoxNews.us">
-    <title>America's Newsroom</title>
-    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216000000 +0700" channel="FoxNews.us">
-    <title>The Faulkner Focus</title>
-    <desc>Harris Faulkner anchors this new weekday series which provides insight and perspective into the latest political stories.</desc>
-  </programme>
   <programme start="20261216000000 +0700" stop="20261216010000 +0700" channel="FoxNews.us">
-    <title>Outnumbered</title>
-    <desc>A news show featuring the top headlines of the day, from pop culture to politics, with a panel of four women vs. one man.</desc>
+    <title lang="id">Outnumbered</title>
   </programme>
   <programme start="20261216010000 +0700" stop="20261216020000 +0700" channel="FoxNews.us">
-    <title>America Reports</title>
-    <desc>Took over the 1pm-3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co-anchor of America's Newsroom (2007) from 9am-11am ET.</desc>
+    <title lang="id">America Reports</title>
   </programme>
   <programme start="20261216020000 +0700" stop="20261216030000 +0700" channel="FoxNews.us">
-    <title>America Reports</title>
-    <desc>Took over the 1pm-3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co-anchor of America's Newsroom (2007) from 9am-11am ET.</desc>
+    <title lang="id">America Reports</title>
   </programme>
   <programme start="20261216030000 +0700" stop="20261216040000 +0700" channel="FoxNews.us">
-    <title>The Story</title>
-    <desc>Martha MacCallum brings you the Story of our times, with her tough but fair interviews and straightforward analysis. The Story captures the voices you want to hear from in these consequential times, and the people at the center of every breaking and history-shaping moment.</desc>
+    <title lang="id">The Story</title>
   </programme>
   <programme start="20261216040000 +0700" stop="20261216050000 +0700" channel="FoxNews.us">
-    <title>The Will Cain Show</title>
-    <desc>Join Will Cain as he tackles the latest headlines from his unique perspective along with thought-provoking long-form interviews with leading figures.</desc>
+    <title lang="id">The Will Cain Show</title>
   </programme>
   <programme start="20261216050000 +0700" stop="20261216060000 +0700" channel="FoxNews.us">
-    <title>The Five</title>
-    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
+    <title lang="id">The Five</title>
   </programme>
   <programme start="20261216060000 +0700" stop="20261216070000 +0700" channel="FoxNews.us">
-    <title>Special Report With Bret Baier</title>
-    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
+    <title lang="id">Special Report With Bret Baier</title>
   </programme>
   <programme start="20261216070000 +0700" stop="20261216080000 +0700" channel="FoxNews.us">
-    <title>The Ingraham Angle</title>
-    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
+    <title lang="id">The Ingraham Angle</title>
   </programme>
   <programme start="20261216080000 +0700" stop="20261216090000 +0700" channel="FoxNews.us">
-    <title>Jesse Watters Primetime</title>
-    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
+    <title lang="id">Jesse Watters Primetime</title>
   </programme>
   <programme start="20261216090000 +0700" stop="20261216100000 +0700" channel="FoxNews.us">
-    <title>Hannity</title>
-    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
+    <title lang="id">Hannity</title>
   </programme>
   <programme start="20261216100000 +0700" stop="20261216110000 +0700" channel="FoxNews.us">
-    <title>Gutfeld!</title>
-    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
+    <title lang="id">Gutfeld!</title>
   </programme>
   <programme start="20261216110000 +0700" stop="20261216120000 +0700" channel="FoxNews.us">
-    <title>Fox News At Night</title>
-    <desc>Fox News debuts its first late night weekday show. Shannon Bream moves from the afternoon to anchor the nightly series.</desc>
+    <title lang="id">Fox News At Night</title>
   </programme>
   <programme start="20261216120000 +0700" stop="20261216130000 +0700" channel="FoxNews.us">
-    <title>The Five</title>
-    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
+    <title lang="id">The Five</title>
   </programme>
   <programme start="20261216130000 +0700" stop="20261216140000 +0700" channel="FoxNews.us">
-    <title>Jesse Watters Primetime</title>
-    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
+    <title lang="id">Jesse Watters Primetime</title>
   </programme>
   <programme start="20261216140000 +0700" stop="20261216150000 +0700" channel="FoxNews.us">
-    <title>Hannity</title>
-    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
+    <title lang="id">Hannity</title>
   </programme>
   <programme start="20261216150000 +0700" stop="20261216160000 +0700" channel="FoxNews.us">
-    <title>Gutfeld!</title>
-    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
+    <title lang="id">Gutfeld!</title>
   </programme>
   <programme start="20261216160000 +0700" stop="20261216170000 +0700" channel="FoxNews.us">
-    <title>The Ingraham Angle</title>
-    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
+    <title lang="id">The Ingraham Angle</title>
   </programme>
   <programme start="20261216170000 +0700" stop="20261216180000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends First (L)</title>
-    <desc>Watch your favorite hosts report on the day's headlines and latest news in health, legal issues, politics and lifestyle.</desc>
+    <title lang="id">Fox &amp; Friends First</title>
   </programme>
   <programme start="20261216180000 +0700" stop="20261216190000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
+    <title lang="id">Fox &amp; Friends</title>
   </programme>
   <programme start="20261216190000 +0700" stop="20261216200000 +0700" channel="FoxNews.us">
     <title>Fox And Friends</title>
@@ -9893,76 +9854,100 @@
     <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
   </programme>
   <programme start="20261217160000 +0700" stop="20261217170000 +0700" channel="FoxNews.us">
-    <title lang="id">The Ingraham Angle</title>
+    <title>The Ingraham Angle</title>
+    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
   </programme>
   <programme start="20261217170000 +0700" stop="20261217180000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends First</title>
+    <title>Fox And Friends First (L)</title>
+    <desc>Watch your favorite hosts report on the day's headlines and latest news in health, legal issues, politics and lifestyle.</desc>
   </programme>
   <programme start="20261217180000 +0700" stop="20261217190000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
+    <title>Fox And Friends</title>
+    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
   </programme>
   <programme start="20261217190000 +0700" stop="20261217200000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
+    <title>Fox And Friends</title>
+    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
   </programme>
   <programme start="20261217200000 +0700" stop="20261217210000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
+    <title>Fox And Friends</title>
+    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
   </programme>
   <programme start="20261217210000 +0700" stop="20261217220000 +0700" channel="FoxNews.us">
-    <title lang="id">America's Newsroom</title>
+    <title>America's Newsroom</title>
+    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
   </programme>
   <programme start="20261217220000 +0700" stop="20261217230000 +0700" channel="FoxNews.us">
-    <title lang="id">America's Newsroom</title>
+    <title>America's Newsroom</title>
+    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
   </programme>
   <programme start="20261217230000 +0700" stop="20261218000000 +0700" channel="FoxNews.us">
-    <title lang="id">The Faulkner Focus</title>
+    <title>The Faulkner Focus</title>
+    <desc>Harris Faulkner anchors this new weekday series which provides insight and perspective into the latest political stories.</desc>
   </programme>
   <programme start="20261218000000 +0700" stop="20261218010000 +0700" channel="FoxNews.us">
-    <title lang="id">Outnumbered</title>
+    <title>Outnumbered</title>
+    <desc>A news show featuring the top headlines of the day, from pop culture to politics, with a panel of four women vs. one man.</desc>
   </programme>
   <programme start="20261218010000 +0700" stop="20261218020000 +0700" channel="FoxNews.us">
-    <title lang="id">America Reports</title>
+    <title>America Reports</title>
+    <desc>Took over the 1pm-3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co-anchor of America's Newsroom (2007) from 9am-11am ET.</desc>
   </programme>
   <programme start="20261218020000 +0700" stop="20261218030000 +0700" channel="FoxNews.us">
-    <title lang="id">America Reports</title>
+    <title>America Reports</title>
+    <desc>Took over the 1pm-3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co-anchor of America's Newsroom (2007) from 9am-11am ET.</desc>
   </programme>
   <programme start="20261218030000 +0700" stop="20261218040000 +0700" channel="FoxNews.us">
-    <title lang="id">The Story</title>
+    <title>The Story</title>
+    <desc>Martha MacCallum brings you the Story of our times, with her tough but fair interviews and straightforward analysis. The Story captures the voices you want to hear from in these consequential times, and the people at the center of every breaking and history-shaping moment.</desc>
   </programme>
   <programme start="20261218040000 +0700" stop="20261218050000 +0700" channel="FoxNews.us">
-    <title lang="id">The Will Cain Show</title>
+    <title>The Will Cain Show</title>
+    <desc>Join Will Cain as he tackles the latest headlines from his unique perspective along with thought-provoking long-form interviews with leading figures.</desc>
   </programme>
   <programme start="20261218050000 +0700" stop="20261218060000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five</title>
+    <title>The Five</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20261218060000 +0700" stop="20261218070000 +0700" channel="FoxNews.us">
-    <title lang="id">Special Report With Bret Baier</title>
+    <title>Special Report With Bret Baier</title>
+    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
   </programme>
   <programme start="20261218070000 +0700" stop="20261218080000 +0700" channel="FoxNews.us">
-    <title lang="id">The Ingraham Angle</title>
+    <title>The Ingraham Angle</title>
+    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
   </programme>
   <programme start="20261218080000 +0700" stop="20261218090000 +0700" channel="FoxNews.us">
-    <title lang="id">Jesse Watters Primetime</title>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
   </programme>
   <programme start="20261218090000 +0700" stop="20261218100000 +0700" channel="FoxNews.us">
-    <title lang="id">Hannity</title>
+    <title>Hannity</title>
+    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
   </programme>
   <programme start="20261218100000 +0700" stop="20261218110000 +0700" channel="FoxNews.us">
-    <title lang="id">Gutfeld!</title>
+    <title>Gutfeld!</title>
+    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
   </programme>
   <programme start="20261218110000 +0700" stop="20261218120000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News At Night</title>
+    <title>Fox News At Night</title>
+    <desc>Fox News debuts its first late night weekday show. Shannon Bream moves from the afternoon to anchor the nightly series.</desc>
   </programme>
   <programme start="20261218120000 +0700" stop="20261218130000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five</title>
+    <title>The Five</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20261218130000 +0700" stop="20261218140000 +0700" channel="FoxNews.us">
-    <title lang="id">Jesse Watters Primetime</title>
+    <title>Jesse Watters Primetime</title>
+    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
   </programme>
   <programme start="20261218140000 +0700" stop="20261218150000 +0700" channel="FoxNews.us">
-    <title lang="id">Hannity</title>
+    <title>Hannity</title>
+    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
   </programme>
   <programme start="20261218150000 +0700" stop="20261218160000 +0700" channel="FoxNews.us">
-    <title lang="id">Gutfeld!</title>
+    <title>Gutfeld!</title>
+    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
   </programme>
   <programme start="20261218160000 +0700" stop="20261218170000 +0700" channel="FoxNews.us">
     <title lang="id">The Ingraham Angle</title>
@@ -16725,69 +16710,6 @@
   <programme start="20261219163000 +0700" stop="20261219170000 +0700" channel="MetroTV.id">
     <title lang="id">Metro TV</title>
   </programme>
-  <programme start="20261215010000 +0700" stop="20261215023000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261215023000 +0700" stop="20261215030000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261215030000 +0700" stop="20261215033000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261215033000 +0700" stop="20261215040000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Pagi 2</title>
-  </programme>
-  <programme start="20261215040000 +0700" stop="20261215060000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Pagi</title>
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215063000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Pagi 2</title>
-  </programme>
-  <programme start="20261215063000 +0700" stop="20261215083000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261215083000 +0700" stop="20261215090000 +0700" channel="tvOne.id">
-    <title lang="id">Hidup Sehat</title>
-  </programme>
-  <programme start="20261215090000 +0700" stop="20261215093000 +0700" channel="tvOne.id">
-    <title lang="id">Inspirasi Pagi</title>
-  </programme>
-  <programme start="20261215093000 +0700" stop="20261215110000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261215110000 +0700" stop="20261215123000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Siang</title>
-  </programme>
-  <programme start="20261215123000 +0700" stop="20261215140000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Siang</title>
-  </programme>
-  <programme start="20261215140000 +0700" stop="20261215143000 +0700" channel="tvOne.id">
-    <title lang="id">Hidup Sehat Plus</title>
-  </programme>
-  <programme start="20261215143000 +0700" stop="20261215150000 +0700" channel="tvOne.id">
-    <title lang="id">Indonesia Plus</title>
-  </programme>
-  <programme start="20261215150000 +0700" stop="20261215160000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261215160000 +0700" stop="20261215180000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
-  </programme>
-  <programme start="20261215180000 +0700" stop="20261215200000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261215200000 +0700" stop="20261215213000 +0700" channel="tvOne.id">
-    <title lang="id">Catatan Demokrasi</title>
-  </programme>
-  <programme start="20261215213000 +0700" stop="20261215223000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261215223000 +0700" stop="20261215230000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Malam</title>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216000000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
   <programme start="20261216000000 +0700" stop="20261216013000 +0700" channel="tvOne.id">
     <title lang="id">Kabar Petang</title>
   </programme>
@@ -17247,90 +17169,6 @@
   <programme start="20261222230000 +0700" stop="20261223003000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215003000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261215003000 +0700" stop="20261215011500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore</title>
-  </programme>
-  <programme start="20261215011500 +0700" stop="20261215020000 +0700" channel="iNews.id">
-    <title lang="id">iNews Room</title>
-  </programme>
-  <programme start="20261215020000 +0700" stop="20261215024500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261215024500 +0700" stop="20261215033000 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261215033000 +0700" stop="20261215040000 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261215040000 +0700" stop="20261215041500 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261215041500 +0700" stop="20261215053000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261215053000 +0700" stop="20261215054000 +0700" channel="iNews.id">
-    <title lang="id">Indonesia Raya</title>
-  </programme>
-  <programme start="20261215054000 +0700" stop="20261215060000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215061500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport Pagi (L)</title>
-  </programme>
-  <programme start="20261215061500 +0700" stop="20261215063000 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261215063000 +0700" stop="20261215070000 +0700" channel="iNews.id">
-    <title lang="id">iNews Update</title>
-  </programme>
-  <programme start="20261215070000 +0700" stop="20261215071500 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261215071500 +0700" stop="20261215081500 +0700" channel="iNews.id">
-    <title lang="id">iNews Room Pagi (L)</title>
-  </programme>
-  <programme start="20261215081500 +0700" stop="20261215090000 +0700" channel="iNews.id">
-    <title lang="id">Lapor Polisi (L)</title>
-  </programme>
-  <programme start="20261215090000 +0700" stop="20261215100000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261215100000 +0700" stop="20261215110000 +0700" channel="iNews.id">
-    <title lang="id">iNews Today (L)</title>
-  </programme>
-  <programme start="20261215110000 +0700" stop="20261215130000 +0700" channel="iNews.id">
-    <title lang="id">iNews Siang (L)</title>
-  </programme>
-  <programme start="20261215130000 +0700" stop="20261215133000 +0700" channel="iNews.id">
-    <title lang="id">Pemimpin Rakyat (L)</title>
-  </programme>
-  <programme start="20261215133000 +0700" stop="20261215144500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261215144500 +0700" stop="20261215161500 +0700" channel="iNews.id">
-    <title lang="id">Realita (L)</title>
-  </programme>
-  <programme start="20261215161500 +0700" stop="20261215190000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore (L)</title>
-  </programme>
-  <programme start="20261215190000 +0700" stop="20261215210000 +0700" channel="iNews.id">
-    <title lang="id">Rakyat Bersuara (L)</title>
-  </programme>
-  <programme start="20261215210000 +0700" stop="20261215220000 +0700" channel="iNews.id">
-    <title lang="id">iNews Prime (L)</title>
-  </programme>
-  <programme start="20261215220000 +0700" stop="20261215221000 +0700" channel="iNews.id">
-    <title lang="id">Breaking Goals</title>
-  </programme>
-  <programme start="20261215221000 +0700" stop="20261215233000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261215233000 +0700" stop="20261216000000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport (L)</title>
-  </programme>
   <programme start="20261216000000 +0700" stop="20261216004500 +0700" channel="iNews.id">
     <title lang="id">Breaking News</title>
   </programme>
@@ -17385,19 +17223,19 @@
   <programme start="20261216110000 +0700" stop="20261216130000 +0700" channel="iNews.id">
     <title lang="id">iNews Siang (L)</title>
   </programme>
-  <programme start="20261216130000 +0700" stop="20261216133000 +0700" channel="iNews.id">
-    <title lang="id">Pemimpin Rakyat (L)</title>
+  <programme start="20261216130000 +0700" stop="20261216131800 +0700" channel="iNews.id">
+    <title lang="id">iNews Update: Pemkab Kudus</title>
   </programme>
-  <programme start="20261216133000 +0700" stop="20261216144500 +0700" channel="iNews.id">
+  <programme start="20261216131800 +0700" stop="20261216144500 +0700" channel="iNews.id">
     <title lang="id">Breaking News (L)</title>
   </programme>
   <programme start="20261216144500 +0700" stop="20261216160000 +0700" channel="iNews.id">
     <title lang="id">Realita (L)</title>
   </programme>
-  <programme start="20261216160000 +0700" stop="20261216183500 +0700" channel="iNews.id">
+  <programme start="20261216160000 +0700" stop="20261216182500 +0700" channel="iNews.id">
     <title lang="id">iNews Sore (L)</title>
   </programme>
-  <programme start="20261216183500 +0700" stop="20261216184000 +0700" channel="iNews.id">
+  <programme start="20261216182500 +0700" stop="20261216184000 +0700" channel="iNews.id">
     <title lang="id">iNews Terkini (L)</title>
   </programme>
   <programme start="20261216184000 +0700" stop="20261216210000 +0700" channel="iNews.id">
@@ -17484,11 +17322,12 @@
   <programme start="20261217144500 +0700" stop="20261217160000 +0700" channel="iNews.id">
     <title lang="id">Realita (L)</title>
   </programme>
-  <programme start="20261217160000 +0700" stop="20261217175500 +0700" channel="iNews.id">
+  <programme start="20261217160000 +0700" stop="20261217181500 +0700" channel="iNews.id">
     <title lang="id">iNews Sore (L)</title>
   </programme>
-  <programme start="20261217175500 +0700" stop="20261217210000 +0700" channel="iNews.id">
-    <title lang="id">Shopee Cup: PSB Vs Vs JDT (L)</title>
+  <programme start="20261217181500 +0700" stop="20261217210000 +0700" channel="iNews.id">
+    <title>Program iNews.id</title>
+    <desc>A television channel that broadcasts national and regional news, providing the latest and most up-to-date information on topics such as politics, law, finance, and technology.</desc>
   </programme>
   <programme start="20261217210000 +0700" stop="20261217210500 +0700" channel="iNews.id">
     <title lang="id">iNews Terkini (L)</title>
@@ -17562,17 +17401,19 @@
   <programme start="20261218110000 +0700" stop="20261218130000 +0700" channel="iNews.id">
     <title lang="id">iNews Siang (L)</title>
   </programme>
-  <programme start="20261218130000 +0700" stop="20261218133000 +0700" channel="iNews.id">
-    <title lang="id">Pemimpin Rakyat (L)</title>
+  <programme start="20261218130000 +0700" stop="20261218134500 +0700" channel="iNews.id">
+    <title lang="id">Pertempuran 5 Hari Semarang</title>
   </programme>
-  <programme start="20261218133000 +0700" stop="20261218144500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
+  <programme start="20261218134500 +0700" stop="20261218144500 +0700" channel="iNews.id">
+    <title>Breaking News (Inews)</title>
+    <desc>Breaking News delivers fast and accurate coverage of major events from Indonesia and around the world, featuring live reports and the latest developments as they happen.</desc>
   </programme>
   <programme start="20261218144500 +0700" stop="20261218150000 +0700" channel="iNews.id">
     <title lang="id">Breaking News (L)</title>
   </programme>
   <programme start="20261218150000 +0700" stop="20261218161500 +0700" channel="iNews.id">
-    <title lang="id">Realita (L)</title>
+    <title>Realita (L)</title>
+    <desc>A news program that looks at events from the angle of reality that really happened and reveals facts that have never been revealed.</desc>
   </programme>
   <programme start="20261218161500 +0700" stop="20261218190000 +0700" channel="iNews.id">
     <title lang="id">iNews Sore (L)</title>
@@ -17910,101 +17751,56 @@
   <programme start="20261222233000 +0700" stop="20261223000000 +0700" channel="iNews.id">
     <title lang="id">iNews Sport (L)</title>
   </programme>
-  <programme start="20261215173000 +0700" stop="20261215193000 +0700" channel="KompasTV.id">
-    <title>Sapa Indonesia Malam</title>
-    <desc>Sapa Indonesia Malam</desc>
-  </programme>
-  <programme start="20261215193000 +0700" stop="20261215203000 +0700" channel="KompasTV.id">
-    <title>Berita Utama (Live)</title>
-    <desc>A news program that presents the latest coverage of national and international events, politics, social issues, economics, and important information for Indonesian viewers.</desc>
-  </programme>
-  <programme start="20261215203000 +0700" stop="20261215213000 +0700" channel="KompasTV.id">
-    <title>Kompas Malam</title>
-    <desc>Kompas Malam</desc>
-  </programme>
-  <programme start="20261215213000 +0700" stop="20261215220000 +0700" channel="KompasTV.id">
-    <title>Laporan Khusus</title>
-    <desc>Laporan Khusus</desc>
-  </programme>
-  <programme start="20261215220000 +0700" stop="20261215230000 +0700" channel="KompasTV.id">
-    <title>B-Talk</title>
-    <desc>B-Talk</desc>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261215233000 +0700" channel="KompasTV.id">
-    <title>Berkas Kompas</title>
-    <desc>Berkas Kompas</desc>
-  </programme>
-  <programme start="20261215233000 +0700" stop="20261216000000 +0700" channel="KompasTV.id">
-    <title>Kilas Kompas</title>
-    <desc>Kilas Kompas</desc>
-  </programme>
   <programme start="20261216000000 +0700" stop="20261216003000 +0700" channel="KompasTV.id">
-    <title>Kompas Sport</title>
-    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
+    <title lang="id">Kompas Sport</title>
   </programme>
   <programme start="20261216003000 +0700" stop="20261216013000 +0700" channel="KompasTV.id">
-    <title>Berita Utama</title>
-    <desc>Berita Utama</desc>
+    <title lang="id">Berita Utama</title>
   </programme>
   <programme start="20261216013000 +0700" stop="20261216023000 +0700" channel="KompasTV.id">
-    <title>Kompas Petang</title>
-    <desc>Kompas Petang</desc>
+    <title lang="id">Kompas Petang</title>
   </programme>
   <programme start="20261216023000 +0700" stop="20261216030000 +0700" channel="KompasTV.id">
-    <title>Jurnal Merah Putih</title>
-    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
+    <title lang="id">Jurnal Merah Putih</title>
   </programme>
   <programme start="20261216030000 +0700" stop="20261216040000 +0700" channel="KompasTV.id">
-    <title>Kalam Hati</title>
-    <desc>Kalam Hati</desc>
+    <title lang="id">Kalam Hati</title>
   </programme>
   <programme start="20261216040000 +0700" stop="20261216043000 +0700" channel="KompasTV.id">
-    <title>Borgol</title>
-    <desc>Borgol</desc>
+    <title lang="id">Borgol</title>
   </programme>
   <programme start="20261216043000 +0700" stop="20261216070000 +0700" channel="KompasTV.id">
-    <title>Kompas Pagi</title>
-    <desc>Kompas Pagi</desc>
+    <title lang="id">Kompas Pagi</title>
   </programme>
   <programme start="20261216070000 +0700" stop="20261216093000 +0700" channel="KompasTV.id">
-    <title>Sapa Indonesia Pagi</title>
-    <desc>Sapa Indonesia Pagi</desc>
+    <title lang="id">Sapa Indonesia Pagi</title>
   </programme>
   <programme start="20261216093000 +0700" stop="20261216103000 +0700" channel="KompasTV.id">
-    <title>Berita Utama</title>
-    <desc>Berita Utama</desc>
+    <title lang="id">Berita Utama</title>
   </programme>
   <programme start="20261216103000 +0700" stop="20261216110000 +0700" channel="KompasTV.id">
-    <title>Borgol</title>
-    <desc>Borgol</desc>
+    <title lang="id">Borgol</title>
   </programme>
   <programme start="20261216110000 +0700" stop="20261216130000 +0700" channel="KompasTV.id">
-    <title>Kompas Siang</title>
-    <desc>Kompas Siang</desc>
+    <title lang="id">Kompas Siang</title>
   </programme>
   <programme start="20261216130000 +0700" stop="20261216140000 +0700" channel="KompasTV.id">
-    <title>Sapa Indonesia Siang</title>
-    <desc>Sapa Indonesia Siang</desc>
+    <title lang="id">Sapa Indonesia Siang</title>
   </programme>
   <programme start="20261216140000 +0700" stop="20261216143000 +0700" channel="KompasTV.id">
-    <title>Laporan Khusus</title>
-    <desc>Laporan Khusus</desc>
+    <title lang="id">Laporan Khusus</title>
   </programme>
   <programme start="20261216143000 +0700" stop="20261216150000 +0700" channel="KompasTV.id">
-    <title>Jurnal Nusantara</title>
-    <desc>Jurnal Nusantara</desc>
+    <title lang="id">Jurnal Nusantara</title>
   </programme>
   <programme start="20261216150000 +0700" stop="20261216153000 +0700" channel="KompasTV.id">
-    <title>Jurnal Merah Putih</title>
-    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
+    <title lang="id">Jurnal Merah Putih</title>
   </programme>
   <programme start="20261216153000 +0700" stop="20261216160000 +0700" channel="KompasTV.id">
-    <title>Borgol</title>
-    <desc>Borgol</desc>
+    <title lang="id">Borgol</title>
   </programme>
   <programme start="20261216160000 +0700" stop="20261216173000 +0700" channel="KompasTV.id">
-    <title>Kompas Petang</title>
-    <desc>Kompas Petang</desc>
+    <title lang="id">Kompas Petang</title>
   </programme>
   <programme start="20261216173000 +0700" stop="20261216193000 +0700" channel="KompasTV.id">
     <title>Sapa Indonesia Malam</title>
@@ -18102,76 +17898,100 @@
     <desc>Borgol</desc>
   </programme>
   <programme start="20261217160000 +0700" stop="20261217173000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Petang</title>
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
   </programme>
   <programme start="20261217173000 +0700" stop="20261217193000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Indonesia Malam</title>
+    <title>Sapa Indonesia Malam</title>
+    <desc>Sapa Indonesia Malam</desc>
   </programme>
   <programme start="20261217193000 +0700" stop="20261217203000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
+    <title>Berita Utama (Live)</title>
+    <desc>A news program that presents the latest coverage of national and international events, politics, social issues, economics, and important information for Indonesian viewers.</desc>
   </programme>
   <programme start="20261217203000 +0700" stop="20261217213000 +0700" channel="KompasTV.id">
-    <title lang="id">Rosi</title>
+    <title>Rosi</title>
+    <desc>Rosi</desc>
   </programme>
   <programme start="20261217213000 +0700" stop="20261217223000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Malam</title>
+    <title>Kompas Malam</title>
+    <desc>Kompas Malam</desc>
   </programme>
   <programme start="20261217223000 +0700" stop="20261217230000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
   </programme>
   <programme start="20261217230000 +0700" stop="20261217233000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Sport</title>
+    <title>Kompas Sport</title>
+    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
   </programme>
   <programme start="20261217233000 +0700" stop="20261218000000 +0700" channel="KompasTV.id">
-    <title lang="id">Kilas Kompas</title>
+    <title>Kilas Kompas</title>
+    <desc>Kilas Kompas</desc>
   </programme>
   <programme start="20261218000000 +0700" stop="20261218010000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
   </programme>
   <programme start="20261218010000 +0700" stop="20261218023000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Petang</title>
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
   </programme>
   <programme start="20261218023000 +0700" stop="20261218030000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Merah Putih</title>
+    <title>Jurnal Merah Putih</title>
+    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
   </programme>
   <programme start="20261218030000 +0700" stop="20261218040000 +0700" channel="KompasTV.id">
-    <title lang="id">Kalam Hati</title>
+    <title>Kalam Hati</title>
+    <desc>Kalam Hati</desc>
   </programme>
   <programme start="20261218040000 +0700" stop="20261218043000 +0700" channel="KompasTV.id">
-    <title lang="id">Borgol</title>
+    <title>Borgol</title>
+    <desc>Borgol</desc>
   </programme>
   <programme start="20261218043000 +0700" stop="20261218063000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Pagi</title>
+    <title>Kompas Pagi</title>
+    <desc>Kompas Pagi</desc>
   </programme>
   <programme start="20261218063000 +0700" stop="20261218070000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Nusantara</title>
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
   </programme>
   <programme start="20261218070000 +0700" stop="20261218093000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Indonesia Pagi</title>
+    <title>Sapa Indonesia Pagi</title>
+    <desc>Sapa Indonesia Pagi</desc>
   </programme>
   <programme start="20261218093000 +0700" stop="20261218103000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
   </programme>
   <programme start="20261218103000 +0700" stop="20261218110000 +0700" channel="KompasTV.id">
-    <title lang="id">Borgol</title>
+    <title>Borgol</title>
+    <desc>Borgol</desc>
   </programme>
   <programme start="20261218110000 +0700" stop="20261218130000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Siang</title>
+    <title>Kompas Siang</title>
+    <desc>Kompas Siang</desc>
   </programme>
   <programme start="20261218130000 +0700" stop="20261218140000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Indonesia Siang</title>
+    <title>Sapa Indonesia Siang</title>
+    <desc>Sapa Indonesia Siang</desc>
   </programme>
   <programme start="20261218140000 +0700" stop="20261218143000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Sport</title>
+    <title>Kompas Sport</title>
+    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
   </programme>
   <programme start="20261218143000 +0700" stop="20261218150000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Nusantara</title>
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
   </programme>
   <programme start="20261218150000 +0700" stop="20261218153000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Merah Putih</title>
+    <title>Jurnal Merah Putih</title>
+    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
   </programme>
   <programme start="20261218153000 +0700" stop="20261218160000 +0700" channel="KompasTV.id">
-    <title lang="id">Borgol</title>
+    <title>Borgol</title>
+    <desc>Borgol</desc>
   </programme>
   <programme start="20261218160000 +0700" stop="20261218173000 +0700" channel="KompasTV.id">
     <title lang="id">Kompas Petang</title>
@@ -18476,122 +18296,6 @@
   <programme start="20261222233000 +0700" stop="20261223000000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
-  <programme start="20261215001500 +0700" stop="20261215004500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261215004500 +0700" stop="20261215020000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Hour</title>
-    <desc>CNN Indonesia News Hour</desc>
-  </programme>
-  <programme start="20261215020000 +0700" stop="20261215031500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Newsroom</title>
-    <desc>CNN Indonesia Newsroom</desc>
-  </programme>
-  <programme start="20261215031500 +0700" stop="20261215034500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261215034500 +0700" stop="20261215041500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261215041500 +0700" stop="20261215044500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Akhir Pekan</title>
-    <desc>Redaksi Akhir Pekan</desc>
-  </programme>
-  <programme start="20261215044500 +0700" stop="20261215053000 +0700" channel="CNNIndonesia.id">
-    <title>Gapai Kemuliaan</title>
-    <desc>Gapai Kemuliaan</desc>
-  </programme>
-  <programme start="20261215053000 +0700" stop="20261215063000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Pagi</title>
-    <desc>Redaksi Pagi</desc>
-  </programme>
-  <programme start="20261215063000 +0700" stop="20261215070000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia New Day</title>
-    <desc>CNN Indonesia New Day</desc>
-  </programme>
-  <programme start="20261215070000 +0700" stop="20261215073000 +0700" channel="CNNIndonesia.id">
-    <title>Insiders - Antaraya</title>
-    <desc>Insiders - Antaraya</desc>
-  </programme>
-  <programme start="20261215073000 +0700" stop="20261215083000 +0700" channel="CNNIndonesia.id">
-    <title>Good Morning</title>
-    <desc>Good Morning</desc>
-  </programme>
-  <programme start="20261215083000 +0700" stop="20261215090000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Pagi</title>
-    <desc>Redaksi Pagi</desc>
-  </programme>
-  <programme start="20261215090000 +0700" stop="20261215093000 +0700" channel="CNNIndonesia.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261215093000 +0700" stop="20261215100000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Today</title>
-    <desc>CNN Indonesia Today</desc>
-  </programme>
-  <programme start="20261215100000 +0700" stop="20261215110000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Business</title>
-    <desc>CNN Indonesia Business</desc>
-  </programme>
-  <programme start="20261215110000 +0700" stop="20261215123000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Hour</title>
-    <desc>CNN Indonesia News Hour</desc>
-  </programme>
-  <programme start="20261215123000 +0700" stop="20261215130000 +0700" channel="CNNIndonesia.id">
-    <title>World Now</title>
-    <desc>World Now</desc>
-  </programme>
-  <programme start="20261215130000 +0700" stop="20261215133000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia New Day</title>
-    <desc>CNN Indonesia New Day</desc>
-  </programme>
-  <programme start="20261215133000 +0700" stop="20261215141500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Today</title>
-    <desc>CNN Indonesia Today</desc>
-  </programme>
-  <programme start="20261215141500 +0700" stop="20261215144500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi</title>
-    <desc>Redaksi</desc>
-  </programme>
-  <programme start="20261215144500 +0700" stop="20261215153000 +0700" channel="CNNIndonesia.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261215153000 +0700" stop="20261215160000 +0700" channel="CNNIndonesia.id">
-    <title>World Now</title>
-    <desc>World Now</desc>
-  </programme>
-  <programme start="20261215160000 +0700" stop="20261215163000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261215163000 +0700" stop="20261215181500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Newsroom</title>
-    <desc>CNN Indonesia Newsroom</desc>
-  </programme>
-  <programme start="20261215181500 +0700" stop="20261215184500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi</title>
-    <desc>Redaksi</desc>
-  </programme>
-  <programme start="20261215184500 +0700" stop="20261215190000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261215190000 +0700" stop="20261215230000 +0700" channel="CNNIndonesia.id">
-    <title>HUT Transmedia 25 Bersinar</title>
-    <desc>HUT Transmedia 25 Bersinar</desc>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261215233000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261215233000 +0700" stop="20261216004500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Newsroom</title>
-    <desc>CNN Indonesia Newsroom</desc>
-  </programme>
   <programme start="20261216004500 +0700" stop="20261216020000 +0700" channel="CNNIndonesia.id">
     <title>CNN Indonesia News Hour</title>
     <desc>CNN Indonesia News Hour</desc>
@@ -18789,6 +18493,130 @@
     <desc>Lacak Kriminal</desc>
   </programme>
   <programme start="20261217153000 +0700" stop="20261217160000 +0700" channel="CNNIndonesia.id">
+    <title>World Now</title>
+    <desc>World Now</desc>
+  </programme>
+  <programme start="20261217160000 +0700" stop="20261217163000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
+  </programme>
+  <programme start="20261217163000 +0700" stop="20261217181500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+    <desc>CNN Indonesia Newsroom</desc>
+  </programme>
+  <programme start="20261217181500 +0700" stop="20261217184500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+    <desc>Redaksi</desc>
+  </programme>
+  <programme start="20261217184500 +0700" stop="20261217190000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
+  </programme>
+  <programme start="20261217190000 +0700" stop="20261217203000 +0700" channel="CNNIndonesia.id">
+    <title>Senator Menyapa 2026</title>
+    <desc>Senator Menyapa 2026</desc>
+  </programme>
+  <programme start="20261217203000 +0700" stop="20261217213000 +0700" channel="CNNIndonesia.id">
+    <title>The Economic With Rully</title>
+    <desc>The Economic With Rully</desc>
+  </programme>
+  <programme start="20261217213000 +0700" stop="20261217220000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+    <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20261217220000 +0700" stop="20261217223000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+    <desc>Redaksi</desc>
+  </programme>
+  <programme start="20261217223000 +0700" stop="20261217230000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
+  </programme>
+  <programme start="20261217230000 +0700" stop="20261218001500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+    <desc>CNN Indonesia Newsroom</desc>
+  </programme>
+  <programme start="20261218001500 +0700" stop="20261218004500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+    <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20261218004500 +0700" stop="20261218020000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Hour</title>
+    <desc>CNN Indonesia News Hour</desc>
+  </programme>
+  <programme start="20261218020000 +0700" stop="20261218031500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+    <desc>CNN Indonesia Newsroom</desc>
+  </programme>
+  <programme start="20261218031500 +0700" stop="20261218034500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+    <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20261218034500 +0700" stop="20261218041500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
+  </programme>
+  <programme start="20261218041500 +0700" stop="20261218044500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Akhir Pekan</title>
+    <desc>Redaksi Akhir Pekan</desc>
+  </programme>
+  <programme start="20261218044500 +0700" stop="20261218053000 +0700" channel="CNNIndonesia.id">
+    <title>Gapai Kemuliaan</title>
+    <desc>Gapai Kemuliaan</desc>
+  </programme>
+  <programme start="20261218053000 +0700" stop="20261218063000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi</title>
+    <desc>Redaksi Pagi</desc>
+  </programme>
+  <programme start="20261218063000 +0700" stop="20261218073000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+    <desc>CNN Indonesia New Day</desc>
+  </programme>
+  <programme start="20261218073000 +0700" stop="20261218083000 +0700" channel="CNNIndonesia.id">
+    <title>Good Morning</title>
+    <desc>Good Morning</desc>
+  </programme>
+  <programme start="20261218083000 +0700" stop="20261218090000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi</title>
+    <desc>Redaksi Pagi</desc>
+  </programme>
+  <programme start="20261218090000 +0700" stop="20261218093000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20261218093000 +0700" stop="20261218100000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Today</title>
+    <desc>CNN Indonesia Today</desc>
+  </programme>
+  <programme start="20261218100000 +0700" stop="20261218110000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Business</title>
+    <desc>CNN Indonesia Business</desc>
+  </programme>
+  <programme start="20261218110000 +0700" stop="20261218123000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Hour</title>
+    <desc>CNN Indonesia News Hour</desc>
+  </programme>
+  <programme start="20261218123000 +0700" stop="20261218130000 +0700" channel="CNNIndonesia.id">
+    <title>World Now</title>
+    <desc>World Now</desc>
+  </programme>
+  <programme start="20261218130000 +0700" stop="20261218134500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+    <desc>CNN Indonesia New Day</desc>
+  </programme>
+  <programme start="20261218134500 +0700" stop="20261218141500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Today</title>
+    <desc>CNN Indonesia Today</desc>
+  </programme>
+  <programme start="20261218141500 +0700" stop="20261218144500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+    <desc>Redaksi</desc>
+  </programme>
+  <programme start="20261218144500 +0700" stop="20261218153000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20261218153000 +0700" stop="20261218160000 +0700" channel="CNNIndonesia.id">
     <title>World Now</title>
     <desc>World Now</desc>
   </programme>
@@ -21795,76 +21623,16 @@
     <title lang="id">Checkpoint</title>
     <desc lang="id">Program infografis berdurasi 30 menit yang menyajikan berita pilihan berbasis data, telah melalui proses pengecekan ketat oleh tim newsroom NTV.</desc>
   </programme>
-  <programme start="20261215001000 +0700" stop="20261215013000 +0700" channel="SCTV.id">
-    <title lang="id">Pembantu Cantik Undercover</title>
-  </programme>
-  <programme start="20261215013000 +0700" stop="20261215015900 +0700" channel="SCTV.id">
-    <title lang="id">Solusi</title>
-  </programme>
-  <programme start="20261215015900 +0700" stop="20261215030100 +0700" channel="SCTV.id">
-    <title lang="id">Tunanganku Cewek SMA</title>
-  </programme>
-  <programme start="20261215030100 +0700" stop="20261215040000 +0700" channel="SCTV.id">
-    <title lang="id">Bidadari Kamar No.5</title>
-  </programme>
-  <programme start="20261215040000 +0700" stop="20261215043000 +0700" channel="SCTV.id">
-    <title lang="id">Barakallah</title>
-  </programme>
-  <programme start="20261215043000 +0700" stop="20261215050000 +0700" channel="SCTV.id">
-    <title lang="id">Buser</title>
-  </programme>
-  <programme start="20261215050000 +0700" stop="20261215060000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Pagi (L)</title>
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215071500 +0700" channel="SCTV.id">
-    <title lang="id">Hot Shot</title>
-  </programme>
-  <programme start="20261215071500 +0700" stop="20261215081500 +0700" channel="SCTV.id">
-    <title lang="id">Pop Up!</title>
-  </programme>
-  <programme start="20261215081500 +0700" stop="20261215100000 +0700" channel="SCTV.id">
-    <title lang="id">Mermaid In Love</title>
-  </programme>
-  <programme start="20261215100000 +0700" stop="20261215120000 +0700" channel="SCTV.id">
-    <title lang="id">Cinta Bersemi Di Sarang...</title>
-  </programme>
-  <programme start="20261215120000 +0700" stop="20261215123000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Siang (L)</title>
-  </programme>
-  <programme start="20261215123000 +0700" stop="20261215153000 +0700" channel="SCTV.id">
-    <title lang="id">Samudra Cinta</title>
-  </programme>
-  <programme start="20261215153000 +0700" stop="20261215170000 +0700" channel="SCTV.id">
-    <title lang="id">Orang Ketiga</title>
-  </programme>
-  <programme start="20261215170000 +0700" stop="20261215181500 +0700" channel="SCTV.id">
-    <title lang="id">Cinta Seluas Samudra</title>
-  </programme>
-  <programme start="20261215181500 +0700" stop="20261215200000 +0700" channel="SCTV.id">
-    <title lang="id">Cahaya Bidadari</title>
-  </programme>
-  <programme start="20261215200000 +0700" stop="20261215213000 +0700" channel="SCTV.id">
-    <title lang="id">Wajah Cinta Yang Lain</title>
-  </programme>
-  <programme start="20261215213000 +0700" stop="20261215230000 +0700" channel="SCTV.id">
-    <title lang="id">Kesetiaan</title>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216003000 +0700" channel="SCTV.id">
-    <title lang="id">Pura-Pura Sama Kamu, Kadang...</title>
-  </programme>
-  <programme start="20261216003000 +0700" stop="20261216014500 +0700" channel="SCTV.id">
-    <title lang="id">Pembantu Cantik Undercover</title>
-  </programme>
-  <programme start="20261216014500 +0700" stop="20261216015500 +0700" channel="SCTV.id">
+  <programme start="20261216003500 +0700" stop="20261216015500 +0700" channel="SCTV.id">
     <title lang="id">Cewek Derkuku</title>
   </programme>
   <programme start="20261216015500 +0700" stop="20261216030000 +0700" channel="SCTV.id">
-    <title lang="id">Sinema Malam</title>
+    <title lang="id">23 Cinta, Satu Yang Kupilih</title>
   </programme>
-  <programme start="20261216030000 +0700" stop="20261216040000 +0700" channel="SCTV.id">
-    <title lang="id">Sinema Dini Hari</title>
+  <programme start="20261216030000 +0700" stop="20261216040300 +0700" channel="SCTV.id">
+    <title lang="id">Ada Cinta Di Blankonmu</title>
   </programme>
-  <programme start="20261216040000 +0700" stop="20261216043000 +0700" channel="SCTV.id">
+  <programme start="20261216040300 +0700" stop="20261216043000 +0700" channel="SCTV.id">
     <title lang="id">Barakallah</title>
   </programme>
   <programme start="20261216043000 +0700" stop="20261216050000 +0700" channel="SCTV.id">
@@ -21880,7 +21648,7 @@
     <title lang="id">Pop Up!</title>
   </programme>
   <programme start="20261216081500 +0700" stop="20261216100000 +0700" channel="SCTV.id">
-    <title lang="id">Mermaid In Love</title>
+    <title lang="id">Bidadari Surgamu</title>
   </programme>
   <programme start="20261216100000 +0700" stop="20261216120000 +0700" channel="SCTV.id">
     <title lang="id">Biar Ndeso Tapi Bisa Romantis</title>
@@ -21910,13 +21678,13 @@
     <title lang="id">Polwan Cantik Nyangkut Di Hati</title>
   </programme>
   <programme start="20261217003000 +0700" stop="20261217014500 +0700" channel="SCTV.id">
-    <title lang="id">Cewek Derkuku</title>
+    <title lang="id">Pembantu Tajir Itu, Pacarku</title>
   </programme>
   <programme start="20261217014500 +0700" stop="20261217030000 +0700" channel="SCTV.id">
-    <title lang="id">Sinema Malam</title>
+    <title lang="id">26 Hari Mengejar Cinta</title>
   </programme>
   <programme start="20261217030000 +0700" stop="20261217040000 +0700" channel="SCTV.id">
-    <title lang="id">Sinema Dini Hari</title>
+    <title lang="id">Pulang Malu Nggak Pulang Rindu</title>
   </programme>
   <programme start="20261217040000 +0700" stop="20261217043000 +0700" channel="SCTV.id">
     <title lang="id">Barakallah</title>
@@ -21934,7 +21702,7 @@
     <title lang="id">Pop Up!</title>
   </programme>
   <programme start="20261217081500 +0700" stop="20261217100000 +0700" channel="SCTV.id">
-    <title lang="id">Mermaid In Love</title>
+    <title lang="id">Bidadari Surgamu</title>
   </programme>
   <programme start="20261217100000 +0700" stop="20261217120000 +0700" channel="SCTV.id">
     <title lang="id">Sibuk Ngurusin Wedding...</title>
@@ -21967,7 +21735,7 @@
     <title lang="id">FTV Utama</title>
   </programme>
   <programme start="20261218014500 +0700" stop="20261218031500 +0700" channel="SCTV.id">
-    <title lang="id">Sinema Malam</title>
+    <title lang="id">3 Angels Vs 3 Liars</title>
   </programme>
   <programme start="20261218031500 +0700" stop="20261218040000 +0700" channel="SCTV.id">
     <title lang="id">Pesan Dari Surga</title>
@@ -21988,7 +21756,7 @@
     <title lang="id">Pop Up!</title>
   </programme>
   <programme start="20261218081500 +0700" stop="20261218100000 +0700" channel="SCTV.id">
-    <title lang="id">Mermaid In Love</title>
+    <title lang="id">Bidadari Surgamu</title>
   </programme>
   <programme start="20261218100000 +0700" stop="20261218120000 +0700" channel="SCTV.id">
     <title lang="id">SCTV FTV Pagi</title>
@@ -22224,78 +21992,6 @@
   <programme start="20261222230000 +0700" stop="20261223003000 +0700" channel="SCTV.id">
     <title lang="id">Program SCTV</title>
   </programme>
-  <programme start="20261215011500 +0700" stop="20261215020000 +0700" channel="TransTV.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261215020000 +0700" stop="20261215030000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia Prime News</title>
-    <desc>CNN Indonesia Prime News</desc>
-  </programme>
-  <programme start="20261215030000 +0700" stop="20261215040000 +0700" channel="TransTV.id">
-    <title>Pondok Pak Cus</title>
-    <desc>Pondok Pak Cus</desc>
-  </programme>
-  <programme start="20261215040000 +0700" stop="20261215044000 +0700" channel="TransTV.id">
-    <title>86 The Series</title>
-    <desc>86 The Series</desc>
-  </programme>
-  <programme start="20261215044000 +0700" stop="20261215050000 +0700" channel="TransTV.id">
-    <title>Suara Hati</title>
-    <desc>Suara Hati</desc>
-  </programme>
-  <programme start="20261215050000 +0700" stop="20261215063000 +0700" channel="TransTV.id">
-    <title>Islam Itu Indah</title>
-    <desc>Islam Itu Indah</desc>
-  </programme>
-  <programme start="20261215063000 +0700" stop="20261215073000 +0700" channel="TransTV.id">
-    <title>Insert Pagi</title>
-    <desc>Insert Pagi</desc>
-  </programme>
-  <programme start="20261215073000 +0700" stop="20261215083000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia Good Morning</title>
-    <desc>CNN Indonesia Good Morning</desc>
-  </programme>
-  <programme start="20261215083000 +0700" stop="20261215103000 +0700" channel="TransTV.id">
-    <title>Pagi-Pagi Ambyar</title>
-    <desc>Pagi-Pagi Ambyar</desc>
-  </programme>
-  <programme start="20261215103000 +0700" stop="20261215123000 +0700" channel="TransTV.id">
-    <title>Insert</title>
-    <desc>Insert</desc>
-  </programme>
-  <programme start="20261215123000 +0700" stop="20261215140000 +0700" channel="TransTV.id">
-    <title>Brownis - Obrolan Manis</title>
-    <desc>Brownis - Obrolan Manis</desc>
-  </programme>
-  <programme start="20261215140000 +0700" stop="20261215150000 +0700" channel="TransTV.id">
-    <title>No Secret</title>
-    <desc>No Secret</desc>
-  </programme>
-  <programme start="20261215150000 +0700" stop="20261215160000 +0700" channel="TransTV.id">
-    <title>Insert Today</title>
-    <desc>Insert Today</desc>
-  </programme>
-  <programme start="20261215160000 +0700" stop="20261215163000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261215163000 +0700" stop="20261215174500 +0700" channel="TransTV.id">
-    <title>Insert Story</title>
-    <desc>Insert Story</desc>
-  </programme>
-  <programme start="20261215174500 +0700" stop="20261215190000 +0700" channel="TransTV.id">
-    <title>Bikin Laper</title>
-    <desc>Bikin Laper</desc>
-  </programme>
-  <programme start="20261215190000 +0700" stop="20261215230000 +0700" channel="TransTV.id">
-    <title>HUT Transmedia 25 Bersinar</title>
-    <desc>HUT Transmedia 25 Bersinar</desc>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216010000 +0700" channel="TransTV.id">
-    <title>Bioskop TransTV - Angel Has Fallen</title>
-    <desc>Bioskop TransTV - Angel Has Fallen</desc>
-  </programme>
   <programme start="20261216010000 +0700" stop="20261216020000 +0700" channel="TransTV.id">
     <title>Lacak Kriminal</title>
     <desc>Lacak Kriminal</desc>
@@ -22429,52 +22125,71 @@
     <desc>Insert Today</desc>
   </programme>
   <programme start="20261217160000 +0700" stop="20261217163000 +0700" channel="TransTV.id">
-    <title lang="id">CNN Indonesia News Update</title>
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
   </programme>
   <programme start="20261217163000 +0700" stop="20261217173000 +0700" channel="TransTV.id">
-    <title lang="id">Insert Story</title>
+    <title>Insert Story</title>
+    <desc>Insert Story</desc>
   </programme>
   <programme start="20261217173000 +0700" stop="20261217184500 +0700" channel="TransTV.id">
-    <title lang="id">Bikin Laper</title>
+    <title>Bikin Laper</title>
+    <desc>Bikin Laper</desc>
   </programme>
   <programme start="20261217184500 +0700" stop="20261217194500 +0700" channel="TransTV.id">
-    <title lang="id">Kuis Digoda (Digoyang Dangdut)</title>
+    <title>Kuis Digoda - Digoyang Dangdut</title>
+    <desc>Kuis Digoda - Digoyang Dangdut</desc>
   </programme>
   <programme start="20261217194500 +0700" stop="20261217214500 +0700" channel="TransTV.id">
-    <title lang="id">Bioskop Trans TV</title>
+    <title>Bioskop TransTV - Venom: Let There Be Carnage</title>
+    <desc>Bioskop TransTV - Venom: Let There Be Carnage</desc>
   </programme>
   <programme start="20261217214500 +0700" stop="20261217234500 +0700" channel="TransTV.id">
-    <title lang="id">Bioskop Trans TV</title>
+    <title>Bioskop TransTV - Hunter Killer</title>
+    <desc>Bioskop TransTV - Hunter Killer</desc>
   </programme>
-  <programme start="20261217234500 +0700" stop="20261218003000 +0700" channel="TransTV.id">
-    <title lang="id">Lacak Kriminal</title>
+  <programme start="20261217234500 +0700" stop="20261218002000 +0700" channel="TransTV.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
   </programme>
-  <programme start="20261218003000 +0700" stop="20261218050000 +0700" channel="TransTV.id">
+  <programme start="20261218002000 +0700" stop="20261218012000 +0700" channel="TransTV.id">
+    <title>Pondok Pak Cus</title>
+    <desc>Pondok Pak Cus</desc>
+  </programme>
+  <programme start="20261218012000 +0700" stop="20261218050000 +0700" channel="TransTV.id">
     <title lang="id">Progam Dini Hari</title>
   </programme>
   <programme start="20261218050000 +0700" stop="20261218063000 +0700" channel="TransTV.id">
-    <title lang="id">Islam Itu Indah</title>
+    <title>Islam Itu Indah</title>
+    <desc>Islam Itu Indah</desc>
   </programme>
   <programme start="20261218063000 +0700" stop="20261218073000 +0700" channel="TransTV.id">
-    <title lang="id">Insert Pagi (L)</title>
+    <title>Insert Pagi</title>
+    <desc>Insert Pagi</desc>
   </programme>
   <programme start="20261218073000 +0700" stop="20261218083000 +0700" channel="TransTV.id">
-    <title lang="id">CNN Indonesia Good Morning</title>
+    <title>CNN Indonesia Good Morning</title>
+    <desc>CNN Indonesia Good Morning</desc>
   </programme>
   <programme start="20261218083000 +0700" stop="20261218103000 +0700" channel="TransTV.id">
-    <title lang="id">Pagi-Pagi Ambyar</title>
+    <title>Pagi-Pagi Ambyar</title>
+    <desc>Pagi-Pagi Ambyar</desc>
   </programme>
   <programme start="20261218103000 +0700" stop="20261218123000 +0700" channel="TransTV.id">
-    <title lang="id">Insert Siang</title>
+    <title>Insert</title>
+    <desc>Insert</desc>
   </programme>
   <programme start="20261218123000 +0700" stop="20261218140000 +0700" channel="TransTV.id">
-    <title lang="id">Brownis (Obrolan Manis)</title>
+    <title>Brownis - Obrolan Manis</title>
+    <desc>Brownis - Obrolan Manis</desc>
   </programme>
   <programme start="20261218140000 +0700" stop="20261218150000 +0700" channel="TransTV.id">
-    <title lang="id">Rumpi: No Secret</title>
+    <title>No Secret</title>
+    <desc>No Secret</desc>
   </programme>
   <programme start="20261218150000 +0700" stop="20261218160000 +0700" channel="TransTV.id">
-    <title lang="id">Insert Today</title>
+    <title>Insert Today</title>
+    <desc>Insert Today</desc>
   </programme>
   <programme start="20261218160000 +0700" stop="20261218163000 +0700" channel="TransTV.id">
     <title lang="id">CNN Indonesia News Update</title>
@@ -22698,101 +22413,71 @@
   <programme start="20261222231500 +0700" stop="20261223011500 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
   </programme>
-  <programme start="20261215190000 +0700" stop="20261215230000 +0700" channel="Trans7.id">
-    <title>Transmedia 25 Bersinar</title>
-    <desc>Transmedia’s 25th anniversary celebration, held on Tuesday, December 15, 2026, from 7:00 p.m. to 11:00 p.m. WIB at Trans Studio Cibubur, and broadcast live on TRANS TV and TRANS7</desc>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216003000 +0700" channel="Trans7.id">
-    <title>Movie Vaganza HUT Transmedia</title>
-    <desc>Movievaganza HUT Transmedia is TRANS7's special movie lineup celebrating Transmedia's anniversary</desc>
-  </programme>
   <programme start="20261216003000 +0700" stop="20261216020000 +0700" channel="Trans7.id">
-    <title>FTV</title>
-    <desc>Indonesian Drama Cinema that tells the story of romance and comedy drama.</desc>
+    <title lang="id">FTV</title>
   </programme>
   <programme start="20261216020000 +0700" stop="20261216023000 +0700" channel="Trans7.id">
-    <title>Best Fishing</title>
-    <desc>A program featuring fishing activities with a focus on various fishing techniques and tips, as well as the best fishing spots at home and abroad.</desc>
+    <title lang="id">Best Fishing</title>
   </programme>
   <programme start="20261216023000 +0700" stop="20261216031500 +0700" channel="Trans7.id">
-    <title>Super Tawa</title>
-    <desc>Super Tawa</desc>
+    <title lang="id">Super Tawa</title>
   </programme>
   <programme start="20261216031500 +0700" stop="20261216040000 +0700" channel="Trans7.id">
-    <title>LOL ComediHa!</title>
-    <desc>LOL ComediHa! is a Canadian silent comedy television series created by Pierre Paquin and Denis Savard. Presents visual comedy clips without dialogue.</desc>
+    <title lang="id">LOL ComediHa!</title>
   </programme>
   <programme start="20261216040000 +0700" stop="20261216044500 +0700" channel="Trans7.id">
-    <title>LOL</title>
-    <desc>LOL ComediHa! features slapstick and visual comedy sketches from Europe</desc>
+    <title lang="id">LOL</title>
   </programme>
   <programme start="20261216044500 +0700" stop="20261216053000 +0700" channel="Trans7.id">
-    <title>Big-Bang!</title>
-    <desc>Big-Bang!</desc>
+    <title lang="id">Big-Bang!</title>
   </programme>
   <programme start="20261216053000 +0700" stop="20261216063000 +0700" channel="Trans7.id">
-    <title>Redaksi Pagi</title>
-    <desc>Redaksi Pagi</desc>
+    <title lang="id">Redaksi Pagi</title>
   </programme>
   <programme start="20261216063000 +0700" stop="20261216073000 +0700" channel="Trans7.id">
-    <title>Spotlite</title>
-    <desc>With Qatar’s iconic night-race atmosphere, fans are treated to breathtaking overtakes, intense rider duels, and thrilling moments all around the track.</desc>
+    <title lang="id">Spotlite</title>
   </programme>
   <programme start="20261216073000 +0700" stop="20261216083000 +0700" channel="Trans7.id">
-    <title>Selebrita Pagi</title>
-    <desc>This starting lineup reflects the intense competition of MotoGP, where time differences between riders are razor-thin. Every starting spot could be critical in deciding who will stand on the podium at the Qatar main race.</desc>
+    <title lang="id">Selebrita Pagi</title>
   </programme>
   <programme start="20261216083000 +0700" stop="20261216093000 +0700" channel="Trans7.id">
-    <title>FYP (For Your Pagi)</title>
-    <desc>FYP (For Your Pagi)</desc>
+    <title lang="id">FYP (For Your Pagi)</title>
   </programme>
   <programme start="20261216093000 +0700" stop="20261216101500 +0700" channel="Trans7.id">
-    <title>Selebrita Heits</title>
-    <desc>Selebrita Heits</desc>
+    <title lang="id">Selebrita Heits</title>
   </programme>
   <programme start="20261216101500 +0700" stop="20261216111500 +0700" channel="Trans7.id">
-    <title>Big-Bang!</title>
-    <desc>Big-Bang!</desc>
+    <title lang="id">Big-Bang!</title>
   </programme>
   <programme start="20261216111500 +0700" stop="20261216120000 +0700" channel="Trans7.id">
-    <title>Enah Bikin Enak</title>
-    <desc>Moto3 Qatar 2025 is set to be packed with spectacular moments, fierce competition, and intense battles at every corner!</desc>
+    <title lang="id">Enah Bikin Enak</title>
   </programme>
   <programme start="20261216120000 +0700" stop="20261216124500 +0700" channel="Trans7.id">
-    <title>Jejak Si Gundul</title>
-    <desc>Jejak Si Gundul</desc>
+    <title lang="id">Jejak Si Gundul</title>
   </programme>
   <programme start="20261216124500 +0700" stop="20261216133000 +0700" channel="Trans7.id">
-    <title>Bocah Petualang</title>
-    <desc>This event marks one of the highlights of the WorldSBK season, featuring the world's top riders battling at a legendary venue.</desc>
+    <title lang="id">Bocah Petualang</title>
   </programme>
   <programme start="20261216133000 +0700" stop="20261216141500 +0700" channel="Trans7.id">
-    <title>Kepo</title>
-    <desc>Kepo</desc>
+    <title lang="id">Kepo</title>
   </programme>
   <programme start="20261216141500 +0700" stop="20261216144500 +0700" channel="Trans7.id">
-    <title>Redaksi</title>
-    <desc>Riders push their limits to secure leading positions and crucial championship points. With Marc Márquez leading the standings and Francesco Bagnaia aiming to maintain his dominance at Jerez, this race serves as a testament to strategy and resilience.</desc>
+    <title lang="id">Redaksi</title>
   </programme>
   <programme start="20261216144500 +0700" stop="20261216151500 +0700" channel="Trans7.id">
-    <title>Spotlite Anti Kudet</title>
-    <desc>Presented in a light and informative style, the program keeps viewers up to date with the latest developments.</desc>
+    <title lang="id">Spotlite Anti Kudet</title>
   </programme>
   <programme start="20261216151500 +0700" stop="20261216160000 +0700" channel="Trans7.id">
-    <title>Rejeki Keliling</title>
-    <desc>Rejeki Keliling is an entertainment program that brings fun and surprises to people through unexpected encounters and opportunities to receive rewards.</desc>
+    <title lang="id">Rejeki Keliling</title>
   </programme>
   <programme start="20261216160000 +0700" stop="20261216170000 +0700" channel="Trans7.id">
-    <title>Makan Receh</title>
-    <desc>Makan Receh</desc>
+    <title lang="id">Makan Receh</title>
   </programme>
   <programme start="20261216170000 +0700" stop="20261216180000 +0700" channel="Trans7.id">
-    <title>Selebrita Update</title>
-    <desc>The program covers celebrity news, trending topics, artists’ lifestyles, and viral moments, presented in an informative yet light and entertaining way to keep viewers up to date every day.</desc>
+    <title lang="id">Selebrita Update</title>
   </programme>
   <programme start="20261216180000 +0700" stop="20261216184500 +0700" channel="Trans7.id">
-    <title>On The Spot</title>
-    <desc>Following this round, Bautista extended his lead in the riders' championship to 74 points over Razgatlioglu.</desc>
+    <title lang="id">On The Spot</title>
   </programme>
   <programme start="20261216184500 +0700" stop="20261216191500 +0700" channel="Trans7.id">
     <title>Secret Story</title>
@@ -22903,94 +22588,124 @@
     <desc>Bisik-Bisik Warga is a community-focused program that explores everyday issues, shares people's stories, and presents various perspectives on topics discussed among local residents.</desc>
   </programme>
   <programme start="20261217160000 +0700" stop="20261217170000 +0700" channel="Trans7.id">
-    <title lang="id">Makan Receh</title>
+    <title>Makan Receh</title>
+    <desc>Makan Receh</desc>
   </programme>
   <programme start="20261217170000 +0700" stop="20261217180000 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Update</title>
+    <title>Selebrita Update</title>
+    <desc>The program covers celebrity news, trending topics, artists’ lifestyles, and viral moments, presented in an informative yet light and entertaining way to keep viewers up to date every day.</desc>
   </programme>
   <programme start="20261217180000 +0700" stop="20261217184500 +0700" channel="Trans7.id">
-    <title lang="id">On The Spot</title>
+    <title>On The Spot</title>
+    <desc>Following this round, Bautista extended his lead in the riders' championship to 74 points over Razgatlioglu.</desc>
   </programme>
   <programme start="20261217184500 +0700" stop="20261217191500 +0700" channel="Trans7.id">
-    <title lang="id">Secret Story</title>
+    <title>Secret Story</title>
+    <desc>Following this round, Bautista extended his lead in the riders' championship to 74 points over Razgatlioglu.</desc>
   </programme>
   <programme start="20261217191500 +0700" stop="20261217200000 +0700" channel="Trans7.id">
-    <title lang="id">POV (Pasti Obrolan Viral)</title>
+    <title>POV (Pasti Obrolan Viral)</title>
+    <desc>POV (Pasti Obrolan Viral)</desc>
   </programme>
   <programme start="20261217200000 +0700" stop="20261217213000 +0700" channel="Trans7.id">
-    <title lang="id">Arisan</title>
+    <title>Arisan</title>
+    <desc>With this result, Marc Márquez extends his lead in the standings, while Ducati continues to demonstrate its dominance in the sprint format.</desc>
   </programme>
   <programme start="20261217213000 +0700" stop="20261217224500 +0700" channel="Trans7.id">
-    <title lang="id">Lapor Pak!</title>
+    <title>Lapor Pak!</title>
+    <desc>This race delivered a dramatic duel among top riders, with relentless battles for position and strategy from the very first corner.</desc>
   </programme>
   <programme start="20261217224500 +0700" stop="20261217233000 +0700" channel="Trans7.id">
-    <title lang="id">The Police</title>
+    <title>The Police</title>
+    <desc>The Police</desc>
   </programme>
   <programme start="20261217233000 +0700" stop="20261218001500 +0700" channel="Trans7.id">
-    <title lang="id">Misteri Dunia</title>
+    <title>Misteri Dunia</title>
+    <desc>The 2025 MotoGP Aragon Sprint Race at MotorLand Aragón.</desc>
   </programme>
   <programme start="20261218001500 +0700" stop="20261218004500 +0700" channel="Trans7.id">
-    <title lang="id">Redaksi Malam</title>
+    <title>Redaksi Malam</title>
+    <desc>This race delivered a dramatic duel among top riders, with relentless battles for position and strategy from the very first corner.</desc>
   </programme>
   <programme start="20261218004500 +0700" stop="20261218013000 +0700" channel="Trans7.id">
-    <title lang="id">Sport7</title>
+    <title>Sport7</title>
+    <desc>Sport7</desc>
   </programme>
   <programme start="20261218013000 +0700" stop="20261218020000 +0700" channel="Trans7.id">
-    <title lang="id">Best Fishing</title>
+    <title>Best Fishing</title>
+    <desc>A program featuring fishing activities with a focus on various fishing techniques and tips, as well as the best fishing spots at home and abroad.</desc>
   </programme>
   <programme start="20261218020000 +0700" stop="20261218023000 +0700" channel="Trans7.id">
-    <title lang="id">Best Fishing</title>
+    <title>Best Fishing</title>
+    <desc>A program featuring fishing activities with a focus on various fishing techniques and tips, as well as the best fishing spots at home and abroad.</desc>
   </programme>
   <programme start="20261218023000 +0700" stop="20261218031500 +0700" channel="Trans7.id">
-    <title lang="id">Super Tawa</title>
+    <title>Super Tawa</title>
+    <desc>Super Tawa</desc>
   </programme>
   <programme start="20261218031500 +0700" stop="20261218040000 +0700" channel="Trans7.id">
-    <title lang="id">LOL ComediHa!</title>
+    <title>LOL ComediHa!</title>
+    <desc>LOL ComediHa! is a Canadian silent comedy television series created by Pierre Paquin and Denis Savard. Presents visual comedy clips without dialogue.</desc>
   </programme>
   <programme start="20261218040000 +0700" stop="20261218044500 +0700" channel="Trans7.id">
-    <title lang="id">LOL</title>
+    <title>LOL</title>
+    <desc>LOL ComediHa! features slapstick and visual comedy sketches from Europe</desc>
   </programme>
   <programme start="20261218044500 +0700" stop="20261218053000 +0700" channel="Trans7.id">
-    <title lang="id">Pesantrend</title>
+    <title>Pesantrend</title>
+    <desc>Pesantrend</desc>
   </programme>
   <programme start="20261218053000 +0700" stop="20261218063000 +0700" channel="Trans7.id">
-    <title lang="id">Redaksi Pagi</title>
+    <title>Redaksi Pagi</title>
+    <desc>Redaksi Pagi</desc>
   </programme>
   <programme start="20261218063000 +0700" stop="20261218073000 +0700" channel="Trans7.id">
-    <title lang="id">Spotlite</title>
+    <title>Spotlite</title>
+    <desc>With Qatar’s iconic night-race atmosphere, fans are treated to breathtaking overtakes, intense rider duels, and thrilling moments all around the track.</desc>
   </programme>
   <programme start="20261218073000 +0700" stop="20261218083000 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Pagi</title>
+    <title>Selebrita Pagi</title>
+    <desc>This starting lineup reflects the intense competition of MotoGP, where time differences between riders are razor-thin. Every starting spot could be critical in deciding who will stand on the podium at the Qatar main race.</desc>
   </programme>
   <programme start="20261218083000 +0700" stop="20261218093000 +0700" channel="Trans7.id">
-    <title lang="id">FYP (For Your Pagi)</title>
+    <title>FYP (For Your Pagi)</title>
+    <desc>FYP (For Your Pagi)</desc>
   </programme>
   <programme start="20261218093000 +0700" stop="20261218101500 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Heits</title>
+    <title>Selebrita Heits</title>
+    <desc>Selebrita Heits</desc>
   </programme>
   <programme start="20261218101500 +0700" stop="20261218111500 +0700" channel="Trans7.id">
-    <title lang="id">Big-Bang!</title>
+    <title>Big-Bang!</title>
+    <desc>Big-Bang!</desc>
   </programme>
   <programme start="20261218111500 +0700" stop="20261218120000 +0700" channel="Trans7.id">
-    <title lang="id">Enah Bikin Enak</title>
+    <title>Enah Bikin Enak</title>
+    <desc>Moto3 Qatar 2025 is set to be packed with spectacular moments, fierce competition, and intense battles at every corner!</desc>
   </programme>
   <programme start="20261218120000 +0700" stop="20261218124500 +0700" channel="Trans7.id">
-    <title lang="id">Jejak Si Gundul</title>
+    <title>Jejak Si Gundul</title>
+    <desc>Jejak Si Gundul</desc>
   </programme>
   <programme start="20261218124500 +0700" stop="20261218133000 +0700" channel="Trans7.id">
-    <title lang="id">Bocah Petualang</title>
+    <title>Bocah Petualang</title>
+    <desc>This event marks one of the highlights of the WorldSBK season, featuring the world's top riders battling at a legendary venue.</desc>
   </programme>
   <programme start="20261218133000 +0700" stop="20261218141500 +0700" channel="Trans7.id">
-    <title lang="id">Kepo</title>
+    <title>Kepo</title>
+    <desc>Kepo</desc>
   </programme>
   <programme start="20261218141500 +0700" stop="20261218144500 +0700" channel="Trans7.id">
-    <title lang="id">Redaksi</title>
+    <title>Redaksi</title>
+    <desc>Riders push their limits to secure leading positions and crucial championship points. With Marc Márquez leading the standings and Francesco Bagnaia aiming to maintain his dominance at Jerez, this race serves as a testament to strategy and resilience.</desc>
   </programme>
   <programme start="20261218144500 +0700" stop="20261218151500 +0700" channel="Trans7.id">
-    <title lang="id">Spotlite Anti Kudet</title>
+    <title>Spotlite Anti Kudet</title>
+    <desc>Presented in a light and informative style, the program keeps viewers up to date with the latest developments.</desc>
   </programme>
   <programme start="20261218151500 +0700" stop="20261218160000 +0700" channel="Trans7.id">
-    <title lang="id">Bisik-Bisik Warga</title>
+    <title>Bisik-Bisik Warga</title>
+    <desc>Bisik-Bisik Warga is a community-focused program that explores everyday issues, shares people's stories, and presents various perspectives on topics discussed among local residents.</desc>
   </programme>
   <programme start="20261218160000 +0700" stop="20261218170000 +0700" channel="Trans7.id">
     <title lang="id">Makan Receh</title>
@@ -23360,54 +23075,6 @@
   </programme>
   <programme start="20261222233000 +0700" stop="20261223003000 +0700" channel="Trans7.id">
     <title lang="id">Program Trans 7</title>
-  </programme>
-  <programme start="20261215000000 +0700" stop="20261215020000 +0700" channel="MNCTV.id">
-    <title lang="id">Suparman Reborn</title>
-  </programme>
-  <programme start="20261215020000 +0700" stop="20261215060000 +0700" channel="MNCTV.id">
-    <title lang="id">Suparman Reborn</title>
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215061500 +0700" channel="MNCTV.id">
-    <title lang="id">CoComelon</title>
-  </programme>
-  <programme start="20261215061500 +0700" stop="20261215064500 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261215064500 +0700" stop="20261215074500 +0700" channel="MNCTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
-  </programme>
-  <programme start="20261215074500 +0700" stop="20261215103000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261215103000 +0700" stop="20261215121500 +0700" channel="MNCTV.id">
-    <title lang="id">Kiko</title>
-  </programme>
-  <programme start="20261215121500 +0700" stop="20261215124500 +0700" channel="MNCTV.id">
-    <title lang="id">Lintas iNews Siang</title>
-  </programme>
-  <programme start="20261215124500 +0700" stop="20261215131500 +0700" channel="MNCTV.id">
-    <title lang="id">Seleb On News</title>
-  </programme>
-  <programme start="20261215131500 +0700" stop="20261215160000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261215160000 +0700" stop="20261215173000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261215173000 +0700" stop="20261215183000 +0700" channel="MNCTV.id">
-    <title lang="id">Entong</title>
-  </programme>
-  <programme start="20261215183000 +0700" stop="20261215193000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261215193000 +0700" stop="20261215210000 +0700" channel="MNCTV.id">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
-  </programme>
-  <programme start="20261215210000 +0700" stop="20261215230000 +0700" channel="MNCTV.id">
-    <title lang="id">DMD Panggung Rezeki</title>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216000000 +0700" channel="MNCTV.id">
-    <title lang="id">Twisted S1</title>
   </programme>
   <programme start="20261216000000 +0700" stop="20261216020000 +0700" channel="MNCTV.id">
     <title lang="id">Suparman Reborn</title>
@@ -23900,51 +23567,6 @@
   </programme>
   <programme start="20261219223000 +0700" stop="20261220003000 +0700" channel="GTV.id">
     <title lang="id">Shopee Cup</title>
-  </programme>
-  <programme start="20261215010000 +0700" stop="20261215030000 +0700" channel="Indosiar.id">
-    <title lang="id">Wing Chun</title>
-  </programme>
-  <programme start="20261215030000 +0700" stop="20261215043000 +0700" channel="Indosiar.id">
-    <title lang="id">Ninja Kids</title>
-  </programme>
-  <programme start="20261215043000 +0700" stop="20261215060000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Pagi</title>
-  </programme>
-  <programme start="20261215060000 +0700" stop="20261215070000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
-  </programme>
-  <programme start="20261215070000 +0700" stop="20261215083000 +0700" channel="Indosiar.id">
-    <title lang="id">Cinta Buta Membuatku Menderita</title>
-  </programme>
-  <programme start="20261215083000 +0700" stop="20261215100000 +0700" channel="Indosiar.id">
-    <title lang="id">Dosa Lama Yang Kembali Datang</title>
-  </programme>
-  <programme start="20261215100000 +0700" stop="20261215110000 +0700" channel="Indosiar.id">
-    <title lang="id">Kiss Pagi</title>
-  </programme>
-  <programme start="20261215110000 +0700" stop="20261215113000 +0700" channel="Indosiar.id">
-    <title lang="id">Patroli Siang</title>
-  </programme>
-  <programme start="20261215113000 +0700" stop="20261215120000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Siang</title>
-  </programme>
-  <programme start="20261215120000 +0700" stop="20261215133000 +0700" channel="Indosiar.id">
-    <title lang="id">Kudengar Suara Penderitaan</title>
-  </programme>
-  <programme start="20261215133000 +0700" stop="20261215150000 +0700" channel="Indosiar.id">
-    <title lang="id">Hutang Nyawa Berujung Cinta</title>
-  </programme>
-  <programme start="20261215150000 +0700" stop="20261215170000 +0700" channel="Indosiar.id">
-    <title lang="id">Suara Kelereng Di Tengah Malam</title>
-  </programme>
-  <programme start="20261215170000 +0700" stop="20261215190000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
-  </programme>
-  <programme start="20261215190000 +0700" stop="20261215230000 +0700" channel="Indosiar.id">
-    <title lang="id">D'Academy S8</title>
-  </programme>
-  <programme start="20261215230000 +0700" stop="20261216020000 +0700" channel="Indosiar.id">
-    <title lang="id">Ride On</title>
   </programme>
   <programme start="20261216020000 +0700" stop="20261216040000 +0700" channel="Indosiar.id">
     <title lang="id">Call Of Heroes</title>
@@ -24914,48 +24536,6 @@
     <title lang="id">ONE Friday Fights</title>
     <desc lang="id">ONE FRIDAY FIGHTS.</desc>
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215020000 +0700" channel="RCTI.id">
-    <title lang="id">Jangan Bercerai Bunda</title>
-  </programme>
-  <programme start="20261215020000 +0700" stop="20261215040000 +0700" channel="RCTI.id">
-    <title lang="id">Roman Picisan</title>
-  </programme>
-  <programme start="20261215040000 +0700" stop="20261215051500 +0700" channel="RCTI.id">
-    <title lang="id">Roman Picisan</title>
-  </programme>
-  <programme start="20261215051500 +0700" stop="20261215054500 +0700" channel="RCTI.id">
-    <title lang="id">Seputar iNews</title>
-  </programme>
-  <programme start="20261215054500 +0700" stop="20261215084500 +0700" channel="RCTI.id">
-    <title lang="id">Preman Pensiun Deui</title>
-  </programme>
-  <programme start="20261215084500 +0700" stop="20261215101500 +0700" channel="RCTI.id">
-    <title lang="id">Terbaik Itu Kamu Serazi</title>
-  </programme>
-  <programme start="20261215101500 +0700" stop="20261215104500 +0700" channel="RCTI.id">
-    <title lang="id">Go Spot Eksklusif</title>
-  </programme>
-  <programme start="20261215104500 +0700" stop="20261215120000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji Selamanya</title>
-  </programme>
-  <programme start="20261215120000 +0700" stop="20261215173000 +0700" channel="RCTI.id">
-    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
-  </programme>
-  <programme start="20261215173000 +0700" stop="20261215190000 +0700" channel="RCTI.id">
-    <title lang="id">Tertulis Untuk Kita</title>
-  </programme>
-  <programme start="20261215190000 +0700" stop="20261215203000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji</title>
-  </programme>
-  <programme start="20261215203000 +0700" stop="20261215220000 +0700" channel="RCTI.id">
-    <title lang="id">Terbaik Itu Kamu</title>
-  </programme>
-  <programme start="20261215220000 +0700" stop="20261215233000 +0700" channel="RCTI.id">
-    <title lang="id">Terbelenggu Rindu Amira</title>
-  </programme>
-  <programme start="20261215233000 +0700" stop="20261216000000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Takdir (Bhootu)</title>
-  </programme>
   <programme start="20261216000000 +0700" stop="20261216020000 +0700" channel="RCTI.id">
     <title lang="id">Jangan Bercerai Bunda</title>
   </programme>
@@ -24972,8 +24552,7 @@
     <title lang="id">Preman Pensiun Deui</title>
   </programme>
   <programme start="20261216084500 +0700" stop="20261216101500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Terbaik Itu Kamu Serazi</title>
   </programme>
   <programme start="20261216101500 +0700" stop="20261216104500 +0700" channel="RCTI.id">
     <title lang="id">Go Spot Eksklusif</title>
@@ -25000,44 +24579,31 @@
     <title lang="id">Terikat Takdir (Bhootu)</title>
   </programme>
   <programme start="20261217000000 +0700" stop="20261217020000 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Jangan Bercerai Bunda</title>
   </programme>
   <programme start="20261217020000 +0700" stop="20261217040000 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Roman Picisan</title>
   </programme>
   <programme start="20261217040000 +0700" stop="20261217051500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Roman Picisan</title>
   </programme>
   <programme start="20261217051500 +0700" stop="20261217054500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Seputar iNews</title>
   </programme>
-  <programme start="20261217054500 +0700" stop="20261217070000 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+  <programme start="20261217054500 +0700" stop="20261217084500 +0700" channel="RCTI.id">
+    <title lang="id">Preman Pensiun Deui</title>
   </programme>
-  <programme start="20261217070000 +0700" stop="20261217081500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
-  </programme>
-  <programme start="20261217081500 +0700" stop="20261217101500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+  <programme start="20261217084500 +0700" stop="20261217101500 +0700" channel="RCTI.id">
+    <title lang="id">Terbaik Itu Kamu Serazi</title>
   </programme>
   <programme start="20261217101500 +0700" stop="20261217104500 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Go Spot Eksklusif</title>
   </programme>
   <programme start="20261217104500 +0700" stop="20261217120000 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Terikat Janji Selamanya</title>
   </programme>
   <programme start="20261217120000 +0700" stop="20261217173000 +0700" channel="RCTI.id">
-    <title>Program RCTI.id</title>
-    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
+    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
   </programme>
   <programme start="20261217173000 +0700" stop="20261217181500 +0700" channel="RCTI.id">
     <title lang="id">Tertulis Untuk Kita</title>
@@ -25054,52 +24620,43 @@
   <programme start="20261217233000 +0700" stop="20261218000000 +0700" channel="RCTI.id">
     <title lang="id">Terikat Takdir (Bhootu)</title>
   </programme>
-  <programme start="20261215000000 +0700" stop="20261215013000 +0700" channel="ANTV.id">
-    <title lang="id">Bangkit Dari Lumpur</title>
+  <programme start="20261218000000 +0700" stop="20261218020000 +0700" channel="RCTI.id">
+    <title>Jangan Bercerai Bunda</title>
+    <desc>Jangan Bercerai Bunda</desc>
   </programme>
-  <programme start="20261215013000 +0700" stop="20261215023000 +0700" channel="ANTV.id">
-    <title lang="id">Garis Tangan</title>
+  <programme start="20261218020000 +0700" stop="20261218040000 +0700" channel="RCTI.id">
+    <title>Roman Picisan</title>
+    <desc>After graduating from high school, Roman (Arbani Yasiz) continued his studies in the Netherlands and forced to distance himself from Wulan (Adinda Azani). The romance between them starts to change when other girls appear in Roman's life.</desc>
   </programme>
-  <programme start="20261215023000 +0700" stop="20261215033000 +0700" channel="ANTV.id">
-    <title lang="id">Karma</title>
+  <programme start="20261218040000 +0700" stop="20261218051500 +0700" channel="RCTI.id">
+    <title>Roman Picisan</title>
+    <desc>After graduating from high school, Roman (Arbani Yasiz) continued his studies in the Netherlands and forced to distance himself from Wulan (Adinda Azani). The romance between them starts to change when other girls appear in Roman's life.</desc>
   </programme>
-  <programme start="20261215033000 +0700" stop="20261215043000 +0700" channel="ANTV.id">
-    <title lang="id">Bikin Mewek</title>
+  <programme start="20261218051500 +0700" stop="20261218054500 +0700" channel="RCTI.id">
+    <title>Seputar iNews</title>
+    <desc>Seputar iNews delivers the latest news from Indonesia and around the world, covering politics, business, law, society, sports, and major events. Presented with speed, accuracy, and in-depth reporting to keep viewers well informed.</desc>
   </programme>
-  <programme start="20261215043000 +0700" stop="20261215060000 +0700" channel="ANTV.id">
-    <title lang="id">Hati Ke Hati Bersama Mamah...</title>
+  <programme start="20261218054500 +0700" stop="20261218084500 +0700" channel="RCTI.id">
+    <title>Preman Pensiun Deui</title>
+    <desc>Preman Pensiun Deui</desc>
   </programme>
-  <programme start="20261215060000 +0700" stop="20261215093000 +0700" channel="ANTV.id">
-    <title lang="id">Radha Mohan</title>
+  <programme start="20261218084500 +0700" stop="20261218101500 +0700" channel="RCTI.id">
+    <title>Terbaik Itu Kamu Serazi</title>
+    <desc>Sera, the daughter of a cosmetics company owner, is framed for a murder she did not commit and sentenced to five years in prison. After her release, she fights to restore her reputation, uncover the truth, and reclaim the life stolen from her.</desc>
   </programme>
-  <programme start="20261215093000 +0700" stop="20261215130000 +0700" channel="ANTV.id">
-    <title lang="id">Dil Ka Rishta</title>
+  <programme start="20261218101500 +0700" stop="20261218104500 +0700" channel="RCTI.id">
+    <title>Go Spot Ekslusif (RCTI)</title>
+    <desc>Go Spot Eksklusif features exclusive entertainment news, celebrity stories, and special reports, delivering the latest updates in a light, engaging, and informative format.</desc>
   </programme>
-  <programme start="20261215130000 +0700" stop="20261215140000 +0700" channel="ANTV.id">
-    <title lang="id">Mannat</title>
+  <programme start="20261218104500 +0700" stop="20261218120000 +0700" channel="RCTI.id">
+    <title>Terikat Janji Selamanya</title>
+    <desc>Terikat Janji Selamanya</desc>
   </programme>
-  <programme start="20261215140000 +0700" stop="20261215153000 +0700" channel="ANTV.id">
-    <title lang="id">Jhanak</title>
+  <programme start="20261218120000 +0700" stop="20261218173000 +0700" channel="RCTI.id">
+    <title>Ikatan Cinta Aldebaran And Andin</title>
+    <desc>A special compilation of Aldebaran and Andin’s emotional love story, from misunderstandings and sacrifices to their unwavering fight for their family.</desc>
   </programme>
-  <programme start="20261215153000 +0700" stop="20261215171500 +0700" channel="ANTV.id">
-    <title lang="id">Sayali</title>
-  </programme>
-  <programme start="20261215171500 +0700" stop="20261215191500 +0700" channel="ANTV.id">
-    <title lang="id">Prabu Anglingdarma 3</title>
-  </programme>
-  <programme start="20261215191500 +0700" stop="20261215201500 +0700" channel="ANTV.id">
-    <title lang="id">Pursuit Of Jade</title>
-  </programme>
-  <programme start="20261215201500 +0700" stop="20261215220000 +0700" channel="ANTV.id">
-    <title lang="id">Mata Batin 2</title>
-  </programme>
-  <programme start="20261215220000 +0700" stop="20261216000000 +0700" channel="ANTV.id">
-    <title lang="id">The Raid</title>
-  </programme>
-  <programme start="20261216000000 +0700" stop="20261216013000 +0700" channel="ANTV.id">
-    <title lang="id">Pantai Selatan</title>
-  </programme>
-  <programme start="20261216013000 +0700" stop="20261216023000 +0700" channel="ANTV.id">
+  <programme start="20261216010000 +0700" stop="20261216023000 +0700" channel="ANTV.id">
     <title lang="id">Garis Tangan</title>
   </programme>
   <programme start="20261216023000 +0700" stop="20261216033000 +0700" channel="ANTV.id">
@@ -25132,22 +24689,16 @@
   <programme start="20261216191500 +0700" stop="20261216201500 +0700" channel="ANTV.id">
     <title lang="id">Pursuit Of Jade</title>
   </programme>
-  <programme start="20261216201500 +0700" stop="20261216220000 +0700" channel="ANTV.id">
-    <title lang="id">Gaby Dan Lagunya</title>
+  <programme start="20261216201500 +0700" stop="20261216213000 +0700" channel="ANTV.id">
+    <title lang="id">Santet 2: Wanita Harimau</title>
   </programme>
-  <programme start="20261216220000 +0700" stop="20261216233000 +0700" channel="ANTV.id">
+  <programme start="20261216213000 +0700" stop="20261216233000 +0700" channel="ANTV.id">
     <title lang="id">Dreadnaught</title>
   </programme>
-  <programme start="20261216233000 +0700" stop="20261217000000 +0700" channel="ANTV.id">
-    <title lang="id">Dreadnaught</title>
-  </programme>
-  <programme start="20261217000000 +0700" stop="20261217010000 +0700" channel="ANTV.id">
+  <programme start="20261216233000 +0700" stop="20261217010000 +0700" channel="ANTV.id">
     <title lang="id">Bidadari Pulau Misteri</title>
   </programme>
-  <programme start="20261217010000 +0700" stop="20261217013000 +0700" channel="ANTV.id">
-    <title lang="id">Bidadari Pulau Misteri</title>
-  </programme>
-  <programme start="20261217013000 +0700" stop="20261217023000 +0700" channel="ANTV.id">
+  <programme start="20261217010000 +0700" stop="20261217023000 +0700" channel="ANTV.id">
     <title lang="id">Garis Tangan</title>
   </programme>
   <programme start="20261217023000 +0700" stop="20261217033000 +0700" channel="ANTV.id">
@@ -25180,22 +24731,16 @@
   <programme start="20261217191500 +0700" stop="20261217201500 +0700" channel="ANTV.id">
     <title lang="id">Pursuit Of Jade</title>
   </programme>
-  <programme start="20261217201500 +0700" stop="20261217220000 +0700" channel="ANTV.id">
-    <title lang="id">Hantu Ambulance</title>
+  <programme start="20261217201500 +0700" stop="20261217213000 +0700" channel="ANTV.id">
+    <title lang="id">Malam Jumat Kliwon</title>
   </programme>
-  <programme start="20261217220000 +0700" stop="20261217233000 +0700" channel="ANTV.id">
+  <programme start="20261217213000 +0700" stop="20261217233000 +0700" channel="ANTV.id">
     <title lang="id">Ghost Office</title>
   </programme>
-  <programme start="20261217233000 +0700" stop="20261218000000 +0700" channel="ANTV.id">
-    <title lang="id">Ghost Office</title>
-  </programme>
-  <programme start="20261218000000 +0700" stop="20261218010000 +0700" channel="ANTV.id">
+  <programme start="20261217233000 +0700" stop="20261218010000 +0700" channel="ANTV.id">
     <title lang="id">Hotline 666</title>
   </programme>
-  <programme start="20261218010000 +0700" stop="20261218013000 +0700" channel="ANTV.id">
-    <title lang="id">Hotline 666</title>
-  </programme>
-  <programme start="20261218013000 +0700" stop="20261218023000 +0700" channel="ANTV.id">
+  <programme start="20261218010000 +0700" stop="20261218023000 +0700" channel="ANTV.id">
     <title lang="id">Garis Tangan</title>
   </programme>
   <programme start="20261218023000 +0700" stop="20261218033000 +0700" channel="ANTV.id">
@@ -25228,16 +24773,13 @@
   <programme start="20261218191500 +0700" stop="20261218201500 +0700" channel="ANTV.id">
     <title lang="id">Pursuit Of Jade</title>
   </programme>
-  <programme start="20261218201500 +0700" stop="20261218220000 +0700" channel="ANTV.id">
-    <title lang="id">Hantu Jamu Gendong</title>
+  <programme start="20261218201500 +0700" stop="20261218213000 +0700" channel="ANTV.id">
+    <title lang="id">Titisan Dewi Ular</title>
   </programme>
-  <programme start="20261218220000 +0700" stop="20261218233000 +0700" channel="ANTV.id">
+  <programme start="20261218213000 +0700" stop="20261218233000 +0700" channel="ANTV.id">
     <title lang="id">Jiang Hu: The Triad Zone</title>
   </programme>
-  <programme start="20261218233000 +0700" stop="20261219000000 +0700" channel="ANTV.id">
-    <title lang="id">Jiang Hu: The Triad Zone</title>
-  </programme>
-  <programme start="20261219000000 +0700" stop="20261219010000 +0700" channel="ANTV.id">
+  <programme start="20261218233000 +0700" stop="20261219010000 +0700" channel="ANTV.id">
     <title lang="id">Tumbal 97</title>
   </programme>
   <programme start="20261219010000 +0700" stop="20261219023000 +0700" channel="ANTV.id">
