@@ -17237,74 +17237,29 @@
   <programme start="20261220163000 +0700" stop="20261220170000 +0700" channel="MetroTV.id">
     <title lang="id">Metro TV</title>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216013000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
-  </programme>
-  <programme start="20261216013000 +0700" stop="20261216023000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261216023000 +0700" stop="20261216030000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261216030000 +0700" stop="20261216033000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261216033000 +0700" stop="20261216040000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Pagi 2</title>
-  </programme>
-  <programme start="20261216040000 +0700" stop="20261216060000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Pagi</title>
-  </programme>
-  <programme start="20261216060000 +0700" stop="20261216063000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Pagi 2</title>
-  </programme>
-  <programme start="20261216063000 +0700" stop="20261216083000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261216083000 +0700" stop="20261216090000 +0700" channel="tvOne.id">
-    <title lang="id">Hidup Sehat</title>
-  </programme>
-  <programme start="20261216090000 +0700" stop="20261216093000 +0700" channel="tvOne.id">
-    <title lang="id">Inspirasi Pagi</title>
-  </programme>
-  <programme start="20261216093000 +0700" stop="20261216110000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261216110000 +0700" stop="20261216123000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Siang</title>
-  </programme>
-  <programme start="20261216123000 +0700" stop="20261216140000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Siang</title>
-  </programme>
-  <programme start="20261216140000 +0700" stop="20261216143000 +0700" channel="tvOne.id">
-    <title lang="id">Hidup Sehat Plus</title>
-  </programme>
-  <programme start="20261216143000 +0700" stop="20261216150000 +0700" channel="tvOne.id">
-    <title lang="id">Indonesia Plus</title>
-  </programme>
-  <programme start="20261216150000 +0700" stop="20261216160000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261216160000 +0700" stop="20261216180000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
-  </programme>
   <programme start="20261216180000 +0700" stop="20261216200000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
+    <title>Apa Kabar Indonesia Malam</title>
+    <desc>Apa Kabar Indonesia Malam</desc>
   </programme>
   <programme start="20261216200000 +0700" stop="20261216210000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
+    <title>Kabar Utama 2</title>
+    <desc>Kabar Utama 2</desc>
   </programme>
   <programme start="20261216210000 +0700" stop="20261216220000 +0700" channel="tvOne.id">
-    <title lang="id">Indonesia Business Forum (L)</title>
+    <title>Indonesia Business Forum (L)</title>
+    <desc>Indonesia Business Forum (L)</desc>
   </programme>
   <programme start="20261216220000 +0700" stop="20261216223000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Malam</title>
+    <title>Kabar Arena Malam</title>
+    <desc>Kabar Arena Malam</desc>
   </programme>
   <programme start="20261216223000 +0700" stop="20261216233000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
+    <title>Kabar Utama 2</title>
+    <desc>Kabar Utama 2</desc>
   </programme>
   <programme start="20261216233000 +0700" stop="20261217010000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
+    <title>Kabar Petang</title>
+    <desc>Kabar Petang</desc>
   </programme>
   <programme start="20261217010000 +0700" stop="20261217023000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
@@ -17762,92 +17717,29 @@
   <programme start="20261223233000 +0700" stop="20261224010000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216004500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261216004500 +0700" stop="20261216014500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore</title>
-  </programme>
-  <programme start="20261216014500 +0700" stop="20261216024500 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261216024500 +0700" stop="20261216033000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261216033000 +0700" stop="20261216040000 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261216040000 +0700" stop="20261216041500 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261216041500 +0700" stop="20261216053000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261216053000 +0700" stop="20261216054000 +0700" channel="iNews.id">
-    <title lang="id">Indonesia Raya</title>
-  </programme>
-  <programme start="20261216054000 +0700" stop="20261216060000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261216060000 +0700" stop="20261216061500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport Pagi (L)</title>
-  </programme>
-  <programme start="20261216061500 +0700" stop="20261216063000 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261216063000 +0700" stop="20261216070000 +0700" channel="iNews.id">
-    <title lang="id">iNews Update</title>
-  </programme>
-  <programme start="20261216070000 +0700" stop="20261216071500 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261216071500 +0700" stop="20261216081500 +0700" channel="iNews.id">
-    <title lang="id">iNews Room Pagi (L)</title>
-  </programme>
-  <programme start="20261216081500 +0700" stop="20261216090000 +0700" channel="iNews.id">
-    <title lang="id">Lapor Polisi (L)</title>
-  </programme>
-  <programme start="20261216090000 +0700" stop="20261216100000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261216100000 +0700" stop="20261216110000 +0700" channel="iNews.id">
-    <title lang="id">iNews Today (L)</title>
-  </programme>
-  <programme start="20261216110000 +0700" stop="20261216130000 +0700" channel="iNews.id">
-    <title lang="id">iNews Siang (L)</title>
-  </programme>
-  <programme start="20261216130000 +0700" stop="20261216131800 +0700" channel="iNews.id">
-    <title lang="id">iNews Update: Pemkab Kudus</title>
-  </programme>
-  <programme start="20261216131800 +0700" stop="20261216144500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261216144500 +0700" stop="20261216160000 +0700" channel="iNews.id">
-    <title lang="id">Realita (L)</title>
-  </programme>
-  <programme start="20261216160000 +0700" stop="20261216182500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore (L)</title>
-  </programme>
-  <programme start="20261216182500 +0700" stop="20261216184000 +0700" channel="iNews.id">
-    <title lang="id">iNews Terkini (L)</title>
-  </programme>
   <programme start="20261216184000 +0700" stop="20261216210000 +0700" channel="iNews.id">
-    <title lang="id">Shopee Cup: BOR Vs Vs RAT (L)</title>
+    <title>Program iNews.id</title>
+    <desc>A television channel that broadcasts national and regional news, providing the latest and most up-to-date information on topics such as politics, law, finance, and technology.</desc>
   </programme>
   <programme start="20261216210000 +0700" stop="20261216210500 +0700" channel="iNews.id">
-    <title lang="id">iNews Terkini (L)</title>
+    <title>iNews Terkini (L)</title>
+    <desc>iNews Terkini delivers the latest news with live reports from various regions, providing timely, fast, and reliable information on today’s key developments.</desc>
   </programme>
   <programme start="20261216210500 +0700" stop="20261216222000 +0700" channel="iNews.id">
-    <title lang="id">The Prime Show</title>
+    <title>The Prime Show (iNews)</title>
+    <desc>The Prime Show (iNews)</desc>
   </programme>
   <programme start="20261216222000 +0700" stop="20261216223000 +0700" channel="iNews.id">
-    <title lang="id">Breaking Goals (L)</title>
+    <title>Breaking Goals (L)</title>
+    <desc>A live sports program featuring the latest football news, match results, top goals, and in-depth analysis from major competitions around the world.</desc>
   </programme>
   <programme start="20261216223000 +0700" stop="20261216233000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
+    <title>Breaking News (Inews)</title>
+    <desc>Breaking News delivers fast and accurate coverage of major events from Indonesia and around the world, featuring live reports and the latest developments as they happen.</desc>
   </programme>
   <programme start="20261216233000 +0700" stop="20261217000000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport (L)</title>
+    <title>iNews Sport (L)</title>
+    <desc>A live sports news program on iNews that delivers the latest updates from the world of sports, both domestic and international.</desc>
   </programme>
   <programme start="20261217000000 +0700" stop="20261217003000 +0700" channel="iNews.id">
     <title lang="id">E-Max</title>
@@ -22306,77 +22198,42 @@
     <title lang="id">Kok Bisa Viral</title>
     <desc lang="id">Kok Bisa Viral menyajikan ragam informasi/fakta unik dari dalam ataupun luar negeri secara urutan peringkat.</desc>
   </programme>
-  <programme start="20261216003500 +0700" stop="20261216015500 +0700" channel="SCTV.id">
-    <title lang="id">Cewek Derkuku</title>
-  </programme>
-  <programme start="20261216015500 +0700" stop="20261216030000 +0700" channel="SCTV.id">
-    <title lang="id">23 Cinta, Satu Yang Kupilih</title>
-  </programme>
-  <programme start="20261216030000 +0700" stop="20261216040300 +0700" channel="SCTV.id">
-    <title lang="id">Ada Cinta Di Blankonmu</title>
-  </programme>
-  <programme start="20261216040300 +0700" stop="20261216043000 +0700" channel="SCTV.id">
-    <title lang="id">Barakallah</title>
-  </programme>
-  <programme start="20261216043000 +0700" stop="20261216050000 +0700" channel="SCTV.id">
-    <title lang="id">Buser</title>
-  </programme>
-  <programme start="20261216050000 +0700" stop="20261216060000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Pagi (L)</title>
-  </programme>
-  <programme start="20261216060000 +0700" stop="20261216071500 +0700" channel="SCTV.id">
-    <title lang="id">Hot Shot</title>
-  </programme>
-  <programme start="20261216071500 +0700" stop="20261216081500 +0700" channel="SCTV.id">
-    <title lang="id">Pop Up!</title>
-  </programme>
-  <programme start="20261216081500 +0700" stop="20261216100000 +0700" channel="SCTV.id">
-    <title lang="id">Bidadari Surgamu</title>
-  </programme>
-  <programme start="20261216100000 +0700" stop="20261216120000 +0700" channel="SCTV.id">
-    <title lang="id">Biar Ndeso Tapi Bisa Romantis</title>
-  </programme>
-  <programme start="20261216120000 +0700" stop="20261216123000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Siang (L)</title>
-  </programme>
-  <programme start="20261216123000 +0700" stop="20261216153000 +0700" channel="SCTV.id">
-    <title lang="id">Samudra Cinta</title>
-  </programme>
-  <programme start="20261216153000 +0700" stop="20261216170000 +0700" channel="SCTV.id">
-    <title lang="id">Orang Ketiga</title>
-  </programme>
-  <programme start="20261216170000 +0700" stop="20261216181500 +0700" channel="SCTV.id">
-    <title lang="id">Cinta Seluas Samudra</title>
-  </programme>
   <programme start="20261216181500 +0700" stop="20261216200000 +0700" channel="SCTV.id">
-    <title lang="id">Cahaya Bidadari</title>
+    <title>Cahaya Bidadari</title>
+    <desc>An Indonesian television series produced by SinemArt and Ess Jay Studios, which premiered on December 14, 2026, at 6:25 p.m. WIB on SCTV.</desc>
   </programme>
   <programme start="20261216200000 +0700" stop="20261216213000 +0700" channel="SCTV.id">
-    <title lang="id">Wajah Cinta Yang Lain</title>
+    <title>Wajah Cinta Yang Lain</title>
+    <desc>A single act of betrayal changes Asti's life forever. Stripped of her face, her family, and the life she once believed in, she rises with a new identity to uncover the conspiracy that destroyed everything she held dear. As each hidden truth comes to light, Asti must choose between seeking revenge and fighting for the future of her child—the only reason she continues to live.</desc>
   </programme>
   <programme start="20261216213000 +0700" stop="20261216230000 +0700" channel="SCTV.id">
-    <title lang="id">Kesetiaan</title>
+    <title>Kesetiaan</title>
+    <desc>A television film that tells a romantic story of life with interesting conflicts.</desc>
   </programme>
   <programme start="20261216230000 +0700" stop="20261217003000 +0700" channel="SCTV.id">
-    <title lang="id">Polwan Cantik Nyangkut Di Hati</title>
+    <title>Polwan Cantik Nyangkut Di Hati</title>
+    <desc>Gita (Debi Sagita), a policewoman, is forced to issue a ticket to Eza Gionino (Juki). Juki had to drive at high speed because he was in a rush to take his sister, who was about to give birth, to the hospital. Unwilling to accept the ticket, Juki eventually reports Gita to her superior. It turns out Gita had already received ten complaints from the public, so her superior summoned her and transferred her to the investigations unit. Gita is assigned to stake out a drug dealer at the fish market, but there she runs into Juki again who turns out to be a vendor at that very market.</desc>
   </programme>
   <programme start="20261217003000 +0700" stop="20261217013700 +0700" channel="SCTV.id">
     <title lang="id">Pembantu Tajir Itu, Pacarku</title>
   </programme>
   <programme start="20261217013700 +0700" stop="20261217014500 +0700" channel="SCTV.id">
-    <title lang="id">Pembantu Tajir Itu, Pacarku</title>
+    <title>Pembantu Tajir Itu, Pacarku</title>
+    <desc>In the middle of the day, Keila and her mother received a suitcase containing 1 billion rupiah. They quickly hid the suitcase under the bed. Suddenly, a man burst into Keila’s house without knocking, rushing in as if he were being chased. The man was Dante, the son of a wealthy man who had run away from home and was being chased by his bodyguard because he didn’t want to marry the woman his father had chosen for him. Keila and her mother were startled, fearing Dante was a robber. Feeling sorry for Dante, Keila helped him pose as a housekeeper in her home and claimed the suitcase in her house contained medicine rather than money, because she didn’t want Dante to know the truth.</desc>
   </programme>
   <programme start="20261217014500 +0700" stop="20261217025200 +0700" channel="SCTV.id">
     <title lang="id">26 Hari Mengejar Cinta</title>
   </programme>
   <programme start="20261217025200 +0700" stop="20261217030000 +0700" channel="SCTV.id">
-    <title lang="id">26 Hari Mengejar Cinta</title>
+    <title>26 Hari Mengejar Cinta</title>
+    <desc>A man named Juna, who had just returned from abroad, was forced by his parents to look for a job as punishment for his extravagant spending. A woman named Anjani Dina left her village to move to Jakarta in search of work; she was very excited and full of hope that she would find a job. The two met along the way, and although they argued and bickered at their workplace, they shared deep feelings for one another.</desc>
   </programme>
   <programme start="20261217030000 +0700" stop="20261217040300 +0700" channel="SCTV.id">
     <title lang="id">Pulang Malu Nggak Pulang Rindu</title>
   </programme>
   <programme start="20261217040300 +0700" stop="20261217043000 +0700" channel="SCTV.id">
-    <title lang="id">Barakallah</title>
+    <title>Barakallah</title>
+    <desc>Each episode features a host and guest stars who share stories, experiences, and solutions grounded in Islamic teachings ranging from marital matters, friendships, to modern social challenges.</desc>
   </programme>
   <programme start="20261217043000 +0700" stop="20261217050000 +0700" channel="SCTV.id">
     <title lang="id">Buser</title>
@@ -22391,10 +22248,10 @@
     <title lang="id">Pop Up!</title>
   </programme>
   <programme start="20261217081500 +0700" stop="20261217100000 +0700" channel="SCTV.id">
-    <title lang="id">Bidadari Surgamu</title>
+    <title lang="id">Mermaid In Love</title>
   </programme>
   <programme start="20261217100000 +0700" stop="20261217120000 +0700" channel="SCTV.id">
-    <title lang="id">Sibuk Ngurusin Wedding...</title>
+    <title lang="id">Matcha Tak Sama Tanpamu</title>
   </programme>
   <programme start="20261217120000 +0700" stop="20261217123000 +0700" channel="SCTV.id">
     <title lang="id">Liputan 6 Siang (L)</title>
@@ -22418,10 +22275,10 @@
     <title lang="id">Kesetiaan</title>
   </programme>
   <programme start="20261217230000 +0700" stop="20261218003000 +0700" channel="SCTV.id">
-    <title lang="id">Kesengsem Penjual Ayam Bakar</title>
+    <title lang="id">Misteri Di Balik Topeng Buronan</title>
   </programme>
   <programme start="20261218003000 +0700" stop="20261218014500 +0700" channel="SCTV.id">
-    <title lang="id">FTV Utama</title>
+    <title lang="id">Romantika Sopir Gadungan Dan...</title>
   </programme>
   <programme start="20261218014500 +0700" stop="20261218031500 +0700" channel="SCTV.id">
     <title lang="id">3 Angels Vs 3 Liars</title>
@@ -22445,7 +22302,7 @@
     <title lang="id">Pop Up!</title>
   </programme>
   <programme start="20261218081500 +0700" stop="20261218100000 +0700" channel="SCTV.id">
-    <title lang="id">Bidadari Surgamu</title>
+    <title lang="id">Mermaid In Love</title>
   </programme>
   <programme start="20261218100000 +0700" stop="20261218120000 +0700" channel="SCTV.id">
     <title lang="id">SCTV FTV Pagi</title>
@@ -22472,10 +22329,10 @@
     <title lang="id">Kesetiaan</title>
   </programme>
   <programme start="20261218230000 +0700" stop="20261219003000 +0700" channel="SCTV.id">
-    <title lang="id">FTV Primetime</title>
+    <title lang="id">Buku Harian Monalisa</title>
   </programme>
   <programme start="20261219003000 +0700" stop="20261219014500 +0700" channel="SCTV.id">
-    <title lang="id">FTV Utama</title>
+    <title lang="id">Sendal Jepit Pembawa Cinta</title>
   </programme>
   <programme start="20261219014500 +0700" stop="20261219030000 +0700" channel="SCTV.id">
     <title lang="id">Aku Diam-Diam Suka Kamu</title>
@@ -22499,7 +22356,7 @@
     <title lang="id">Modal Tekad</title>
   </programme>
   <programme start="20261219081500 +0700" stop="20261219100000 +0700" channel="SCTV.id">
-    <title lang="id">Bidadari Surgamu</title>
+    <title lang="id">Mermaid In Love</title>
   </programme>
   <programme start="20261219100000 +0700" stop="20261219120000 +0700" channel="SCTV.id">
     <title lang="id">SCTV FTV Pagi</title>
@@ -22526,7 +22383,7 @@
     <title lang="id">Kesetiaan</title>
   </programme>
   <programme start="20261219230000 +0700" stop="20261220003000 +0700" channel="SCTV.id">
-    <title lang="id">FTV Primetime</title>
+    <title lang="id">Kesengsem Penjual Ayam Bakar</title>
   </programme>
   <programme start="20261220003000 +0700" stop="20261220014500 +0700" channel="SCTV.id">
     <title lang="id">Pacarku Robin Hood</title>
@@ -23882,53 +23739,25 @@
   <programme start="20261223233000 +0700" stop="20261224001500 +0700" channel="Trans7.id">
     <title lang="id">Program Trans 7</title>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216020000 +0700" channel="MNCTV.id">
-    <title lang="id">Suparman Reborn</title>
-  </programme>
-  <programme start="20261216020000 +0700" stop="20261216060000 +0700" channel="MNCTV.id">
-    <title lang="id">Suparman Reborn</title>
-  </programme>
-  <programme start="20261216060000 +0700" stop="20261216061500 +0700" channel="MNCTV.id">
-    <title lang="id">CoComelon</title>
-  </programme>
-  <programme start="20261216061500 +0700" stop="20261216064500 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261216064500 +0700" stop="20261216074500 +0700" channel="MNCTV.id">
-    <title lang="id">Pada Zaman Dahulu</title>
-  </programme>
-  <programme start="20261216074500 +0700" stop="20261216103000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261216103000 +0700" stop="20261216121500 +0700" channel="MNCTV.id">
-    <title lang="id">Kiko</title>
-  </programme>
-  <programme start="20261216121500 +0700" stop="20261216124500 +0700" channel="MNCTV.id">
-    <title lang="id">Lintas iNews Siang</title>
-  </programme>
-  <programme start="20261216124500 +0700" stop="20261216131500 +0700" channel="MNCTV.id">
-    <title lang="id">Seleb On News</title>
-  </programme>
-  <programme start="20261216131500 +0700" stop="20261216160000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261216160000 +0700" stop="20261216173000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
-  </programme>
-  <programme start="20261216173000 +0700" stop="20261216183000 +0700" channel="MNCTV.id">
-    <title lang="id">Entong</title>
+  <programme start="20261216160000 +0700" stop="20261216183000 +0700" channel="MNCTV.id">
+    <title>Upin dan Ipin (MNCTV)</title>
+    <desc>A children's animated TV show about Upin and Ipin, five-year-old twin brothers who live with their older sister, Kak Ros, and their grandmother, lovingly called Opa, in the village of Kampung Durian Runtuh.</desc>
   </programme>
   <programme start="20261216183000 +0700" stop="20261216193000 +0700" channel="MNCTV.id">
-    <title lang="id">Upin &amp; Ipin</title>
+    <title>Upin And Ipin</title>
+    <desc>A children's animated TV show about Upin and Ipin, five-year-old twin brothers who live with their older sister, Kak Ros, and their grandmother, lovingly called Opa, in the village of Kampung Durian Runtuh.</desc>
   </programme>
   <programme start="20261216193000 +0700" stop="20261216210000 +0700" channel="MNCTV.id">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
+    <title>Harimau Putih Terikat Cinta (MNCTV)</title>
+    <desc>The story revolves around two tiger clans and a love destined to face obstacles due to rejection, differences, and family disapproval. Seta and Aurell's lives take a dramatic turn as secrets from the past and conflicts between the clans begin to unfold.</desc>
   </programme>
   <programme start="20261216210000 +0700" stop="20261216230000 +0700" channel="MNCTV.id">
-    <title lang="id">DMD Panggung Rezeki</title>
+    <title>DMD Panggung Rezeki (MNCTV)</title>
+    <desc>MNC TV's latest talent search program to find talented dangdut singers.</desc>
   </programme>
   <programme start="20261216230000 +0700" stop="20261217000000 +0700" channel="MNCTV.id">
-    <title lang="id">Twisted S1</title>
+    <title>Twisted S1</title>
+    <desc>Various scary stories occur in the real life of Max, Bobi, Mr. Terry, Rey, Jorge, Zahra, Freedy, Karina and Robby.</desc>
   </programme>
   <programme start="20261217000000 +0700" stop="20261217020000 +0700" channel="MNCTV.id">
     <title lang="id">Suparman Reborn</title>
@@ -24251,6 +24080,18 @@
   <programme start="20261223230000 +0700" stop="20261224000000 +0700" channel="MNCTV.id">
     <title lang="id">Kartu Keluarga</title>
   </programme>
+  <programme start="20261216183000 +0700" stop="20261216210000 +0700" channel="GTV.id">
+    <title>Program GTV.id</title>
+    <desc>A television channel that airs reality shows (especially social experiment shows), game shows, animated series, and mystical programs.</desc>
+  </programme>
+  <programme start="20261216210000 +0700" stop="20261216223000 +0700" channel="GTV.id">
+    <title>Apocalypse: Stirring Change</title>
+    <desc>In the day of Tianqi Explosion a giant meteorite fell from the sky and the earth was transformed. The villagers were parasitized by strange insects and became insect slaves, who were attracted by the sound and went crazy to attack people.</desc>
+  </programme>
+  <programme start="20261216223000 +0700" stop="20261217003000 +0700" channel="GTV.id">
+    <title>Program GTV.id</title>
+    <desc>A television channel that airs reality shows (especially social experiment shows), game shows, animated series, and mystical programs.</desc>
+  </programme>
   <programme start="20261217003000 +0700" stop="20261217020000 +0700" channel="GTV.id">
     <title lang="id">AFC Champions League Two</title>
   </programme>
@@ -24384,88 +24225,174 @@
     <title lang="id">Bundesliga: RBL Vs BVB (L)</title>
   </programme>
   <programme start="20261220020000 +0700" stop="20261220033000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220033000 +0700" stop="20261220053000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220053000 +0700" stop="20261220060000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220060000 +0700" stop="20261220063000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220063000 +0700" stop="20261220064500 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220064500 +0700" stop="20261220074500 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220074500 +0700" stop="20261220120000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220120000 +0700" stop="20261220160000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220160000 +0700" stop="20261220173000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220173000 +0700" stop="20261220190000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220190000 +0700" stop="20261220203000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220203000 +0700" stop="20261220220000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220220000 +0700" stop="20261220230000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261220230000 +0700" stop="20261221003000 +0700" channel="GTV.id">
-    <title lang="id">GTV</title>
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216020000 +0700" stop="20261216040000 +0700" channel="Indosiar.id">
-    <title lang="id">Call Of Heroes</title>
+  <programme start="20261221003000 +0700" stop="20261221023000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216040000 +0700" stop="20261216043000 +0700" channel="Indosiar.id">
-    <title lang="id">Mujizat Masih Ada</title>
+  <programme start="20261221023000 +0700" stop="20261221043000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216043000 +0700" stop="20261216060000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Pagi</title>
+  <programme start="20261221043000 +0700" stop="20261221050000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216060000 +0700" stop="20261216080000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
+  <programme start="20261221050000 +0700" stop="20261221060000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216080000 +0700" stop="20261216100000 +0700" channel="Indosiar.id">
-    <title lang="id">Dendam Yang Menghantui</title>
+  <programme start="20261221060000 +0700" stop="20261221070000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216100000 +0700" stop="20261216110000 +0700" channel="Indosiar.id">
-    <title lang="id">Hot Kiss</title>
+  <programme start="20261221070000 +0700" stop="20261221080000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216110000 +0700" stop="20261216113000 +0700" channel="Indosiar.id">
-    <title lang="id">Patroli Siang</title>
+  <programme start="20261221080000 +0700" stop="20261221120000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216113000 +0700" stop="20261216120000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Siang</title>
+  <programme start="20261221120000 +0700" stop="20261221160000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216120000 +0700" stop="20261216133000 +0700" channel="Indosiar.id">
-    <title lang="id">Pernikahan Dalam Suka</title>
+  <programme start="20261221160000 +0700" stop="20261221173000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216133000 +0700" stop="20261216150000 +0700" channel="Indosiar.id">
-    <title lang="id">Rahasia Dibalik Akun Palsu</title>
+  <programme start="20261221173000 +0700" stop="20261221190000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216150000 +0700" stop="20261216173000 +0700" channel="Indosiar.id">
-    <title lang="id">BRI Super League 2026/27</title>
+  <programme start="20261221190000 +0700" stop="20261221210000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
-  <programme start="20261216173000 +0700" stop="20261216190000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
+  <programme start="20261221210000 +0700" stop="20261221220000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261221220000 +0700" stop="20261221230000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261221230000 +0700" stop="20261222003000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222003000 +0700" stop="20261222023000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222023000 +0700" stop="20261222040000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222040000 +0700" stop="20261222050000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222050000 +0700" stop="20261222060000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222060000 +0700" stop="20261222070000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222070000 +0700" stop="20261222104500 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222104500 +0700" stop="20261222160000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222160000 +0700" stop="20261222173000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222173000 +0700" stop="20261222190000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222190000 +0700" stop="20261222210000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222210000 +0700" stop="20261222220000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222220000 +0700" stop="20261222233000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261222233000 +0700" stop="20261223003000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223003000 +0700" stop="20261223020000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223020000 +0700" stop="20261223040000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223040000 +0700" stop="20261223053000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223053000 +0700" stop="20261223060000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223060000 +0700" stop="20261223063000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223063000 +0700" stop="20261223074500 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223074500 +0700" stop="20261223120000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223120000 +0700" stop="20261223160000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223160000 +0700" stop="20261223173000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223173000 +0700" stop="20261223190000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223190000 +0700" stop="20261223201500 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223201500 +0700" stop="20261223224500 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
+  </programme>
+  <programme start="20261223224500 +0700" stop="20261224010000 +0700" channel="GTV.id">
+    <title lang="id">Program GTV</title>
   </programme>
   <programme start="20261216190000 +0700" stop="20261216230000 +0700" channel="Indosiar.id">
-    <title lang="id">D'Academy S8</title>
+    <title>D'Academy S8</title>
+    <desc>D'Academy Season 8 is Indonesia's premier dangdut singing talent competition, bringing together the country's most promising singers from across the archipelago.</desc>
   </programme>
   <programme start="20261216230000 +0700" stop="20261217010000 +0700" channel="Indosiar.id">
-    <title lang="id">Firestorm</title>
+    <title>Firestorm</title>
+    <desc>Firefighter Jesse Graves has to save ornithologist Jennifer and other people caught in a forest fire, which was set up by the lawyer of convicted killer Earl Shaye, who escaped from the prison with several of his inmates posing as firefighters to recover thirty-seven million dollars in stashed loot.</desc>
   </programme>
   <programme start="20261217010000 +0700" stop="20261217030000 +0700" channel="Indosiar.id">
     <title lang="id">Fight Against Evil I</title>
@@ -24799,103 +24726,33 @@
     <title lang="id">Jadwal belum tersedia</title>
     <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216003000 +0700" channel="RTV.id">
-    <title lang="id">Boba (Bombastis Banget)</title>
-    <desc lang="id">Boba (Bombastis Banget) Merupakan Program Yang Berisi Informasi Ringan Yang Menyajikan Video-Video Bombastis Yang Viral, Lucu, Dan Unik Dari Sosial Media. Bisa Berupa Video Kejadian Yang Tidak Biasa Ataupun Video Yang Sedang Viral. Video-Video Tersebut Akan Dikomentari Dengan Menggunakan Vo (Voice Over) Dan Dikemas Dengan Editing Yang Kekinian.</desc>
-  </programme>
-  <programme start="20261216003000 +0700" stop="20261216010000 +0700" channel="RTV.id">
-    <title lang="id">Kokom (Kompilasi Komedi)</title>
-    <desc lang="id">Program Yang Berisikan Kompilasi Video-Video Lucu Yang Viral Di Sosial Media.</desc>
-  </programme>
-  <programme start="20261216010000 +0700" stop="20261216013000 +0700" channel="RTV.id">
-    <title lang="id">Cahaya Bagi Negeri</title>
-    <desc lang="id">Sebuah Program Yang Membahas Berbagai Isu Hangat Yang Sedang Ramai Diperbincangkan Masyarakat, Dikupas Dari Sudut Pandang Spiritual Dan Nilai-Nilai Kerohanian.</desc>
-  </programme>
-  <programme start="20261216013000 +0700" stop="20261216030000 +0700" channel="RTV.id">
-    <title lang="id">Movinesia</title>
-    <desc lang="id">Sebuah Program Yang Menghadirkan Sederet Film Pilihan Untuk Menemani Aktivitas Anda Dengan Dimeriahkan Oleh Para Pemain \u0026 Artis Papan Atas Berbakat, Dengan Cerita Ringan Seputar Kehidupan Remaja.</desc>
-  </programme>
-  <programme start="20261216030000 +0700" stop="20261216033000 +0700" channel="RTV.id">
-    <title lang="id">Ustadz On The Road</title>
-    <desc lang="id">Program Religi Yang Dipandu Oleh Seorang Host Dan Ustadz Yang Akan Memberikan Kajian Islami Dengan Treatment On The Road Disertai Dengan Study Kasus. Pembahasan Dilakukan Sepanjang Perjalanan Menuju Lokasi Sesuai Agenda Harian Ustadz. Program Ini Akan Disajikan Secara Ringan Dan Menyenangkan.</desc>
-  </programme>
-  <programme start="20261216033000 +0700" stop="20261216050000 +0700" channel="RTV.id">
-    <title lang="id">Robocar Poli</title>
-    <desc lang="id">Robocar Poli Bercerita Mengenai Petualangan Tim Penyelamatan Brooms Town Dalam Menjaga Keamanan Kotanya. Beranggotakan Poli Si Mobil Polisi Yang Pintar, Amber Si Mobil Ambulance Yang Baik Hati, Heli Si Helicopter Yang Lucu, Dan Roy Si Mobil Kebakaran Yang Kuat, Tim Penyelamat Selalu Membantu Teman Temannya Dikala Dalam Kesulitan. Dibantu Oleh Jin Seorang Gadis Remaja Yang Selalu Bijaksana, Mereka Bekerja Sama Dan Membuat Kota Brooms Town Menjadi Kota Ternyaman Bagi Warganya.</desc>
-  </programme>
-  <programme start="20261216050000 +0700" stop="20261216073000 +0700" channel="RTV.id">
-    <title lang="id">Bread Barbershop</title>
-    <desc lang="id">Bread, Seorang Tukang Cukur Jenius, Memecahkan Masalah Penampilan Dengan Keterampilan Memotong Rambutnya Yang Briliant. Sekarang Dia Hadir Untuk Memecahkan Masalah Para Bintang Di Bakery Town. Bertentangan Dengan Penampilan Mereka Yang Glamor Dan Bersinar, Para Selebriti Ini Menjalani Hari Yang Sangat Suram. Bread Dan Keluarganya Siap Membantu Para Selebriti Untuk Menemukan Lagi Kebahagiaan Mereka.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/sCu791KfZ-ztidcLaQShgikdOEw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/383637/e11604.png" />
-  </programme>
-  <programme start="20261216073000 +0700" stop="20261216093000 +0700" channel="RTV.id">
-    <title lang="id">Spongebob Squarepants</title>
-    <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
-  </programme>
-  <programme start="20261216093000 +0700" stop="20261216100000 +0700" channel="RTV.id">
-    <title lang="id">Lego City No Limits Max</title>
-    <desc lang="id">Mengisahkan Tentang Petualangan Empat Sahabat Pemberani Di Kota Lego City Dalam Menghadapi Berbagai Tantangan Ekstrem Dan Menjaga Keamanan Kotanya. Beranggotakan Just Jason Si Pencinta Aksi Nekat, Mech-Max Si Mekanik Yang Jenius, Bytz Si Pakar Teknologi Yang Cerdas, Dan Wanda About Si Penjelajah Yang Tangguh, Mereka Selalu Siap Membantu Warga Di Kala Dalam Kesulitan. Berbekal Kendaraan Kustom Canggih Dan Kerja Sama Tim Yang Kompak, Mereka Melawan Para Penjahat Licik Dan Menjadikan Lego City Sebagai Kota Paling Seru Sekaligus Aman Bagi Warganya.</desc>
-  </programme>
-  <programme start="20261216100000 +0700" stop="20261216110000 +0700" channel="RTV.id">
-    <title lang="id">Adit Sopo Jarwo</title>
-    <desc lang="id">Animasi Indonesia, Berisikan Kisah Kehidupan Sehari-Hari Masyarakat Indonesia Yang Dipenuhi Dengan Pengetahuan, Kelucuan, Kisah Persahabatan, Serta Nilai Persatuan, Kesatuan, Dan Kebudayaan. Tokoh Dalam Cerita Ini Diantaranya Adit (Tokoh Utama, Seorang Anak Laki-Laki), Adelya (Adik Adit), Teman-Teman Adit Yakni Dennis, Mitha, Dan Devi. Mereka Harus Berhadapan Dengan Duo Orang Dewasa (Sopo \u0026 Jarwo) Yang Selalu Mencari Celah Untuk Mendapat Keuntungan Tanpa Usaha. Perbedaan Paham Atau Cara Pandang Merupakan Bumbu Utama Yang Memicu Perseteruan Dan Kelucuan. Beruntung Di Antara Mereka Ada H. Udin, Ketua Rw Bijaksana Yang Selalu Menjadi Penengah Dan Memberikan Petuah Bijak Yang Disampaikan Dengan Ringan Serta Lugas Sehingga Mampu Mengembalikan Suasana Gaduh Menjadi Teduh.</desc>
-  </programme>
-  <programme start="20261216110000 +0700" stop="20261216120000 +0700" channel="RTV.id">
-    <title lang="id">Blox Buster</title>
-    <desc lang="id">Blox Buster Adalah Program Entertainment Yang Menghadirkan Keseruan Bermain Di Dunia Roblox, Platform Game Populer Dengan Jutaan Kreasi Dari Komunitas Global, Penonton Diajak Menjelajahi Berbagai Dunia Virtual Yang Penuh Warna, Menantang, Sekaligus Menyenangkan. Tidak Hanya Sekadar Bermain, Main Bareng Blox Juga Menyuguhkan Pengalaman Unik Dari Para Gamers Yang Ikut Serta, Mulai Dari Review Game, Tips Seru, Hingga Momen-Momen Kejutan Yang Terjadi Saat Bermain.</desc>
-  </programme>
-  <programme start="20261216120000 +0700" stop="20261216123000 +0700" channel="RTV.id">
-    <title lang="id">Tawa Satwa</title>
-    <desc lang="id">Program Yang Menampilkan Kompilasi Video Lucu Hewan Yang Viral Di Media Sosial Dan Di-React Secara Kekinian Oleh Voice Over Talent Dengan Karakter Beragam Yang Akan Menambah Kelucuan.</desc>
-  </programme>
-  <programme start="20261216123000 +0700" stop="20261216150000 +0700" channel="RTV.id">
-    <title lang="id">Spongebob Squarepants</title>
-    <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
-  </programme>
-  <programme start="20261216150000 +0700" stop="20261216153000 +0700" channel="RTV.id">
-    <title lang="id">Boboiboy Galaxy</title>
-    <desc lang="id">Boboiboy Galaxy Merupakan Sebuah Kisah Tentang Robot-Robot Power Sphera Yang Dibuat Untuk Memberikan Kekuasaan Besar Kepada Pemiliknya. Namun, Proyek Power Sphera Akhirnya Dianggap Sebagai Proyek Yang Berbahaya Dan Dibatalkan, Sedangkan Power Sphera Yang Lain Melarikan Diri Dan Bersembunyi Di Berbagai Pelosok Galaksi.</desc>
-  </programme>
-  <programme start="20261216153000 +0700" stop="20261216160000 +0700" channel="RTV.id">
-    <title lang="id">Go Go Dino Guardians</title>
-    <desc lang="id">Menceritakan Petualangan Rex Yang Secara Tak Terduga Terdampar Di Planet Rayoyo Dan Mendapati Bahwa Para Dinosaurus Di Sana Sedang Dikendalikan Oleh Kelompok Kera Raksasa.</desc>
-  </programme>
-  <programme start="20261216160000 +0700" stop="20261216173000 +0700" channel="RTV.id">
-    <title lang="id">Bread Barbershop</title>
-    <desc lang="id">Bread, Seorang Tukang Cukur Jenius, Memecahkan Masalah Penampilan Dengan Keterampilan Memotong Rambutnya Yang Briliant. Sekarang Dia Hadir Untuk Memecahkan Masalah Para Bintang Di Bakery Town. Bertentangan Dengan Penampilan Mereka Yang Glamor Dan Bersinar, Para Selebriti Ini Menjalani Hari Yang Sangat Suram. Bread Dan Keluarganya Siap Membantu Para Selebriti Untuk Menemukan Lagi Kebahagiaan Mereka.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/sCu791KfZ-ztidcLaQShgikdOEw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/383637/e11604.png" />
-  </programme>
-  <programme start="20261216173000 +0700" stop="20261216183000 +0700" channel="RTV.id">
-    <title lang="id">Adit Sopo Jarwo</title>
-    <desc lang="id">Animasi Indonesia, Berisikan Kisah Kehidupan Sehari-Hari Masyarakat Indonesia Yang Dipenuhi Dengan Pengetahuan, Kelucuan, Kisah Persahabatan, Serta Nilai Persatuan, Kesatuan, Dan Kebudayaan. Tokoh Dalam Cerita Ini Diantaranya Adit (Tokoh Utama, Seorang Anak Laki-Laki), Adelya (Adik Adit), Teman-Teman Adit Yakni Dennis, Mitha, Dan Devi. Mereka Harus Berhadapan Dengan Duo Orang Dewasa (Sopo \u0026 Jarwo) Yang Selalu Mencari Celah Untuk Mendapat Keuntungan Tanpa Usaha. Perbedaan Paham Atau Cara Pandang Merupakan Bumbu Utama Yang Memicu Perseteruan Dan Kelucuan. Beruntung Di Antara Mereka Ada H. Udin, Ketua Rw Bijaksana Yang Selalu Menjadi Penengah Dan Memberikan Petuah Bijak Yang Disampaikan Dengan Ringan Serta Lugas Sehingga Mampu Mengembalikan Suasana Gaduh Menjadi Teduh.</desc>
-  </programme>
   <programme start="20261216183000 +0700" stop="20261216203000 +0700" channel="RTV.id">
-    <title lang="id">Spongebob Squarepants</title>
-    <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
+    <title>SpongeBob SquarePants</title>
+    <desc>The misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple.</desc>
   </programme>
   <programme start="20261216203000 +0700" stop="20261216213000 +0700" channel="RTV.id">
-    <title lang="id">Shinbi'S House</title>
-    <desc lang="id">Petualangan Koo Hari, Doori, Dan Goblin Shinbi Berlanjut Di Tengah Kemunculan Makhluk-Makhluk Supranatural Baru Serta Wabah Misterius Bermata Merah (Red Eye) Yang Mulai Mengancam Warga. Saat Bahaya Semakin Besar, Kekuatan Ghost Ball Mereka Mengalami Kerusakan Dan Tidak Bisa Diandalkan Seperti Biasa. Kondisi Ini Memaksa Hari Beserta Teman-Temannya Untuk Berjuang Lebih Mandiri Demi Menghentikan Penyebaran Wabah Dan Menghadapi Musuh Terkuat Mereka, Lamia.</desc>
+    <title>Shinbi's House</title>
+    <desc>Together with the 102 year old goblin, Shinbi, and twin brothers Koo Hari and Doori work together to help creatures who have died in unfavorable circumstances.</desc>
   </programme>
   <programme start="20261216213000 +0700" stop="20261216220000 +0700" channel="RTV.id">
-    <title lang="id">Si Paling Trending</title>
-    <desc lang="id">Program TV Berjenis Informasi Documentary Yang Mengangkat Suatu Hal Atau Issue Yang Sedang Trending, Dibahas Dari Berbagai Sisi, Dan Dipaparkan Oleh Vo ( Voice Over ). Setiap Segmen Menampilkan Fakta Terunik, Asal Usul, Fenomena Yang Trending.</desc>
+    <title>Si Paling Trending</title>
+    <desc>Si Paling Trending</desc>
   </programme>
   <programme start="20261216220000 +0700" stop="20261216223000 +0700" channel="RTV.id">
-    <title lang="id">On Fire</title>
-    <desc lang="id">On Fire Adalah Program Entertainment Yang Menghadirkan Keseruan Bermain Di Dunia Free Fire, Platform Game Populer Dengan Jutaan Kreasi Dari Komunitas Global, Penonton Diajak Menjelajahi Berbagai Dunia Virtual Yang Penuh Warna, Menantang, Sekaligus Menyenangkan.</desc>
+    <title>On Fire</title>
+    <desc>Follows a family who lives in a trailer home in the woods and are suddenly confronted by a wildfire. Survival becomes their main objective.</desc>
   </programme>
   <programme start="20261216223000 +0700" stop="20261216230000 +0700" channel="RTV.id">
-    <title lang="id">Lensa Indonesia Malam</title>
-    <desc lang="id">Program Berita Yang Menghadirkan Informasi Terkini, Rangkuman Peristiwa Yang Terjadi Dari Malam Hingga Dini Hari Dengan Dua Segmen Khusus, Yaitu Lensa Dunia Dan Lensa Arena Yang Membahas Berbagai Informasi Olahraga Di Indonesia Maupun Mancanegara.</desc>
+    <title>Lensa Indonesia Malam</title>
+    <desc>Lensa Indonesia Malam</desc>
   </programme>
   <programme start="20261216230000 +0700" stop="20261216233000 +0700" channel="RTV.id">
-    <title lang="id">Ijin, Ndan !</title>
-    <desc lang="id">Ijin, Ndan Adalah Program Crimetainment Yang Menggabungkan Informasi Seputar Kejahatan Dan Kriminalitas Dengan Sketsa Komedi Situasional Yang Berlatar Di Ruang Interogasi Atau Kantor Polisi. Dipandu Oleh Tiga Host Utama Yaitu Komandan Zack, Bro Dim, Dan Miss Binal, Setiap Episodenya Juga Menghadirkan Berbagai Cameo Menarik Seperti Tahanan, Petugas Kebersihan, Hingga Karakter Unik Lainnya Yang Menambah Keseruan. Dengan Gaya Penyajian Yang Ringan, Menghibur, Dan Penuh Humor, Ijin, Ndan Tetap Konsisten Menyampaikan Fakta Aktual Dan Pesan Edukatif Kepada Penonton, Menjadikannya Tontonan Yang Informatif Sekaligus Mengundang Tawa.</desc>
+    <title>Ijin, Ndan!</title>
+    <desc>The program “Ijin, Ndan!” presents reports on criminal events with a relaxed and contextual approach. This program presents actual crime facts from a perspective that is closer to everyday life.</desc>
   </programme>
   <programme start="20261216233000 +0700" stop="20261217000000 +0700" channel="RTV.id">
-    <title lang="id">Boba (Bombastis Banget)</title>
-    <desc lang="id">Boba (Bombastis Banget) Merupakan Program Yang Berisi Informasi Ringan Yang Menyajikan Video-Video Bombastis Yang Viral, Lucu, Dan Unik Dari Sosial Media. Bisa Berupa Video Kejadian Yang Tidak Biasa Ataupun Video Yang Sedang Viral. Video-Video Tersebut Akan Dikomentari Dengan Menggunakan Vo (Voice Over) Dan Dikemas Dengan Editing Yang Kekinian.</desc>
+    <title>BOBA (Bombastis Banget)</title>
+    <desc>BOBA (Bombastis Banget)</desc>
   </programme>
   <programme start="20261217000000 +0700" stop="20261217003000 +0700" channel="RTV.id">
     <title lang="id">Boba (Bombastis Banget)</title>
@@ -24970,6 +24827,7 @@
   <programme start="20261217183000 +0700" stop="20261217203000 +0700" channel="RTV.id">
     <title lang="id">Spongebob Squarepants</title>
     <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/HBslhQQlsj0Y5w6CabYouA30fJ4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5492072/477211.jpg" />
   </programme>
   <programme start="20261217203000 +0700" stop="20261217213000 +0700" channel="RTV.id">
     <title lang="id">Shinbi'S House</title>
@@ -25189,6 +25047,97 @@
     <desc lang="id">Dokudrama Fiksi Dari Kisah Nyata Yang Menggunakan Ilustrasi Ai. Sebuah Drama Dari Sudut Pandang Yang Lain Untuk Menelusuri Sisi Kemanusiaan Di Tengah Tragedy-Tragedi. Bukan Sekedar Tentang Suka Duka, Namun Tentang Perasaan Dan Perjuangan Insan Manusia Yang Harus Bangkit Merajut Harapan Indah Dari Titik Terendah.</desc>
   </programme>
   <programme start="20261219230000 +0700" stop="20261220000000 +0700" channel="RTV.id">
+    <title lang="id">Dunia Dalam Cerita</title>
+    <desc lang="id">Program TV Berjenis Informasi Documentary Yang Mengangkat Sejarah Dari Tokoh, Tempat, Dan Peristiwa Di Dunia Dan Dipaparkan Oleh Vo ( Voice Over ). Setiap Segmen Dikemas Secara Ringan Dengan Visual Menggunakan Ai.</desc>
+  </programme>
+  <programme start="20261220000000 +0700" stop="20261220010000 +0700" channel="RTV.id">
+    <title lang="id">Kokom (Kompilasi Komedi)</title>
+    <desc lang="id">Program Yang Berisikan Kompilasi Video-Video Lucu Yang Viral Di Sosial Media.</desc>
+  </programme>
+  <programme start="20261220010000 +0700" stop="20261220013000 +0700" channel="RTV.id">
+    <title lang="id">Terang Kasih</title>
+    <desc lang="id">Siraman Rohani Kristen Yang Berkaitan Dengan Kehidupan Untuk Mendekatkan Diri Kepada Tuhan Yesus Kristus. Program Ini Akan Dibagi Menjadi Beberapa Bagian, Antara Lain Kesaksian, Renungan, Serta Konseling Yang Akan Dipandu Oleh Dua Orang Host.</desc>
+  </programme>
+  <programme start="20261220013000 +0700" stop="20261220030000 +0700" channel="RTV.id">
+    <title lang="id">Movinesia</title>
+    <desc lang="id">Sebuah Program Yang Menghadirkan Sederet Film Pilihan Untuk Menemani Aktivitas Anda Dengan Dimeriahkan Oleh Para Pemain \u0026 Artis Papan Atas Berbakat, Dengan Cerita Ringan Seputar Kehidupan Remaja.</desc>
+  </programme>
+  <programme start="20261220030000 +0700" stop="20261220033000 +0700" channel="RTV.id">
+    <title lang="id">Ustadz On The Road</title>
+    <desc lang="id">Program Religi Yang Dipandu Oleh Seorang Host Dan Ustadz Yang Akan Memberikan Kajian Islami Dengan Treatment On The Road Disertai Dengan Study Kasus. Pembahasan Dilakukan Sepanjang Perjalanan Menuju Lokasi Sesuai Agenda Harian Ustadz. Program Ini Akan Disajikan Secara Ringan Dan Menyenangkan.</desc>
+  </programme>
+  <programme start="20261220033000 +0700" stop="20261220043000 +0700" channel="RTV.id">
+    <title lang="id">Super Wings</title>
+    <desc lang="id">Mengisahkan Perjuangan Jett Dan Timnya Dalam Melindungi Bumi Dan Luar Angkasa Dari Golden Boy, Yang Berhasil Mencuri Sumber Energi Kosmik Kuat Bernama Star Core. Dengan Kekuatan Star Core, Golden Boy Melompati Dimensi Ruang-Waktu Dan Mengancam Keseimbangan Alam Semesta. Untuk Menghentikannya, Tim Super Wings Harus Meluncurkan Markas Besar Ruang Angkasa Mereka, Menjelajahi Berbagai Dimensi Ekstrem, Hingga Terlibat Dalam Pertempuran Robot Raksasa Demi Merebut Kembali Energi Tersebut Dan Menyelamatkan Dunia.</desc>
+  </programme>
+  <programme start="20261220043000 +0700" stop="20261220050000 +0700" channel="RTV.id">
+    <title lang="id">Superbook</title>
+    <desc lang="id">Animasi Religi Kristen Yang Menceritakan Petualangan Seru Chris Dan Joy, Bersama Robot Mereka Gizmo. Melalui Sebuah Alat Bernama Superbook, Mereka Bertiga Mampu Menjelajah Lorong Waktu, Bertemu Dengan Tokoh-Tokoh Alkitab, Dan Menjadi Saksi Mata Sejarah. Melalui Petualangan Mereka Inilah, Superbook Membawa Pesan Alkitab Kepada Generasi Anak-Anak Di Era Digital.</desc>
+  </programme>
+  <programme start="20261220050000 +0700" stop="20261220070000 +0700" channel="RTV.id">
+    <title lang="id">Bread Barbershop</title>
+    <desc lang="id">Bread, Seorang Tukang Cukur Jenius, Memecahkan Masalah Penampilan Dengan Keterampilan Memotong Rambutnya Yang Briliant. Sekarang Dia Hadir Untuk Memecahkan Masalah Para Bintang Di Bakery Town. Bertentangan Dengan Penampilan Mereka Yang Glamor Dan Bersinar, Para Selebriti Ini Menjalani Hari Yang Sangat Suram. Bread Dan Keluarganya Siap Membantu Para Selebriti Untuk Menemukan Lagi Kebahagiaan Mereka.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/sCu791KfZ-ztidcLaQShgikdOEw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/383637/e11604.png" />
+  </programme>
+  <programme start="20261220070000 +0700" stop="20261220073000 +0700" channel="RTV.id">
+    <title lang="id">Hunter X Hunter</title>
+    <desc lang="id">Kisah Hunter Hunter Berfokus Pada Seorang Anak Laki-Laki Bernama Gon Freecss, Yang Suatu Hari Menemukan Bahwa Ayahnya Yang Selama Ini Diberitahu Telah Meninggal, Masih Hidup Dan Sehat. Dia Mengetahui Bahwa Ayahnya, Ging Freecss, Adalah Seorang Hunter Legendaris. Terlepas Dari Kenyataan Bahwa Ayahnya Meninggalkan Gon Bersama Kerabatnya Untuk Mengejar Mimpinya, Gon Bertekad Untuk Mengikuti Jejak Ayahnya, Lulus Ujian Hunter, Dan Akhirnya Menemukan Ayahnya Untuk Membuktikan Dirinya Sebagai Hunter Dengan Haknya Sendiri.</desc>
+  </programme>
+  <programme start="20261220073000 +0700" stop="20261220083000 +0700" channel="RTV.id">
+    <title lang="id">Yaiba - Samurai Legend</title>
+    <desc lang="id">Mengisahkan Petualangan Kurogane Yaiba, Seorang Bocah Liar Yang Dibesarkan Di Hutan Rimba Oleh Ayahnya Untuk Menjadi Seorang Samurai Sejati. Kehidupan Liarnya Berubah Total Saat Ia Harus Pindah Ke Kota Jepang Modern, Di Mana Ia Berteman Dengan Sayaka Mine Dan Masuk Ke Sekolah Formal.</desc>
+  </programme>
+  <programme start="20261220083000 +0700" stop="20261220090000 +0700" channel="RTV.id">
+    <title lang="id">Cai Yoo (Cerita Anak Indonesia Yoo Yoo Yoo)</title>
+    <desc lang="id">Program Hiburan Yang Edukatif Yang Disajikan Bagi Penonton Anak-Anak, Dipandu Oleh Seorang Host Yang Akan Mendatangi Sekolah-Sekolah Untuk Mengajak Siswa Bermain Sambil Belajar Bersama. Program Ini Akan Menampilkan Praktik Sains Dari Kakak Ilmuwan, Pertunjukan Dongeng, Hingga Pertunjukan Bakat Siswa Seperti Menyanyi, Menari, Berolahraga, Dll. Pada Setiap Bagian Program Terdapat Pembelajaran Bagi Siswa Yang Dikemas Lebih Menyenangkan.</desc>
+  </programme>
+  <programme start="20261220090000 +0700" stop="20261220103000 +0700" channel="RTV.id">
+    <title lang="id">Adit Sopo Jarwo</title>
+    <desc lang="id">Animasi Indonesia, Berisikan Kisah Kehidupan Sehari-Hari Masyarakat Indonesia Yang Dipenuhi Dengan Pengetahuan, Kelucuan, Kisah Persahabatan, Serta Nilai Persatuan, Kesatuan, Dan Kebudayaan. Tokoh Dalam Cerita Ini Diantaranya Adit (Tokoh Utama, Seorang Anak Laki-Laki), Adelya (Adik Adit), Teman-Teman Adit Yakni Dennis, Mitha, Dan Devi. Mereka Harus Berhadapan Dengan Duo Orang Dewasa (Sopo \u0026 Jarwo) Yang Selalu Mencari Celah Untuk Mendapat Keuntungan Tanpa Usaha. Perbedaan Paham Atau Cara Pandang Merupakan Bumbu Utama Yang Memicu Perseteruan Dan Kelucuan. Beruntung Di Antara Mereka Ada H. Udin, Ketua Rw Bijaksana Yang Selalu Menjadi Penengah Dan Memberikan Petuah Bijak Yang Disampaikan Dengan Ringan Serta Lugas Sehingga Mampu Mengembalikan Suasana Gaduh Menjadi Teduh.</desc>
+  </programme>
+  <programme start="20261220103000 +0700" stop="20261220110000 +0700" channel="RTV.id">
+    <title lang="id">Abrakadabra</title>
+    <desc lang="id">Abrakadabra Merupakan Sebuah Reality Show Yang Menghadirkan Hiburan Street Magician, Dimana Para Pesulap Akan Memberikan Keajaiban Dengan Trik-Trik Rahasia Yang Memukau Setiap Mata Di Sekitar Area Publik Untuk Mendapatkan Reaksi Kagum, Tak Percaya Dan Kaget Dari Penonton Maupun Semua Orang Yang Melihatnya Secara Langsung Di Lokasi.</desc>
+  </programme>
+  <programme start="20261220110000 +0700" stop="20261220123000 +0700" channel="RTV.id">
+    <title lang="id">Bread Barbershop</title>
+    <desc lang="id">Bread, Seorang Tukang Cukur Jenius, Memecahkan Masalah Penampilan Dengan Keterampilan Memotong Rambutnya Yang Briliant. Sekarang Dia Hadir Untuk Memecahkan Masalah Para Bintang Di Bakery Town. Bertentangan Dengan Penampilan Mereka Yang Glamor Dan Bersinar, Para Selebriti Ini Menjalani Hari Yang Sangat Suram. Bread Dan Keluarganya Siap Membantu Para Selebriti Untuk Menemukan Lagi Kebahagiaan Mereka.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/sCu791KfZ-ztidcLaQShgikdOEw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/383637/e11604.png" />
+  </programme>
+  <programme start="20261220123000 +0700" stop="20261220150000 +0700" channel="RTV.id">
+    <title lang="id">Spongebob Squarepants</title>
+    <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
+  </programme>
+  <programme start="20261220150000 +0700" stop="20261220173000 +0700" channel="RTV.id">
+    <title lang="id">Bread Barbershop</title>
+    <desc lang="id">Bread, Seorang Tukang Cukur Jenius, Memecahkan Masalah Penampilan Dengan Keterampilan Memotong Rambutnya Yang Briliant. Sekarang Dia Hadir Untuk Memecahkan Masalah Para Bintang Di Bakery Town. Bertentangan Dengan Penampilan Mereka Yang Glamor Dan Bersinar, Para Selebriti Ini Menjalani Hari Yang Sangat Suram. Bread Dan Keluarganya Siap Membantu Para Selebriti Untuk Menemukan Lagi Kebahagiaan Mereka.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/sCu791KfZ-ztidcLaQShgikdOEw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/383637/e11604.png" />
+  </programme>
+  <programme start="20261220173000 +0700" stop="20261220183000 +0700" channel="RTV.id">
+    <title lang="id">Adit Sopo Jarwo</title>
+    <desc lang="id">Animasi Indonesia, Berisikan Kisah Kehidupan Sehari-Hari Masyarakat Indonesia Yang Dipenuhi Dengan Pengetahuan, Kelucuan, Kisah Persahabatan, Serta Nilai Persatuan, Kesatuan, Dan Kebudayaan. Tokoh Dalam Cerita Ini Diantaranya Adit (Tokoh Utama, Seorang Anak Laki-Laki), Adelya (Adik Adit), Teman-Teman Adit Yakni Dennis, Mitha, Dan Devi. Mereka Harus Berhadapan Dengan Duo Orang Dewasa (Sopo \u0026 Jarwo) Yang Selalu Mencari Celah Untuk Mendapat Keuntungan Tanpa Usaha. Perbedaan Paham Atau Cara Pandang Merupakan Bumbu Utama Yang Memicu Perseteruan Dan Kelucuan. Beruntung Di Antara Mereka Ada H. Udin, Ketua Rw Bijaksana Yang Selalu Menjadi Penengah Dan Memberikan Petuah Bijak Yang Disampaikan Dengan Ringan Serta Lugas Sehingga Mampu Mengembalikan Suasana Gaduh Menjadi Teduh.</desc>
+  </programme>
+  <programme start="20261220183000 +0700" stop="20261220203000 +0700" channel="RTV.id">
+    <title lang="id">Spongebob Squarepants</title>
+    <desc lang="id">Berlatar Di Kota Bawah Laut Bikini Bottom, Serial Ini Mengikuti Petualangan Konyol Spongebob Squarepants, Spons Laut Kuning Yang Ceria Dan Bekerja Sebagai Koki Di Restoran Krusty Krab. Bersama Sahabat Polosnya, Patrick Star, Kepolosan Spongebob Kerap Membuat Kesal Tetangganya Yang Pemarah, Squidward, Sekaligus Harus Terus Menggagalkan Rencana Licik Plankton Untuk Mencuri Resep Rahasia Burger Krabby Patty Milik Bosnya Yang Pelit, Tuan Krabs.</desc>
+  </programme>
+  <programme start="20261220203000 +0700" stop="20261220213000 +0700" channel="RTV.id">
+    <title lang="id">Shinbi'S House</title>
+    <desc lang="id">Petualangan Koo Hari, Doori, Dan Goblin Shinbi Berlanjut Di Tengah Kemunculan Makhluk-Makhluk Supranatural Baru Serta Wabah Misterius Bermata Merah (Red Eye) Yang Mulai Mengancam Warga. Saat Bahaya Semakin Besar, Kekuatan Ghost Ball Mereka Mengalami Kerusakan Dan Tidak Bisa Diandalkan Seperti Biasa. Kondisi Ini Memaksa Hari Beserta Teman-Temannya Untuk Berjuang Lebih Mandiri Demi Menghentikan Penyebaran Wabah Dan Menghadapi Musuh Terkuat Mereka, Lamia.</desc>
+  </programme>
+  <programme start="20261220213000 +0700" stop="20261220220000 +0700" channel="RTV.id">
+    <title lang="id">Boba (Bombastis Banget)</title>
+    <desc lang="id">Boba (Bombastis Banget) Merupakan Program Yang Berisi Informasi Ringan Yang Menyajikan Video-Video Bombastis Yang Viral, Lucu, Dan Unik Dari Sosial Media. Bisa Berupa Video Kejadian Yang Tidak Biasa Ataupun Video Yang Sedang Viral. Video-Video Tersebut Akan Dikomentari Dengan Menggunakan Vo (Voice Over) Dan Dikemas Dengan Editing Yang Kekinian.</desc>
+  </programme>
+  <programme start="20261220220000 +0700" stop="20261220223000 +0700" channel="RTV.id">
+    <title lang="id">Obral (Obrolan Viral)</title>
+    <desc lang="id">Obral (Obrolan Viral) Merupakan Program Informasi Yang Dipandu Oleh Dua Host Untuk Menyajikan Berita Terkini, Video Viral Dan Membahas Hal-Hal Unik Yang Dibicarakan Publik Secara Santai Dan Unik Dengan Format Semi Podcast Ala Radio Show.</desc>
+  </programme>
+  <programme start="20261220223000 +0700" stop="20261220230000 +0700" channel="RTV.id">
+    <title lang="id">Harapan Indah</title>
+    <desc lang="id">Dokudrama Fiksi Dari Kisah Nyata Yang Menggunakan Ilustrasi Ai. Sebuah Drama Dari Sudut Pandang Yang Lain Untuk Menelusuri Sisi Kemanusiaan Di Tengah Tragedy-Tragedi. Bukan Sekedar Tentang Suka Duka, Namun Tentang Perasaan Dan Perjuangan Insan Manusia Yang Harus Bangkit Merajut Harapan Indah Dari Titik Terendah.</desc>
+  </programme>
+  <programme start="20261220230000 +0700" stop="20261220235900 +0700" channel="RTV.id">
     <title lang="id">Dunia Dalam Cerita</title>
     <desc lang="id">Program TV Berjenis Informasi Documentary Yang Mengangkat Sejarah Dari Tokoh, Tempat, Dan Peristiwa Di Dunia Dan Dipaparkan Oleh Vo ( Voice Over ). Setiap Segmen Dikemas Secara Ringan Dengan Visual Menggunakan Ai.</desc>
   </programme>
@@ -25443,47 +25392,21 @@
     <title lang="id">Fivb Club World Championship Men (LIVE)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE).</desc>
   </programme>
-  <programme start="20261216000000 +0700" stop="20261216020000 +0700" channel="RCTI.id">
-    <title lang="id">Jangan Bercerai Bunda</title>
-  </programme>
-  <programme start="20261216020000 +0700" stop="20261216040000 +0700" channel="RCTI.id">
-    <title lang="id">Roman Picisan</title>
-  </programme>
-  <programme start="20261216040000 +0700" stop="20261216051500 +0700" channel="RCTI.id">
-    <title lang="id">Roman Picisan</title>
-  </programme>
-  <programme start="20261216051500 +0700" stop="20261216054500 +0700" channel="RCTI.id">
-    <title lang="id">Seputar iNews</title>
-  </programme>
-  <programme start="20261216054500 +0700" stop="20261216084500 +0700" channel="RCTI.id">
-    <title lang="id">Preman Pensiun Deui</title>
-  </programme>
-  <programme start="20261216084500 +0700" stop="20261216101500 +0700" channel="RCTI.id">
-    <title lang="id">Terbaik Itu Kamu Serazi</title>
-  </programme>
-  <programme start="20261216101500 +0700" stop="20261216104500 +0700" channel="RCTI.id">
-    <title lang="id">Go Spot Eksklusif</title>
-  </programme>
-  <programme start="20261216104500 +0700" stop="20261216120000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Janji Selamanya</title>
-  </programme>
-  <programme start="20261216120000 +0700" stop="20261216173000 +0700" channel="RCTI.id">
-    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
-  </programme>
-  <programme start="20261216173000 +0700" stop="20261216183000 +0700" channel="RCTI.id">
-    <title lang="id">Tertulis Untuk Kita</title>
-  </programme>
   <programme start="20261216183000 +0700" stop="20261216210000 +0700" channel="RCTI.id">
-    <title lang="id">ACC Shopee Cup: BOR Vs RAT (L)</title>
+    <title>Program RCTI.id</title>
+    <desc>RCTI offers a variety of programs including drama series, box office movies, sports events, talent shows, and various infotainment programs.</desc>
   </programme>
   <programme start="20261216210000 +0700" stop="20261216220000 +0700" channel="RCTI.id">
-    <title lang="id">Terbaik Itu Kamu</title>
+    <title>Terbaik Itu Kamu (RCTI)</title>
+    <desc>Sera must bear the consequences of a mistake she never made, while Kenzi struggles with guilt over the incident that changed Sera’s life. As the truth begins to unfold, can everything still be made right?</desc>
   </programme>
   <programme start="20261216220000 +0700" stop="20261216233000 +0700" channel="RCTI.id">
-    <title lang="id">Terbelenggu Rindu Amira</title>
+    <title>Terbelenggu Rindu Amira</title>
+    <desc>A story about Amira, a beautiful, kind-hearted woman who always saw life in a positive light. Her life was going smoothly until the death of her husband and daughter, along with a series of relentless hardships, left her struggling to move forward.</desc>
   </programme>
   <programme start="20261216233000 +0700" stop="20261217000000 +0700" channel="RCTI.id">
-    <title lang="id">Terikat Takdir (Bhootu)</title>
+    <title>Terikat Takdir (Bhootu)</title>
+    <desc>Bhootu is a cheerful little ghost who loves helping people. Although her good intentions often lead to funny situations and unexpected trouble, she brings happiness and warmth to everyone around her.</desc>
   </programme>
   <programme start="20261217000000 +0700" stop="20261217020000 +0700" channel="RCTI.id">
     <title lang="id">Jangan Bercerai Bunda</title>
@@ -25509,11 +25432,8 @@
   <programme start="20261217104500 +0700" stop="20261217120000 +0700" channel="RCTI.id">
     <title lang="id">Terikat Janji Selamanya</title>
   </programme>
-  <programme start="20261217120000 +0700" stop="20261217173000 +0700" channel="RCTI.id">
+  <programme start="20261217120000 +0700" stop="20261217181500 +0700" channel="RCTI.id">
     <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
-  </programme>
-  <programme start="20261217173000 +0700" stop="20261217181500 +0700" channel="RCTI.id">
-    <title lang="id">Tertulis Untuk Kita</title>
   </programme>
   <programme start="20261217181500 +0700" stop="20261217210000 +0700" channel="RCTI.id">
     <title lang="id">ACC Shopee Cup: PSB Vs JDT (L)</title>
@@ -25528,40 +25448,31 @@
     <title lang="id">Terikat Takdir (Bhootu)</title>
   </programme>
   <programme start="20261218000000 +0700" stop="20261218020000 +0700" channel="RCTI.id">
-    <title>Jangan Bercerai Bunda</title>
-    <desc>Jangan Bercerai Bunda</desc>
+    <title lang="id">Jangan Bercerai Bunda</title>
   </programme>
   <programme start="20261218020000 +0700" stop="20261218040000 +0700" channel="RCTI.id">
-    <title>Roman Picisan</title>
-    <desc>After graduating from high school, Roman (Arbani Yasiz) continued his studies in the Netherlands and forced to distance himself from Wulan (Adinda Azani). The romance between them starts to change when other girls appear in Roman's life.</desc>
+    <title lang="id">Roman Picisan</title>
   </programme>
   <programme start="20261218040000 +0700" stop="20261218051500 +0700" channel="RCTI.id">
-    <title>Roman Picisan</title>
-    <desc>After graduating from high school, Roman (Arbani Yasiz) continued his studies in the Netherlands and forced to distance himself from Wulan (Adinda Azani). The romance between them starts to change when other girls appear in Roman's life.</desc>
+    <title lang="id">Roman Picisan</title>
   </programme>
   <programme start="20261218051500 +0700" stop="20261218054500 +0700" channel="RCTI.id">
-    <title>Seputar iNews</title>
-    <desc>Seputar iNews delivers the latest news from Indonesia and around the world, covering politics, business, law, society, sports, and major events. Presented with speed, accuracy, and in-depth reporting to keep viewers well informed.</desc>
+    <title lang="id">Seputar iNews</title>
   </programme>
   <programme start="20261218054500 +0700" stop="20261218084500 +0700" channel="RCTI.id">
-    <title>Preman Pensiun Deui</title>
-    <desc>Preman Pensiun Deui</desc>
+    <title lang="id">Preman Pensiun Deui</title>
   </programme>
   <programme start="20261218084500 +0700" stop="20261218101500 +0700" channel="RCTI.id">
-    <title>Terbaik Itu Kamu Serazi</title>
-    <desc>Sera, the daughter of a cosmetics company owner, is framed for a murder she did not commit and sentenced to five years in prison. After her release, she fights to restore her reputation, uncover the truth, and reclaim the life stolen from her.</desc>
+    <title lang="id">Terbaik Itu Kamu Serazi</title>
   </programme>
   <programme start="20261218101500 +0700" stop="20261218104500 +0700" channel="RCTI.id">
-    <title>Go Spot Ekslusif (RCTI)</title>
-    <desc>Go Spot Eksklusif features exclusive entertainment news, celebrity stories, and special reports, delivering the latest updates in a light, engaging, and informative format.</desc>
+    <title lang="id">Go Spot Eksklusif</title>
   </programme>
   <programme start="20261218104500 +0700" stop="20261218120000 +0700" channel="RCTI.id">
-    <title>Terikat Janji Selamanya</title>
-    <desc>Terikat Janji Selamanya</desc>
+    <title lang="id">Terikat Janji Selamanya</title>
   </programme>
   <programme start="20261218120000 +0700" stop="20261218173000 +0700" channel="RCTI.id">
-    <title>Ikatan Cinta Aldebaran And Andin</title>
-    <desc>A special compilation of Aldebaran and Andin’s emotional love story, from misunderstandings and sacrifices to their unwavering fight for their family.</desc>
+    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
   </programme>
   <programme start="20261218173000 +0700" stop="20261218190000 +0700" channel="RCTI.id">
     <title lang="id">Tertulis Untuk Kita</title>
@@ -25578,47 +25489,25 @@
   <programme start="20261218233000 +0700" stop="20261219000000 +0700" channel="RCTI.id">
     <title lang="id">Terikat Takdir (Bhootu)</title>
   </programme>
-  <programme start="20261216010000 +0700" stop="20261216023000 +0700" channel="ANTV.id">
-    <title lang="id">Garis Tangan</title>
-  </programme>
-  <programme start="20261216023000 +0700" stop="20261216033000 +0700" channel="ANTV.id">
-    <title lang="id">Karma</title>
-  </programme>
-  <programme start="20261216033000 +0700" stop="20261216043000 +0700" channel="ANTV.id">
-    <title lang="id">Bikin Mewek</title>
-  </programme>
-  <programme start="20261216043000 +0700" stop="20261216060000 +0700" channel="ANTV.id">
-    <title lang="id">Hati Ke Hati Bersama Mamah...</title>
-  </programme>
-  <programme start="20261216060000 +0700" stop="20261216093000 +0700" channel="ANTV.id">
-    <title lang="id">Radha Mohan</title>
-  </programme>
-  <programme start="20261216093000 +0700" stop="20261216130000 +0700" channel="ANTV.id">
-    <title lang="id">Jawan</title>
-  </programme>
-  <programme start="20261216130000 +0700" stop="20261216140000 +0700" channel="ANTV.id">
-    <title lang="id">Mannat</title>
-  </programme>
-  <programme start="20261216140000 +0700" stop="20261216153000 +0700" channel="ANTV.id">
-    <title lang="id">Jhanak</title>
-  </programme>
-  <programme start="20261216153000 +0700" stop="20261216171500 +0700" channel="ANTV.id">
-    <title lang="id">Sayali</title>
-  </programme>
   <programme start="20261216171500 +0700" stop="20261216191500 +0700" channel="ANTV.id">
-    <title lang="id">Tutur Tinular 1</title>
+    <title>Tutur Tinular 1</title>
+    <desc>Tutur Tinular 1</desc>
   </programme>
   <programme start="20261216191500 +0700" stop="20261216201500 +0700" channel="ANTV.id">
-    <title lang="id">Pursuit Of Jade</title>
+    <title>Pursuit Of Jade</title>
+    <desc>Changyu Fan and Zheng Xie enter a fake marriage for separate reasons, but their love grows. Separated by conflict, they reunite on the battlefield, fighting together for justice, truth, and their love.</desc>
   </programme>
   <programme start="20261216201500 +0700" stop="20261216213000 +0700" channel="ANTV.id">
-    <title lang="id">Santet 2: Wanita Harimau</title>
+    <title>Santet 2: Wanita Harimau</title>
+    <desc>Santet 2: Wanita Harimau</desc>
   </programme>
   <programme start="20261216213000 +0700" stop="20261216233000 +0700" channel="ANTV.id">
-    <title lang="id">Dreadnaught</title>
+    <title>Dreadnaught</title>
+    <desc>Mousy, the laundry guy, is attacked several times by an angry theatre troupe member. Although he survives, his friend doesn't. So, he overcomes his cowardice and decides to avenge his friend's death.</desc>
   </programme>
   <programme start="20261216233000 +0700" stop="20261217010000 +0700" channel="ANTV.id">
-    <title lang="id">Bidadari Pulau Misteri</title>
+    <title>Bidadari Pulau Misteri</title>
+    <desc>Evan (Albern Sultan) and Gesti (Khadjah Shyalimar) are a couple who are doing a pre-wedding photo shoot on an island known as “Ghost Island” or “Island of Death.” The island is famous for the ghost of a woman carrying a machete and wearing a wedding dress. The couple didn’t go alone; they were accompanied by Roman (Gian Sugianto), a photographer; Remi (Mongol Stres), a flamboyant makeup artist; Vidi (Cariesta Maya), Gesti’s cousin; and a woman named Tilda (Nadia Zuhra).</desc>
   </programme>
   <programme start="20261217010000 +0700" stop="20261217023000 +0700" channel="ANTV.id">
     <title lang="id">Garis Tangan</title>
