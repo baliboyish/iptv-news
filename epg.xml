@@ -7864,101 +7864,62 @@
     <icon src="https://metadata-static.plex.tv/c/gracenote/ce67023b14e0ec2258df9b341ddc7bec.jpg" />
     <episode-num system="onscreen">S26 E5</episode-num>
   </programme>
-  <programme start="20261230190000 +0700" stop="20261230200000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
-  </programme>
-  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="FoxNews.us">
-    <title>America's Newsroom</title>
-    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
-  </programme>
-  <programme start="20261230220000 +0700" stop="20261230230000 +0700" channel="FoxNews.us">
-    <title>America's Newsroom</title>
-    <desc>Bill Hemmer and Dana Perino cover current events happening around the nation and the world; guests pertinent to the news topics are interviewed and viewer emails are also answered by the anchors and guests.</desc>
-  </programme>
-  <programme start="20261230230000 +0700" stop="20261231000000 +0700" channel="FoxNews.us">
-    <title>The Faulkner Focus</title>
-    <desc>Harris Faulkner anchors this new weekday series which provides insight and perspective into the latest political stories.</desc>
-  </programme>
   <programme start="20261231000000 +0700" stop="20261231010000 +0700" channel="FoxNews.us">
-    <title>Outnumbered</title>
-    <desc>A news show featuring the top headlines of the day, from pop culture to politics, with a panel of four women vs. one man.</desc>
+    <title lang="id">Outnumbered</title>
   </programme>
   <programme start="20261231010000 +0700" stop="20261231020000 +0700" channel="FoxNews.us">
-    <title>America Reports</title>
-    <desc>Took over the 1pm 3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co anchor of America's Newsroom (2007) from 9am 11am ET.</desc>
+    <title lang="id">America Reports</title>
   </programme>
   <programme start="20261231020000 +0700" stop="20261231030000 +0700" channel="FoxNews.us">
-    <title>America Reports</title>
-    <desc>Took over the 1pm 3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co anchor of America's Newsroom (2007) from 9am 11am ET.</desc>
+    <title lang="id">America Reports</title>
   </programme>
   <programme start="20261231030000 +0700" stop="20261231040000 +0700" channel="FoxNews.us">
-    <title>The Story</title>
-    <desc>Martha MacCallum brings you the Story of our times, with her tough but fair interviews and straightforward analysis. The Story captures the voices you want to hear from in these consequential times, and the people at the center of every breaking and history shaping moment.</desc>
+    <title lang="id">The Story</title>
   </programme>
   <programme start="20261231040000 +0700" stop="20261231050000 +0700" channel="FoxNews.us">
-    <title>The Will Cain Show</title>
-    <desc>Join Will Cain as he tackles the latest headlines from his unique perspective along with thought provoking long form interviews with leading figures.</desc>
+    <title lang="id">The Will Cain Show</title>
   </programme>
   <programme start="20261231050000 +0700" stop="20261231060000 +0700" channel="FoxNews.us">
-    <title>The Five</title>
-    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
+    <title lang="id">The Five</title>
   </programme>
   <programme start="20261231060000 +0700" stop="20261231070000 +0700" channel="FoxNews.us">
-    <title>Special Report With Bret Baier</title>
-    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
+    <title lang="id">Special Report With Bret Baier</title>
   </programme>
   <programme start="20261231070000 +0700" stop="20261231080000 +0700" channel="FoxNews.us">
-    <title>The Ingraham Angle</title>
-    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
+    <title lang="id">The Ingraham Angle</title>
   </programme>
   <programme start="20261231080000 +0700" stop="20261231090000 +0700" channel="FoxNews.us">
-    <title>Jesse Watters Primetime</title>
-    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
+    <title lang="id">Jesse Watters Primetime</title>
   </programme>
   <programme start="20261231090000 +0700" stop="20261231100000 +0700" channel="FoxNews.us">
-    <title>Hannity</title>
-    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
+    <title lang="id">Hannity</title>
   </programme>
   <programme start="20261231100000 +0700" stop="20261231110000 +0700" channel="FoxNews.us">
-    <title>Gutfeld!</title>
-    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
+    <title lang="id">Gutfeld!</title>
   </programme>
   <programme start="20261231110000 +0700" stop="20261231120000 +0700" channel="FoxNews.us">
-    <title>Fox News At Night</title>
-    <desc>Fox News debuts its first late night weekday show. Shannon Bream moves from the afternoon to anchor the nightly series.</desc>
+    <title lang="id">Fox News At Night</title>
   </programme>
   <programme start="20261231120000 +0700" stop="20261231130000 +0700" channel="FoxNews.us">
-    <title>The Five</title>
-    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
+    <title lang="id">The Five</title>
   </programme>
   <programme start="20261231130000 +0700" stop="20261231140000 +0700" channel="FoxNews.us">
-    <title>Jesse Watters Primetime</title>
-    <desc>Jesse Watters speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
+    <title lang="id">Jesse Watters Primetime</title>
   </programme>
   <programme start="20261231140000 +0700" stop="20261231150000 +0700" channel="FoxNews.us">
-    <title>Hannity</title>
-    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
+    <title lang="id">Hannity</title>
   </programme>
   <programme start="20261231150000 +0700" stop="20261231160000 +0700" channel="FoxNews.us">
-    <title>Gutfeld!</title>
-    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
+    <title lang="id">Gutfeld!</title>
   </programme>
   <programme start="20261231160000 +0700" stop="20261231170000 +0700" channel="FoxNews.us">
-    <title>Fox News At Night</title>
-    <desc>Fox News debuts its first late night weekday show. Shannon Bream moves from the afternoon to anchor the nightly series.</desc>
+    <title lang="id">Fox News At Night</title>
   </programme>
   <programme start="20261231170000 +0700" stop="20261231180000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends First (L)</title>
-    <desc>Watch your favorite hosts report on the day's headlines and latest news in health, legal issues, politics and lifestyle.</desc>
+    <title lang="id">Fox &amp; Friends First</title>
   </programme>
   <programme start="20261231180000 +0700" stop="20261231190000 +0700" channel="FoxNews.us">
-    <title>Fox And Friends</title>
-    <desc>A morning news show that includes interviews, features and banter among the hosts.</desc>
+    <title lang="id">Fox &amp; Friends</title>
   </programme>
   <programme start="20261231190000 +0700" stop="20261231200000 +0700" channel="FoxNews.us">
     <title>Fox And Friends</title>
@@ -7981,142 +7942,168 @@
     <desc>Harris Faulkner anchors this new weekday series which provides insight and perspective into the latest political stories.</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270101010000 +0700" channel="FoxNews.us">
-    <title lang="id">Outnumbered</title>
+    <title>Outnumbered</title>
+    <desc>A news show featuring the top headlines of the day, from pop culture to politics, with a panel of four women vs. one man.</desc>
   </programme>
   <programme start="20270101010000 +0700" stop="20270101020000 +0700" channel="FoxNews.us">
-    <title lang="id">America Reports</title>
+    <title>America Reports</title>
+    <desc>Took over the 1pm 3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co anchor of America's Newsroom (2007) from 9am 11am ET.</desc>
   </programme>
   <programme start="20270101020000 +0700" stop="20270101030000 +0700" channel="FoxNews.us">
-    <title lang="id">America Reports</title>
+    <title>America Reports</title>
+    <desc>Took over the 1pm 3pm ET time slots from Outnumbered Overtime with Harris Faulkner (2017) and The Daily Briefing with Dana Perino (2017), with Faulkner beginning her new show The Faulkner Focus (2021) at 11am ET and Perino becoming co anchor of America's Newsroom (2007) from 9am 11am ET.</desc>
   </programme>
   <programme start="20270101030000 +0700" stop="20270101040000 +0700" channel="FoxNews.us">
-    <title lang="id">The Story</title>
+    <title>The Story</title>
+    <desc>Martha MacCallum brings you the Story of our times, with her tough but fair interviews and straightforward analysis. The Story captures the voices you want to hear from in these consequential times, and the people at the center of every breaking and history shaping moment.</desc>
   </programme>
   <programme start="20270101040000 +0700" stop="20270101050000 +0700" channel="FoxNews.us">
-    <title lang="id">The Will Cain Show</title>
+    <title>The Will Cain Show</title>
+    <desc>Join Will Cain as he tackles the latest headlines from his unique perspective along with thought provoking long form interviews with leading figures.</desc>
   </programme>
   <programme start="20270101050000 +0700" stop="20270101060000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five</title>
+    <title>The Five</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20270101060000 +0700" stop="20270101070000 +0700" channel="FoxNews.us">
-    <title lang="id">Special Report With Bret Baier</title>
+    <title>Special Report With Bret Baier</title>
+    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
   </programme>
   <programme start="20270101070000 +0700" stop="20270101080000 +0700" channel="FoxNews.us">
-    <title lang="id">Ruthless</title>
+    <title>Ruthless</title>
+    <desc>A political talk show featuring four conservative commentators who discuss American politics, elections, government policies, and current affairs with sharp analysis, humor, and behind the scenes insights from Washington.</desc>
   </programme>
   <programme start="20270101080000 +0700" stop="20270101090000 +0700" channel="FoxNews.us">
-    <title lang="id">Who Can Forget 2026</title>
+    <title>Who Can Forget 2026</title>
+    <desc>A humorous year end retrospective featuring Fox News personalities Trace Gallagher, Griff Jenkins, Tomi Lahren, and others as they revisit the most memorable news headlines and pop culture moments of 2026.</desc>
   </programme>
   <programme start="20270101090000 +0700" stop="20270101100000 +0700" channel="FoxNews.us">
-    <title lang="id">A New Year With Kat &amp; Tyrus</title>
+    <title>A New Year With Kat And Tyrus</title>
+    <desc>Tyrus and Kat Timpf will host A New Year with Kat And Tyrus to look back at their favorite stories and videos of 2025.</desc>
   </programme>
   <programme start="20270101100000 +0700" stop="20270101110000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five Special</title>
+    <title>The Five Special</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20270101110000 +0700" stop="20270101120000 +0700" channel="FoxNews.us">
-    <title lang="id">Jimmy Failla's All-American</title>
+    <title>Jimmy Failla's All American</title>
+    <desc>Jimmy Failla, Tomi Lahren, reality TV star Jon Taffer, and comedians Aaron Berg and Charles McBee count down to the year's end.</desc>
   </programme>
   <programme start="20270101120000 +0700" stop="20270101130000 +0700" channel="FoxNews.us">
-    <title lang="id">A New Year With Kat &amp; Tyrus</title>
+    <title>A New Year With Kat And Tyrus</title>
+    <desc>Tyrus and Kat Timpf will host A New Year with Kat And Tyrus to look back at their favorite stories and videos of 2025.</desc>
   </programme>
   <programme start="20270101130000 +0700" stop="20270101140000 +0700" channel="FoxNews.us">
-    <title lang="id">Who Can Forget 2026</title>
+    <title>Who Can Forget 2026</title>
+    <desc>A humorous year end retrospective featuring Fox News personalities Trace Gallagher, Griff Jenkins, Tomi Lahren, and others as they revisit the most memorable news headlines and pop culture moments of 2026.</desc>
   </programme>
   <programme start="20270101140000 +0700" stop="20270101150000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five</title>
+    <title>The Five</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20270101150000 +0700" stop="20270101160000 +0700" channel="FoxNews.us">
-    <title lang="id">Jimmy Failla's All-American</title>
+    <title>Jimmy Failla's All American</title>
+    <desc>Jimmy Failla, Tomi Lahren, reality TV star Jon Taffer, and comedians Aaron Berg and Charles McBee count down to the year's end.</desc>
   </programme>
   <programme start="20270101160000 +0700" stop="20270101170000 +0700" channel="FoxNews.us">
-    <title lang="id">A New Year With Kat &amp; Tyrus</title>
+    <title>A New Year With Kat And Tyrus</title>
+    <desc>Tyrus and Kat Timpf will host A New Year with Kat And Tyrus to look back at their favorite stories and videos of 2025.</desc>
   </programme>
   <programme start="20270101170000 +0700" stop="20270101180000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five</title>
+    <title>The Five</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
-  <programme start="20270101180000 +0700" stop="20270101190000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
-  </programme>
-  <programme start="20270101190000 +0700" stop="20270101200000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
-  </programme>
-  <programme start="20270101200000 +0700" stop="20270101210000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends</title>
+  <programme start="20270101180000 +0700" stop="20270101210000 +0700" channel="FoxNews.us">
+    <title>Fox And Friends (L)</title>
+    <desc>A morning news program covering the latest developments in politics, business, weather, sports, and entertainment, featuring interviews, live reports, and discussions with hosts and guests.</desc>
   </programme>
   <programme start="20270101210000 +0700" stop="20270101220000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270101220000 +0700" stop="20270101230000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270101230000 +0700" stop="20270102000000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270102010000 +0700" channel="FoxNews.us">
-    <title lang="id">Outnumbered</title>
+    <title>Outnumbered</title>
+    <desc>A news show featuring the top headlines of the day, from pop culture to politics, with a panel of four women vs. one man.</desc>
   </programme>
   <programme start="20270102010000 +0700" stop="20270102020000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270102020000 +0700" stop="20270102030000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270102030000 +0700" stop="20270102040000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox News Live</title>
+    <title>Fox News Live</title>
+    <desc>Fox News Live on Fox News Channel reports the latest national and world news. Get expert insight on health, politics and military matters.</desc>
   </programme>
   <programme start="20270102040000 +0700" stop="20270102050000 +0700" channel="FoxNews.us">
-    <title lang="id">The Will Cain Show Spc.</title>
+    <title>The Will Cain Show Spc.</title>
+    <desc>After partnering with Ryen Russillo in 2017, Will Cain finally anchors his own weekday sports show. This program airs on radio and ESPN News at 3 PM ET.</desc>
   </programme>
   <programme start="20270102050000 +0700" stop="20270102060000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five Special</title>
+    <title>The Five Special</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20270102060000 +0700" stop="20270102070000 +0700" channel="FoxNews.us">
-    <title lang="id">Special Report With Bret Baier</title>
+    <title>Special Report With Bret Baier</title>
+    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
   </programme>
   <programme start="20270102070000 +0700" stop="20270102080000 +0700" channel="FoxNews.us">
-    <title lang="id">The Ingraham Angle</title>
+    <title>The Ingraham Angle</title>
+    <desc>Longtime Fox News contributor Laura Ingraham anchors the 10 PM slot with this new weekday series.</desc>
   </programme>
   <programme start="20270102080000 +0700" stop="20270102090000 +0700" channel="FoxNews.us">
-    <title lang="id">Jesse Watters Primetime Spc.</title>
+    <title>Jesse Watters Primetime Spc.</title>
+    <desc>Jesse Watters Primetime Special Edition, Jesse speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
   </programme>
   <programme start="20270102090000 +0700" stop="20270102100000 +0700" channel="FoxNews.us">
-    <title lang="id">Hannity</title>
+    <title>Hannity</title>
+    <desc>Sean Hannity is a multimedia superstar, spending four hours a day every day reaching out to millions of Americans on radio, television and the Internet.</desc>
   </programme>
   <programme start="20270102100000 +0700" stop="20270102110000 +0700" channel="FoxNews.us">
-    <title lang="id">Gutfeld!</title>
+    <title>Gutfeld!</title>
+    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
   </programme>
   <programme start="20270102110000 +0700" stop="20270102120000 +0700" channel="FoxNews.us">
-    <title lang="id">Special Report With Bret Baier</title>
+    <title>Special Report With Bret Baier</title>
+    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
   </programme>
   <programme start="20270102120000 +0700" stop="20270102130000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five Special</title>
+    <title>The Five Special</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
   <programme start="20270102130000 +0700" stop="20270102140000 +0700" channel="FoxNews.us">
-    <title lang="id">Jesse Watters Primetime Spc.</title>
+    <title>Jesse Watters Primetime Spc.</title>
+    <desc>Jesse Watters Primetime Special Edition, Jesse speaks with newsmakers from across the country to give Americans a show where straight talk is the only talk.</desc>
   </programme>
   <programme start="20270102140000 +0700" stop="20270102150000 +0700" channel="FoxNews.us">
-    <title lang="id">Hannity Special</title>
+    <title>Hannity Special</title>
+    <desc>Featuring clips of the numerous town halls that Hannity participated in across the country, including the town hall at the Texas border with Gov. Greg Abbott and former President Donald Trump;</desc>
   </programme>
   <programme start="20270102150000 +0700" stop="20270102160000 +0700" channel="FoxNews.us">
-    <title lang="id">Gutfeld! Special</title>
+    <title>Gutfeld! Special</title>
+    <desc>Late night show with author, comedian and television host and producer Greg Gutfeld, offering up satirical political and social commentary with a weekly panel of guests.</desc>
   </programme>
   <programme start="20270102160000 +0700" stop="20270102170000 +0700" channel="FoxNews.us">
-    <title lang="id">Special Report With Bret Baier</title>
+    <title>Special Report With Bret Baier</title>
+    <desc>A look at the day's top news headlines and panel discussion hosted by Bret Baier.</desc>
   </programme>
   <programme start="20270102170000 +0700" stop="20270102180000 +0700" channel="FoxNews.us">
-    <title lang="id">The Five Special</title>
+    <title>The Five Special</title>
+    <desc>A talk show news program featuring a rotating panel of mostly conservative contributors discussing current political and pop culture issues.</desc>
   </programme>
-  <programme start="20270102180000 +0700" stop="20270102190000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends Weekend</title>
-  </programme>
-  <programme start="20270102190000 +0700" stop="20270102200000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends Weekend</title>
-  </programme>
-  <programme start="20270102200000 +0700" stop="20270102210000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends Weekend</title>
-  </programme>
-  <programme start="20270102210000 +0700" stop="20270102220000 +0700" channel="FoxNews.us">
-    <title lang="id">Fox &amp; Friends Weekend</title>
+  <programme start="20270102180000 +0700" stop="20270102220000 +0700" channel="FoxNews.us">
+    <title>Fox And Friends Weekend (L)</title>
+    <desc>FOX And Friends Weekend, hosted by Campos Duffy, Hurt, and Jenkins, highlights news, entertainment, politics, and sports.</desc>
   </programme>
   <programme start="20270102220000 +0700" stop="20270102230000 +0700" channel="FoxNews.us">
     <title lang="id">Saturday In America</title>
@@ -15277,155 +15264,308 @@
     <title>Program Metro TV.id</title>
     <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
+  <programme start="20270101210000 +0700" stop="20270101210500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101210500 +0700" stop="20270101220000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101220000 +0700" stop="20270101220500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101220500 +0700" stop="20270101223000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101223000 +0700" stop="20270101230000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101230000 +0700" stop="20270101230500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101230500 +0700" stop="20270101233000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270101233000 +0700" stop="20270102000000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
   <programme start="20270102000000 +0700" stop="20270102000500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102000500 +0700" stop="20270102003000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102003000 +0700" stop="20270102010000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102010000 +0700" stop="20270102010500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102010500 +0700" stop="20270102011500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102010500 +0700" stop="20270102013000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102011500 +0700" stop="20270102013000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102013000 +0700" stop="20270102014500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102013000 +0700" stop="20270102020000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102014500 +0700" stop="20270102020000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102020000 +0700" stop="20270102020500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102020500 +0700" stop="20270102023000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102023000 +0700" stop="20270102030000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102030000 +0700" stop="20270102030500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102030500 +0700" stop="20270102033000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102033000 +0700" stop="20270102040000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102040000 +0700" stop="20270102040500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102040500 +0700" stop="20270102043000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102043000 +0700" stop="20270102050000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102050000 +0700" stop="20270102050500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102050500 +0700" stop="20270102053000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102053000 +0700" stop="20270102060000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102060000 +0700" stop="20270102063000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102060000 +0700" stop="20270102060500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102060500 +0700" stop="20270102063000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102063000 +0700" stop="20270102070000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102070000 +0700" stop="20270102070500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102070500 +0700" stop="20270102073000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102073000 +0700" stop="20270102080000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102080000 +0700" stop="20270102080500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102080500 +0700" stop="20270102083000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102083000 +0700" stop="20270102090000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102083000 +0700" stop="20270102085500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102085500 +0700" stop="20270102090000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102090000 +0700" stop="20270102090500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102090500 +0700" stop="20270102093000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102093000 +0700" stop="20270102100000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102100000 +0700" stop="20270102100500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102100500 +0700" stop="20270102103000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102103000 +0700" stop="20270102110000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102110000 +0700" stop="20270102110500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102110500 +0700" stop="20270102113000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102113000 +0700" stop="20270102120000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102120000 +0700" stop="20270102123000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102123000 +0700" stop="20270102125500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102125500 +0700" stop="20270102130000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102130000 +0700" stop="20270102132500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102132500 +0700" stop="20270102133000 +0700" channel="MetroTV.id">
     <title lang="id">Program Metro TV</title>
   </programme>
-  <programme start="20270102123000 +0700" stop="20270102130000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102133000 +0700" stop="20270102135500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102130000 +0700" stop="20270102130500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
-  </programme>
-  <programme start="20270102130500 +0700" stop="20270102133000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
-  </programme>
-  <programme start="20270102133000 +0700" stop="20270102140000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102135500 +0700" stop="20270102140000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102140000 +0700" stop="20270102140500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102140500 +0700" stop="20270102143000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102140500 +0700" stop="20270102142500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102143000 +0700" stop="20270102150000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102142500 +0700" stop="20270102143000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102143000 +0700" stop="20270102145500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102145500 +0700" stop="20270102150000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102150000 +0700" stop="20270102150500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
-  <programme start="20270102150500 +0700" stop="20270102153000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+  <programme start="20270102150500 +0700" stop="20270102152500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102152500 +0700" stop="20270102153000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102153000 +0700" stop="20270102160000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102160000 +0700" stop="20270102160500 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102160500 +0700" stop="20270102163000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270102163000 +0700" stop="20270102170000 +0700" channel="MetroTV.id">
-    <title lang="id">Program Metro TV</title>
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102170000 +0700" stop="20270102173000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102173000 +0700" stop="20270102180000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102180000 +0700" stop="20270102183000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102183000 +0700" stop="20270102190000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102190000 +0700" stop="20270102190500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102190500 +0700" stop="20270102193000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102193000 +0700" stop="20270102194500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102194500 +0700" stop="20270102200000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102200000 +0700" stop="20270102200500 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102200500 +0700" stop="20270102203000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
+  </programme>
+  <programme start="20270102203000 +0700" stop="20270102210000 +0700" channel="MetroTV.id">
+    <title>Program Metro TV.id</title>
+    <desc>The first news television station in Indonesia that broadcasts news and information to all corners of Indonesia, as well as airing a variety of informational programs on technological advances, health, general knowledge, arts and culture, and other topics to educate the nation.</desc>
   </programme>
   <programme start="20270103000000 +0700" stop="20270103000500 +0700" channel="MetroTV.id">
     <title lang="id">Program Metro TV</title>
@@ -16027,66 +16167,6 @@
   <programme start="20270106163000 +0700" stop="20270106170000 +0700" channel="MetroTV.id">
     <title lang="id">Program Metro TV</title>
   </programme>
-  <programme start="20261230010000 +0700" stop="20261230020000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261230020000 +0700" stop="20261230023000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261230023000 +0700" stop="20261230031500 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261230031500 +0700" stop="20261230041500 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261230041500 +0700" stop="20261230060000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Pagi</title>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230063000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Pagi 2</title>
-  </programme>
-  <programme start="20261230063000 +0700" stop="20261230083000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="tvOne.id">
-    <title lang="id">Hidup Sehat</title>
-  </programme>
-  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="tvOne.id">
-    <title lang="id">Inspirasi Pagi</title>
-  </programme>
-  <programme start="20261230093000 +0700" stop="20261230110000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Pagi</title>
-  </programme>
-  <programme start="20261230110000 +0700" stop="20261230123000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Siang</title>
-  </programme>
-  <programme start="20261230123000 +0700" stop="20261230140000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Siang</title>
-  </programme>
-  <programme start="20261230140000 +0700" stop="20261230150000 +0700" channel="tvOne.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261230150000 +0700" stop="20261230160000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Merah Putih</title>
-  </programme>
-  <programme start="20261230160000 +0700" stop="20261230180000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
-  </programme>
-  <programme start="20261230180000 +0700" stop="20261230200000 +0700" channel="tvOne.id">
-    <title lang="id">Apa Kabar Indonesia Malam</title>
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261230210000 +0700" stop="20261230220000 +0700" channel="tvOne.id">
-    <title lang="id">Indonesia Business Forum</title>
-  </programme>
-  <programme start="20261230220000 +0700" stop="20261230233000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Arena Malam</title>
-  </programme>
-  <programme start="20261230233000 +0700" stop="20261231003000 +0700" channel="tvOne.id">
-    <title lang="id">Kabar Petang</title>
-  </programme>
   <programme start="20261231003000 +0700" stop="20261231020000 +0700" channel="tvOne.id">
     <title lang="id">Kabar Petang</title>
   </programme>
@@ -16144,42 +16224,72 @@
   <programme start="20261231213000 +0700" stop="20270101000000 +0700" channel="tvOne.id">
     <title lang="id">Indonesia Menyambut 2027</title>
   </programme>
-  <programme start="20270101010000 +0700" stop="20270101040000 +0700" channel="tvOne.id">
+  <programme start="20270101000000 +0700" stop="20270101000500 +0700" channel="tvOne.id">
     <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
+    <desc>tvOne, a national private television network in Indonesia that focuses on news and sports content.</desc>
   </programme>
-  <programme start="20270101040000 +0700" stop="20270101070000 +0700" channel="tvOne.id">
+  <programme start="20270101000500 +0700" stop="20270101003000 +0700" channel="tvOne.id">
     <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
+    <desc>tvOne, a national private television network in Indonesia that focuses on news and sports content.</desc>
   </programme>
-  <programme start="20270101070000 +0700" stop="20270101083000 +0700" channel="tvOne.id">
+  <programme start="20270101003000 +0700" stop="20270101010000 +0700" channel="tvOne.id">
+    <title>Program tvOne.id</title>
+    <desc>tvOne, a national private television network in Indonesia that focuses on news and sports content.</desc>
+  </programme>
+  <programme start="20270101010000 +0700" stop="20270101023000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
   </programme>
-  <programme start="20270101083000 +0700" stop="20270101100000 +0700" channel="tvOne.id">
-    <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
-  </programme>
-  <programme start="20270101100000 +0700" stop="20270101130000 +0700" channel="tvOne.id">
-    <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
-  </programme>
-  <programme start="20270101130000 +0700" stop="20270101140000 +0700" channel="tvOne.id">
+  <programme start="20270101023000 +0700" stop="20270101030000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
   </programme>
-  <programme start="20270101140000 +0700" stop="20270101160000 +0700" channel="tvOne.id">
-    <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
-  </programme>
-  <programme start="20270101160000 +0700" stop="20270101190000 +0700" channel="tvOne.id">
-    <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
-  </programme>
-  <programme start="20270101190000 +0700" stop="20270101200000 +0700" channel="tvOne.id">
+  <programme start="20270101030000 +0700" stop="20270101033000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
   </programme>
-  <programme start="20270101200000 +0700" stop="20270101220000 +0700" channel="tvOne.id">
+  <programme start="20270101033000 +0700" stop="20270101040000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101040000 +0700" stop="20270101060000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101060000 +0700" stop="20270101063000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101063000 +0700" stop="20270101083000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101083000 +0700" stop="20270101093000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101093000 +0700" stop="20270101100000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101100000 +0700" stop="20270101110000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101110000 +0700" stop="20270101123000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101123000 +0700" stop="20270101140000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101140000 +0700" stop="20270101150000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101150000 +0700" stop="20270101160000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101160000 +0700" stop="20270101180000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101180000 +0700" stop="20270101200000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101200000 +0700" stop="20270101213000 +0700" channel="tvOne.id">
+    <title lang="id">Program tvOne</title>
+  </programme>
+  <programme start="20270101213000 +0700" stop="20270101220000 +0700" channel="tvOne.id">
     <title>Program tvOne.id</title>
-    <desc>TVOne Event</desc>
+    <desc>tvOne, a national private television network in Indonesia that focuses on news and sports content.</desc>
   </programme>
   <programme start="20270101220000 +0700" stop="20270101223000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
@@ -16510,100 +16620,6 @@
   </programme>
   <programme start="20270106230000 +0700" stop="20270107000000 +0700" channel="tvOne.id">
     <title lang="id">Program tvOne</title>
-  </programme>
-  <programme start="20261230000000 +0700" stop="20261230004500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261230004500 +0700" stop="20261230014500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore</title>
-  </programme>
-  <programme start="20261230014500 +0700" stop="20261230024500 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261230024500 +0700" stop="20261230033000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News</title>
-  </programme>
-  <programme start="20261230033000 +0700" stop="20261230040000 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261230040000 +0700" stop="20261230041500 +0700" channel="iNews.id">
-    <title lang="id">Realita</title>
-  </programme>
-  <programme start="20261230041500 +0700" stop="20261230053000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261230053000 +0700" stop="20261230054000 +0700" channel="iNews.id">
-    <title lang="id">Indonesia Raya</title>
-  </programme>
-  <programme start="20261230054000 +0700" stop="20261230060000 +0700" channel="iNews.id">
-    <title lang="id">iNews Pagi (L)</title>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230061500 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport Pagi (L)</title>
-  </programme>
-  <programme start="20261230061500 +0700" stop="20261230063000 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="iNews.id">
-    <title lang="id">iNews Update</title>
-  </programme>
-  <programme start="20261230070000 +0700" stop="20261230071500 +0700" channel="iNews.id">
-    <title lang="id">Special Report</title>
-  </programme>
-  <programme start="20261230071500 +0700" stop="20261230081500 +0700" channel="iNews.id">
-    <title lang="id">iNews Room Pagi (L)</title>
-  </programme>
-  <programme start="20261230081500 +0700" stop="20261230090000 +0700" channel="iNews.id">
-    <title lang="id">Lapor Polisi (L)</title>
-  </programme>
-  <programme start="20261230090000 +0700" stop="20261230100000 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="iNews.id">
-    <title lang="id">iNews Today (L)</title>
-  </programme>
-  <programme start="20261230110000 +0700" stop="20261230130000 +0700" channel="iNews.id">
-    <title lang="id">iNews Siang (L)</title>
-  </programme>
-  <programme start="20261230130000 +0700" stop="20261230133000 +0700" channel="iNews.id">
-    <title lang="id">Pemimpin Rakyat (L)</title>
-  </programme>
-  <programme start="20261230133000 +0700" stop="20261230144500 +0700" channel="iNews.id">
-    <title lang="id">Breaking News (L)</title>
-  </programme>
-  <programme start="20261230144500 +0700" stop="20261230161500 +0700" channel="iNews.id">
-    <title lang="id">Realita (L)</title>
-  </programme>
-  <programme start="20261230161500 +0700" stop="20261230190000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sore (L)</title>
-  </programme>
-  <programme start="20261230190000 +0700" stop="20261230190500 +0700" channel="iNews.id">
-    <title lang="id">iNews Terkini (L)</title>
-  </programme>
-  <programme start="20261230190500 +0700" stop="20261230200000 +0700" channel="iNews.id">
-    <title lang="id">iNews Room (L)</title>
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261230200500 +0700" channel="iNews.id">
-    <title lang="id">iNews Terkini (L)</title>
-  </programme>
-  <programme start="20261230200500 +0700" stop="20261230210000 +0700" channel="iNews.id">
-    <title lang="id">The Prime Show</title>
-  </programme>
-  <programme start="20261230210000 +0700" stop="20261230211000 +0700" channel="iNews.id">
-    <title lang="id">iNews Update (L)</title>
-  </programme>
-  <programme start="20261230211000 +0700" stop="20261230220000 +0700" channel="iNews.id">
-    <title lang="id">iNews Prime (L)</title>
-  </programme>
-  <programme start="20261230220000 +0700" stop="20261230221500 +0700" channel="iNews.id">
-    <title lang="id">Breaking Goals (L)</title>
-  </programme>
-  <programme start="20261230221500 +0700" stop="20261230233000 +0700" channel="iNews.id">
-    <title>iNews Malam (Live)</title>
-    <desc>A daily news program that airs every night, providing information on various topics ranging from politics, law, social issues, culture, economics, and sports, both domestic and international.</desc>
-  </programme>
-  <programme start="20261230233000 +0700" stop="20261231000000 +0700" channel="iNews.id">
-    <title lang="id">iNews Sport (L)</title>
   </programme>
   <programme start="20261231000000 +0700" stop="20261231003000 +0700" channel="iNews.id">
     <title lang="id">Breaking News</title>
@@ -17171,246 +17187,254 @@
   <programme start="20270106233000 +0700" stop="20270107000000 +0700" channel="iNews.id">
     <title lang="id">iNews Sport (L)</title>
   </programme>
-  <programme start="20261230173000 +0700" stop="20261230193000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230193000 +0700" stop="20261230203000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230203000 +0700" stop="20261230213000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230213000 +0700" stop="20261230223000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230223000 +0700" stop="20261230230000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230230000 +0700" stop="20261230233000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261230233000 +0700" stop="20261231000000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
   <programme start="20261231000000 +0700" stop="20261231010000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Berita Utama</title>
   </programme>
   <programme start="20261231010000 +0700" stop="20261231023000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Kompas Petang</title>
   </programme>
   <programme start="20261231023000 +0700" stop="20261231030000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Jurnal Merah Putih</title>
   </programme>
   <programme start="20261231030000 +0700" stop="20261231040000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Kalam Hati</title>
   </programme>
   <programme start="20261231040000 +0700" stop="20261231043000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Borgol</title>
   </programme>
   <programme start="20261231043000 +0700" stop="20261231063000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Kompas Pagi</title>
   </programme>
   <programme start="20261231063000 +0700" stop="20261231070000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Jurnal Nusantara</title>
   </programme>
   <programme start="20261231070000 +0700" stop="20261231093000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+    <title lang="id">Sapa Indonesia Pagi</title>
   </programme>
-  <programme start="20261231093000 +0700" stop="20261231103000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
+  <programme start="20261231093000 +0700" stop="20261231100000 +0700" channel="KompasTV.id">
+    <title lang="id">Newsroom Rewind 2026</title>
   </programme>
-  <programme start="20261231103000 +0700" stop="20261231110000 +0700" channel="KompasTV.id">
+  <programme start="20261231100000 +0700" stop="20261231110000 +0700" channel="KompasTV.id">
     <title lang="id">Breaking News</title>
   </programme>
   <programme start="20261231110000 +0700" stop="20261231130000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231130000 +0700" stop="20261231140000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231140000 +0700" stop="20261231143000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231143000 +0700" stop="20261231150000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231150000 +0700" stop="20261231153000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231153000 +0700" stop="20261231155900 +0700" channel="KompasTV.id">
-    <title lang="id">Borgol</title>
-  </programme>
-  <programme start="20261231155900 +0700" stop="20261231160000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231160000 +0700" stop="20261231173000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231173000 +0700" stop="20261231190000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231190000 +0700" stop="20261231203000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231203000 +0700" stop="20261231220000 +0700" channel="KompasTV.id">
-    <title>Program Kompas TV.id</title>
-    <desc>Kompas TV, a trusted independent Indonesian news television station, features news, adventure And knowledge, and entertainment programs that prioritize quality.</desc>
-  </programme>
-  <programme start="20261231220000 +0700" stop="20270101000000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Tahun Baru 2027</title>
-  </programme>
-  <programme start="20270101000000 +0700" stop="20270101010000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
-  </programme>
-  <programme start="20270101010000 +0700" stop="20270101023000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Petang</title>
-  </programme>
-  <programme start="20270101023000 +0700" stop="20270101030000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Merah Putih</title>
-  </programme>
-  <programme start="20270101030000 +0700" stop="20270101040000 +0700" channel="KompasTV.id">
-    <title lang="id">Kalam Hati</title>
-  </programme>
-  <programme start="20270101040000 +0700" stop="20270101043000 +0700" channel="KompasTV.id">
-    <title lang="id">Borgol</title>
-  </programme>
-  <programme start="20270101043000 +0700" stop="20270101063000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Pagi</title>
-  </programme>
-  <programme start="20270101063000 +0700" stop="20270101070000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Nusantara</title>
-  </programme>
-  <programme start="20270101070000 +0700" stop="20270101093000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Indonesia Pagi</title>
-  </programme>
-  <programme start="20270101093000 +0700" stop="20270101100000 +0700" channel="KompasTV.id">
-    <title lang="id">Just For Laughs</title>
-  </programme>
-  <programme start="20270101100000 +0700" stop="20270101110000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
-  </programme>
-  <programme start="20270101110000 +0700" stop="20270101130000 +0700" channel="KompasTV.id">
     <title lang="id">Kompas Siang</title>
   </programme>
-  <programme start="20270101130000 +0700" stop="20270101140000 +0700" channel="KompasTV.id">
+  <programme start="20261231130000 +0700" stop="20261231140000 +0700" channel="KompasTV.id">
     <title lang="id">Sapa Indonesia Siang</title>
   </programme>
-  <programme start="20270101140000 +0700" stop="20270101143000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Sport</title>
+  <programme start="20261231140000 +0700" stop="20261231143000 +0700" channel="KompasTV.id">
+    <title lang="id">Berkas Kompas</title>
   </programme>
-  <programme start="20270101143000 +0700" stop="20270101150000 +0700" channel="KompasTV.id">
+  <programme start="20261231143000 +0700" stop="20261231150000 +0700" channel="KompasTV.id">
     <title lang="id">Jurnal Nusantara</title>
   </programme>
-  <programme start="20270101150000 +0700" stop="20270101153000 +0700" channel="KompasTV.id">
+  <programme start="20261231150000 +0700" stop="20261231152900 +0700" channel="KompasTV.id">
     <title lang="id">Jurnal Merah Putih</title>
   </programme>
-  <programme start="20270101153000 +0700" stop="20270101160000 +0700" channel="KompasTV.id">
+  <programme start="20261231152900 +0700" stop="20261231155900 +0700" channel="KompasTV.id">
     <title lang="id">Borgol</title>
   </programme>
-  <programme start="20270101160000 +0700" stop="20270101173000 +0700" channel="KompasTV.id">
+  <programme start="20261231160000 +0700" stop="20261231173000 +0700" channel="KompasTV.id">
     <title lang="id">Kompas Petang</title>
   </programme>
+  <programme start="20261231173000 +0700" stop="20261231193000 +0700" channel="KompasTV.id">
+    <title>Sapa Indonesia Malam</title>
+    <desc>Sapa Indonesia Malam</desc>
+  </programme>
+  <programme start="20261231193000 +0700" stop="20261231203000 +0700" channel="KompasTV.id">
+    <title>Berita Utama (Live)</title>
+    <desc>A news program that presents the latest coverage of national and international events, politics, social issues, economics, and important information for Indonesian viewers.</desc>
+  </programme>
+  <programme start="20261231203000 +0700" stop="20261231213000 +0700" channel="KompasTV.id">
+    <title>Breaking News</title>
+    <desc>Breaking News</desc>
+  </programme>
+  <programme start="20261231213000 +0700" stop="20270101000000 +0700" channel="KompasTV.id">
+    <title>Sapa Tahun Baru 2027</title>
+    <desc>Sapa Tahun Baru 2027 is a special program celebrating the transition into the new year with entertainment, exciting performances, and festive moments. The program invites viewers to enjoy the year end celebration and welcome 2027 with joy and optimism.</desc>
+  </programme>
+  <programme start="20270101000000 +0700" stop="20270101010000 +0700" channel="KompasTV.id">
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
+  </programme>
+  <programme start="20270101010000 +0700" stop="20270101023000 +0700" channel="KompasTV.id">
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
+  </programme>
+  <programme start="20270101023000 +0700" stop="20270101030000 +0700" channel="KompasTV.id">
+    <title>Jurnal Merah Putih</title>
+    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
+  </programme>
+  <programme start="20270101030000 +0700" stop="20270101040000 +0700" channel="KompasTV.id">
+    <title>Kalam Hati</title>
+    <desc>Kalam Hati</desc>
+  </programme>
+  <programme start="20270101040000 +0700" stop="20270101043000 +0700" channel="KompasTV.id">
+    <title>Borgol</title>
+    <desc>Borgol</desc>
+  </programme>
+  <programme start="20270101043000 +0700" stop="20270101063000 +0700" channel="KompasTV.id">
+    <title>Kompas Pagi</title>
+    <desc>Kompas Pagi</desc>
+  </programme>
+  <programme start="20270101063000 +0700" stop="20270101070000 +0700" channel="KompasTV.id">
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
+  </programme>
+  <programme start="20270101070000 +0700" stop="20270101093000 +0700" channel="KompasTV.id">
+    <title>Sapa Indonesia Pagi</title>
+    <desc>Sapa Indonesia Pagi</desc>
+  </programme>
+  <programme start="20270101093000 +0700" stop="20270101100000 +0700" channel="KompasTV.id">
+    <title>Just For Laughs</title>
+    <desc>Just For Laughs</desc>
+  </programme>
+  <programme start="20270101100000 +0700" stop="20270101110000 +0700" channel="KompasTV.id">
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
+  </programme>
+  <programme start="20270101110000 +0700" stop="20270101130000 +0700" channel="KompasTV.id">
+    <title>Kompas Siang</title>
+    <desc>Kompas Siang</desc>
+  </programme>
+  <programme start="20270101130000 +0700" stop="20270101140000 +0700" channel="KompasTV.id">
+    <title>Sapa Indonesia Siang</title>
+    <desc>Sapa Indonesia Siang</desc>
+  </programme>
+  <programme start="20270101140000 +0700" stop="20270101143000 +0700" channel="KompasTV.id">
+    <title>Kompas Sport</title>
+    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
+  </programme>
+  <programme start="20270101143000 +0700" stop="20270101150000 +0700" channel="KompasTV.id">
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
+  </programme>
+  <programme start="20270101150000 +0700" stop="20270101153000 +0700" channel="KompasTV.id">
+    <title>Jurnal Merah Putih</title>
+    <desc>An investigative documentary program on Kompas TV that explores significant and intriguing issues in Indonesia.</desc>
+  </programme>
+  <programme start="20270101153000 +0700" stop="20270101160000 +0700" channel="KompasTV.id">
+    <title>Borgol</title>
+    <desc>Borgol</desc>
+  </programme>
+  <programme start="20270101160000 +0700" stop="20270101173000 +0700" channel="KompasTV.id">
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
+  </programme>
   <programme start="20270101173000 +0700" stop="20270101190000 +0700" channel="KompasTV.id">
-    <title lang="id">Sapa Indonesia Malam</title>
+    <title>Sapa Indonesia Malam</title>
+    <desc>Sapa Indonesia Malam</desc>
   </programme>
   <programme start="20270101190000 +0700" stop="20270101203000 +0700" channel="KompasTV.id">
-    <title lang="id">Berita Utama</title>
+    <title>Berita Utama (Live)</title>
+    <desc>A news program that presents the latest coverage of national and international events, politics, social issues, economics, and important information for Indonesian viewers.</desc>
   </programme>
   <programme start="20270101203000 +0700" stop="20270101220000 +0700" channel="KompasTV.id">
-    <title lang="id">Bola Liar</title>
+    <title>Bola Liar</title>
+    <desc>Bola Liar</desc>
   </programme>
   <programme start="20270101220000 +0700" stop="20270101230000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Malam</title>
+    <title>Kompas Malam</title>
+    <desc>Kompas Malam</desc>
   </programme>
   <programme start="20270101230000 +0700" stop="20270101233000 +0700" channel="KompasTV.id">
-    <title lang="id">Kompas Sport</title>
+    <title>Kompas Sport</title>
+    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
   </programme>
   <programme start="20270101233000 +0700" stop="20270102000000 +0700" channel="KompasTV.id">
-    <title lang="id">Kilas Kompas</title>
+    <title>Kilas Kompas</title>
+    <desc>Kilas Kompas</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270102010000 +0700" channel="KompasTV.id">
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
+  </programme>
+  <programme start="20270102010000 +0700" stop="20270102023000 +0700" channel="KompasTV.id">
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
+  </programme>
+  <programme start="20270102023000 +0700" stop="20270102030000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
-  <programme start="20270102010000 +0700" stop="20270102020000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102030000 +0700" stop="20270102033000 +0700" channel="KompasTV.id">
+    <title>Kompas Malam</title>
+    <desc>Kompas Malam</desc>
   </programme>
-  <programme start="20270102020000 +0700" stop="20270102030000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102030000 +0700" stop="20270102040000 +0700" channel="KompasTV.id">
+  <programme start="20270102033000 +0700" stop="20270102040000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
   <programme start="20270102040000 +0700" stop="20270102043000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+    <title>Kompas Sport</title>
+    <desc>Kompas Sport delivers the latest sports news roundup: match highlights, expert analysis, athlete interviews, and updates on national and international leagues and tournaments.</desc>
   </programme>
   <programme start="20270102043000 +0700" stop="20270102063000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+    <title>Kompas Pagi Akhir Pekan</title>
+    <desc>Kompas Pagi Akhir Pekan</desc>
   </programme>
   <programme start="20270102063000 +0700" stop="20270102070000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
   </programme>
-  <programme start="20270102070000 +0700" stop="20270102093000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102070000 +0700" stop="20270102083000 +0700" channel="KompasTV.id">
+    <title>Sapa Indonesia Pagi</title>
+    <desc>Sapa Indonesia Pagi</desc>
   </programme>
-  <programme start="20270102093000 +0700" stop="20270102103000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102083000 +0700" stop="20270102090000 +0700" channel="KompasTV.id">
+    <title>Newsroom Rewind 2026</title>
+    <desc>Newsroom Rewind 2026 mengulas kembali berbagai peristiwa dan berita penting sepanjang tahun, mulai dari perkembangan politik, ekonomi, sosial, hingga berbagai isu lainnya.</desc>
   </programme>
-  <programme start="20270102103000 +0700" stop="20270102110000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102090000 +0700" stop="20270102093000 +0700" channel="KompasTV.id">
+    <title>Sustenesia</title>
+    <desc>Through warm storytelling and compelling visuals, Sustenesia delivers messages of courage, hope, and humanity that resonate with everyone.</desc>
   </programme>
-  <programme start="20270102110000 +0700" stop="20270102130000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102093000 +0700" stop="20270102110000 +0700" channel="KompasTV.id">
+    <title>Just For Laughs</title>
+    <desc>Just For Laughs</desc>
+  </programme>
+  <programme start="20270102110000 +0700" stop="20270102120000 +0700" channel="KompasTV.id">
+    <title>Kompas Siang</title>
+    <desc>Kompas Siang</desc>
+  </programme>
+  <programme start="20270102120000 +0700" stop="20270102123000 +0700" channel="KompasTV.id">
+    <title>Borgol</title>
+    <desc>Borgol</desc>
+  </programme>
+  <programme start="20270102123000 +0700" stop="20270102130000 +0700" channel="KompasTV.id">
+    <title>Jurnal Nusantara</title>
+    <desc>Jurnal Nusantara</desc>
   </programme>
   <programme start="20270102130000 +0700" stop="20270102140000 +0700" channel="KompasTV.id">
+    <title>Dipo Investigasi</title>
+    <desc>Dipo Investigasi</desc>
+  </programme>
+  <programme start="20270102140000 +0700" stop="20270102150000 +0700" channel="KompasTV.id">
+    <title>Berita Utama</title>
+    <desc>Berita Utama</desc>
+  </programme>
+  <programme start="20270102150000 +0700" stop="20270102160000 +0700" channel="KompasTV.id">
+    <title>Cerita Militer</title>
+    <desc>Cerita Militer</desc>
+  </programme>
+  <programme start="20270102160000 +0700" stop="20270102180000 +0700" channel="KompasTV.id">
+    <title>Kompas Petang</title>
+    <desc>Kompas Petang</desc>
+  </programme>
+  <programme start="20270102180000 +0700" stop="20270102193000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
-  <programme start="20270102140000 +0700" stop="20270102143000 +0700" channel="KompasTV.id">
+  <programme start="20270102193000 +0700" stop="20270102200000 +0700" channel="KompasTV.id">
+    <title>Sapa Indonesia Malam</title>
+    <desc>Sapa Indonesia Malam</desc>
+  </programme>
+  <programme start="20270102200000 +0700" stop="20270102203000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
-  <programme start="20270102143000 +0700" stop="20270102150000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
+  <programme start="20270102203000 +0700" stop="20270102210000 +0700" channel="KompasTV.id">
+    <title>Berita Utama (Live)</title>
+    <desc>A news program that presents the latest coverage of national and international events, politics, social issues, economics, and important information for Indonesian viewers.</desc>
   </programme>
-  <programme start="20270102150000 +0700" stop="20270102153000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102153000 +0700" stop="20270102160000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102160000 +0700" stop="20270102173000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102173000 +0700" stop="20270102193000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102193000 +0700" stop="20270102203000 +0700" channel="KompasTV.id">
-    <title lang="id">Program Kompas TV</title>
-  </programme>
-  <programme start="20270102203000 +0700" stop="20270102213000 +0700" channel="KompasTV.id">
+  <programme start="20270102210000 +0700" stop="20270102213000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
   <programme start="20270102213000 +0700" stop="20270102220000 +0700" channel="KompasTV.id">
@@ -17713,126 +17737,6 @@
   <programme start="20270106221500 +0700" stop="20270107003000 +0700" channel="KompasTV.id">
     <title lang="id">Program Kompas TV</title>
   </programme>
-  <programme start="20261229171500 +0700" stop="20261229174500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261229174500 +0700" stop="20261229190000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Hour</title>
-    <desc>CNN Indonesia News Hour</desc>
-  </programme>
-  <programme start="20261229190000 +0700" stop="20261229201500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Newsroom</title>
-    <desc>CNN Indonesia Newsroom</desc>
-  </programme>
-  <programme start="20261229201500 +0700" stop="20261229204500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261229204500 +0700" stop="20261229211500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261229211500 +0700" stop="20261229214500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Akhir Pekan</title>
-    <desc>Redaksi Akhir Pekan</desc>
-  </programme>
-  <programme start="20261229214500 +0700" stop="20261229223000 +0700" channel="CNNIndonesia.id">
-    <title>Gapai Kemuliaan</title>
-    <desc>Gapai Kemuliaan</desc>
-  </programme>
-  <programme start="20261229223000 +0700" stop="20261229233000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Pagi</title>
-    <desc>Redaksi Pagi</desc>
-  </programme>
-  <programme start="20261229233000 +0700" stop="20261230003000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia New Day</title>
-    <desc>CNN Indonesia New Day</desc>
-  </programme>
-  <programme start="20261230003000 +0700" stop="20261230013000 +0700" channel="CNNIndonesia.id">
-    <title>Good Morning</title>
-    <desc>Good Morning</desc>
-  </programme>
-  <programme start="20261230013000 +0700" stop="20261230020000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Pagi</title>
-    <desc>Redaksi Pagi</desc>
-  </programme>
-  <programme start="20261230020000 +0700" stop="20261230023000 +0700" channel="CNNIndonesia.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261230023000 +0700" stop="20261230030000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Today</title>
-    <desc>CNN Indonesia Today</desc>
-  </programme>
-  <programme start="20261230030000 +0700" stop="20261230040000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Business</title>
-    <desc>CNN Indonesia Business</desc>
-  </programme>
-  <programme start="20261230040000 +0700" stop="20261230053000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Hour</title>
-    <desc>CNN Indonesia News Hour</desc>
-  </programme>
-  <programme start="20261230053000 +0700" stop="20261230060000 +0700" channel="CNNIndonesia.id">
-    <title>World Now</title>
-    <desc>World Now</desc>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230064500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia New Day</title>
-    <desc>CNN Indonesia New Day</desc>
-  </programme>
-  <programme start="20261230064500 +0700" stop="20261230071500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Today</title>
-    <desc>CNN Indonesia Today</desc>
-  </programme>
-  <programme start="20261230071500 +0700" stop="20261230074500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi</title>
-    <desc>Redaksi</desc>
-  </programme>
-  <programme start="20261230074500 +0700" stop="20261230083000 +0700" channel="CNNIndonesia.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="CNNIndonesia.id">
-    <title>World Now</title>
-    <desc>World Now</desc>
-  </programme>
-  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261230093000 +0700" stop="20261230111500 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia Newsroom</title>
-    <desc>CNN Indonesia Newsroom</desc>
-  </programme>
-  <programme start="20261230111500 +0700" stop="20261230114500 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi</title>
-    <desc>Redaksi</desc>
-  </programme>
-  <programme start="20261230114500 +0700" stop="20261230120000 +0700" channel="CNNIndonesia.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261230120000 +0700" stop="20261230133000 +0700" channel="CNNIndonesia.id">
-    <title>Prime News</title>
-    <desc>Prime News</desc>
-  </programme>
-  <programme start="20261230133000 +0700" stop="20261230150000 +0700" channel="CNNIndonesia.id">
-    <title>Head To Head With Elvira</title>
-    <desc>Head To Head With Elvira</desc>
-  </programme>
-  <programme start="20261230150000 +0700" stop="20261230153000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi Malam</title>
-    <desc>Redaksi Malam</desc>
-  </programme>
-  <programme start="20261230153000 +0700" stop="20261230160000 +0700" channel="CNNIndonesia.id">
-    <title>Redaksi</title>
-    <desc>Redaksi</desc>
-  </programme>
-  <programme start="20261230160000 +0700" stop="20261230171500 +0700" channel="CNNIndonesia.id">
-    <title>Prime News</title>
-    <desc>Prime News</desc>
-  </programme>
   <programme start="20261230171500 +0700" stop="20261230174500 +0700" channel="CNNIndonesia.id">
     <title>Redaksi Malam</title>
     <desc>Redaksi Malam</desc>
@@ -18096,6 +18000,118 @@
   <programme start="20270101201500 +0700" stop="20270101204500 +0700" channel="CNNIndonesia.id">
     <title>Redaksi Malam</title>
     <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20270101204500 +0700" stop="20270101211500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
+  </programme>
+  <programme start="20270101211500 +0700" stop="20270101214500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+    <desc>Redaksi</desc>
+  </programme>
+  <programme start="20270101214500 +0700" stop="20270101223000 +0700" channel="CNNIndonesia.id">
+    <title>Gapai Kemuliaan</title>
+    <desc>Gapai Kemuliaan</desc>
+  </programme>
+  <programme start="20270101223000 +0700" stop="20270101233000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi Akhir Pekan</title>
+    <desc>Redaksi Pagi Akhir Pekan</desc>
+  </programme>
+  <programme start="20270101233000 +0700" stop="20270102003000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+    <desc>CNN Indonesia New Day</desc>
+  </programme>
+  <programme start="20270102003000 +0700" stop="20270102013000 +0700" channel="CNNIndonesia.id">
+    <title>Good Morning</title>
+    <desc>Good Morning</desc>
+  </programme>
+  <programme start="20270102013000 +0700" stop="20270102020000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi Akhir Pekan</title>
+    <desc>Redaksi Pagi Akhir Pekan</desc>
+  </programme>
+  <programme start="20270102020000 +0700" stop="20270102023000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20270102023000 +0700" stop="20270102030000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Today</title>
+    <desc>CNN Indonesia Today</desc>
+  </programme>
+  <programme start="20270102030000 +0700" stop="20270102033000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+    <desc>CNN Indonesia New Day</desc>
+  </programme>
+  <programme start="20270102033000 +0700" stop="20270102040000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Health</title>
+    <desc>CNN Indonesia Health</desc>
+  </programme>
+  <programme start="20270102040000 +0700" stop="20270102053000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Hour</title>
+    <desc>CNN Indonesia News Hour</desc>
+  </programme>
+  <programme start="20270102053000 +0700" stop="20270102060000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Sports</title>
+    <desc>CNN Indonesia Sports</desc>
+  </programme>
+  <programme start="20270102060000 +0700" stop="20270102070000 +0700" channel="CNNIndonesia.id">
+    <title>Insight With Desi Anwar</title>
+    <desc>Insight With Desi Anwar</desc>
+  </programme>
+  <programme start="20270102070000 +0700" stop="20270102071500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Today</title>
+    <desc>CNN Indonesia Today</desc>
+  </programme>
+  <programme start="20270102071500 +0700" stop="20270102081500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Akhir Pekan</title>
+    <desc>Redaksi Akhir Pekan</desc>
+  </programme>
+  <programme start="20270102081500 +0700" stop="20270102090000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20270102090000 +0700" stop="20270102111500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+    <desc>CNN Indonesia Newsroom</desc>
+  </programme>
+  <programme start="20270102111500 +0700" stop="20270102120000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Akhir Pekan</title>
+    <desc>Redaksi Akhir Pekan</desc>
+  </programme>
+  <programme start="20270102120000 +0700" stop="20270102133000 +0700" channel="CNNIndonesia.id">
+    <title>Prime News</title>
+    <desc>Prime News</desc>
+  </programme>
+  <programme start="20270102133000 +0700" stop="20270102140000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+    <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20270102140000 +0700" stop="20270102143000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20270102143000 +0700" stop="20270102150000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Drive</title>
+    <desc>CNN Indonesia Drive</desc>
+  </programme>
+  <programme start="20270102150000 +0700" stop="20270102154500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Akhir Pekan</title>
+    <desc>Redaksi Akhir Pekan</desc>
+  </programme>
+  <programme start="20270102154500 +0700" stop="20270102171500 +0700" channel="CNNIndonesia.id">
+    <title>Prime News</title>
+    <desc>Prime News</desc>
+  </programme>
+  <programme start="20270102171500 +0700" stop="20270102174500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+    <desc>Redaksi Malam</desc>
+  </programme>
+  <programme start="20270102174500 +0700" stop="20270102194500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+    <desc>CNN Indonesia Newsroom</desc>
+  </programme>
+  <programme start="20270102194500 +0700" stop="20270102211500 +0700" channel="CNNIndonesia.id">
+    <title>Prime News</title>
+    <desc>Prime News</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20261231003000 +0700" channel="BTV.id">
     <title lang="id">The Outdoor Sports Show</title>
@@ -20831,51 +20847,6 @@
     <title lang="id">Kok Bisa Viral</title>
     <desc lang="id">Kok Bisa Viral menyajikan ragam informasi/fakta unik dari dalam ataupun luar negeri secara urutan peringkat.</desc>
   </programme>
-  <programme start="20261230010000 +0700" stop="20261230023000 +0700" channel="SCTV.id">
-    <title lang="id">Mertuaku Musuh Bebuyutanku</title>
-  </programme>
-  <programme start="20261230023000 +0700" stop="20261230043000 +0700" channel="SCTV.id">
-    <title lang="id">Premier League (L)</title>
-  </programme>
-  <programme start="20261230043000 +0700" stop="20261230050000 +0700" channel="SCTV.id">
-    <title lang="id">Buser</title>
-  </programme>
-  <programme start="20261230050000 +0700" stop="20261230060000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Pagi (L)</title>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230071500 +0700" channel="SCTV.id">
-    <title lang="id">Hot Shot</title>
-  </programme>
-  <programme start="20261230071500 +0700" stop="20261230081500 +0700" channel="SCTV.id">
-    <title lang="id">Pop Up!</title>
-  </programme>
-  <programme start="20261230081500 +0700" stop="20261230100000 +0700" channel="SCTV.id">
-    <title lang="id">Jodohku Pangeran Masa Lalu</title>
-  </programme>
-  <programme start="20261230100000 +0700" stop="20261230120000 +0700" channel="SCTV.id">
-    <title lang="id">Cintanya Sewangi Mawar Gak...</title>
-  </programme>
-  <programme start="20261230120000 +0700" stop="20261230123000 +0700" channel="SCTV.id">
-    <title lang="id">Liputan 6 Siang (L)</title>
-  </programme>
-  <programme start="20261230123000 +0700" stop="20261230170000 +0700" channel="SCTV.id">
-    <title lang="id">Samudra Cinta</title>
-  </programme>
-  <programme start="20261230170000 +0700" stop="20261230181500 +0700" channel="SCTV.id">
-    <title lang="id">Cinta Seluas Samudra</title>
-  </programme>
-  <programme start="20261230181500 +0700" stop="20261230200000 +0700" channel="SCTV.id">
-    <title lang="id">Cahaya Bidadari</title>
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261230213000 +0700" channel="SCTV.id">
-    <title lang="id">Wajah Cinta Yang Lain</title>
-  </programme>
-  <programme start="20261230213000 +0700" stop="20261230224500 +0700" channel="SCTV.id">
-    <title lang="id">Kesetiaan</title>
-  </programme>
-  <programme start="20261230224500 +0700" stop="20261231010000 +0700" channel="SCTV.id">
-    <title lang="id">Ambyar Mak Byar</title>
-  </programme>
   <programme start="20261231010000 +0700" stop="20261231023000 +0700" channel="SCTV.id">
     <title lang="id">Cinta Pada Pandangan Kedua</title>
   </programme>
@@ -21215,86 +21186,6 @@
   <programme start="20270106231500 +0700" stop="20270107004800 +0700" channel="SCTV.id">
     <title lang="id">Program SCTV</title>
   </programme>
-  <programme start="20261229181500 +0700" stop="20261229190000 +0700" channel="TransTV.id">
-    <title>Lacak Kriminal</title>
-    <desc>Lacak Kriminal</desc>
-  </programme>
-  <programme start="20261229190000 +0700" stop="20261229200000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia Prime News</title>
-    <desc>CNN Indonesia Prime News</desc>
-  </programme>
-  <programme start="20261229200000 +0700" stop="20261229210000 +0700" channel="TransTV.id">
-    <title>Pondok Pak Cus</title>
-    <desc>Pondok Pak Cus</desc>
-  </programme>
-  <programme start="20261229210000 +0700" stop="20261229214000 +0700" channel="TransTV.id">
-    <title>86 The Series</title>
-    <desc>86 The Series</desc>
-  </programme>
-  <programme start="20261229214000 +0700" stop="20261229220000 +0700" channel="TransTV.id">
-    <title>Suara Hati</title>
-    <desc>Suara Hati</desc>
-  </programme>
-  <programme start="20261229220000 +0700" stop="20261229233000 +0700" channel="TransTV.id">
-    <title>Islam Itu Indah</title>
-    <desc>Islam Itu Indah</desc>
-  </programme>
-  <programme start="20261229233000 +0700" stop="20261230003000 +0700" channel="TransTV.id">
-    <title>Insert Pagi</title>
-    <desc>Insert Pagi</desc>
-  </programme>
-  <programme start="20261230003000 +0700" stop="20261230013000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia Good Morning</title>
-    <desc>CNN Indonesia Good Morning</desc>
-  </programme>
-  <programme start="20261230013000 +0700" stop="20261230033000 +0700" channel="TransTV.id">
-    <title>Pagi Pagi Ambyar</title>
-    <desc>Pagi Pagi Ambyar</desc>
-  </programme>
-  <programme start="20261230033000 +0700" stop="20261230053000 +0700" channel="TransTV.id">
-    <title>Insert</title>
-    <desc>Insert</desc>
-  </programme>
-  <programme start="20261230053000 +0700" stop="20261230070000 +0700" channel="TransTV.id">
-    <title>Brownis Obrolan Manis</title>
-    <desc>Brownis Obrolan Manis</desc>
-  </programme>
-  <programme start="20261230070000 +0700" stop="20261230080000 +0700" channel="TransTV.id">
-    <title>No Secret</title>
-    <desc>No Secret</desc>
-  </programme>
-  <programme start="20261230080000 +0700" stop="20261230090000 +0700" channel="TransTV.id">
-    <title>Insert Today</title>
-    <desc>Insert Today</desc>
-  </programme>
-  <programme start="20261230090000 +0700" stop="20261230093000 +0700" channel="TransTV.id">
-    <title>CNN Indonesia News Update</title>
-    <desc>CNN Indonesia News Update</desc>
-  </programme>
-  <programme start="20261230093000 +0700" stop="20261230103000 +0700" channel="TransTV.id">
-    <title>Insert Story</title>
-    <desc>Insert Story</desc>
-  </programme>
-  <programme start="20261230103000 +0700" stop="20261230114500 +0700" channel="TransTV.id">
-    <title>Bikin Laper</title>
-    <desc>Bikin Laper</desc>
-  </programme>
-  <programme start="20261230114500 +0700" stop="20261230124500 +0700" channel="TransTV.id">
-    <title>Kuis Digoda Digoyang Dangdut</title>
-    <desc>Kuis Digoda Digoyang Dangdut</desc>
-  </programme>
-  <programme start="20261230124500 +0700" stop="20261230144500 +0700" channel="TransTV.id">
-    <title>Bioskop Spesial TransTV The Expendables 4</title>
-    <desc>Bioskop Spesial TransTV The Expendables 4</desc>
-  </programme>
-  <programme start="20261230144500 +0700" stop="20261230164500 +0700" channel="TransTV.id">
-    <title>Bioskop TransTV Chappie</title>
-    <desc>Bioskop TransTV Chappie</desc>
-  </programme>
-  <programme start="20261230164500 +0700" stop="20261230181500 +0700" channel="TransTV.id">
-    <title>Bioskop TransTV The Marksman</title>
-    <desc>Bioskop TransTV The Marksman</desc>
-  </programme>
   <programme start="20261230181500 +0700" stop="20261230190000 +0700" channel="TransTV.id">
     <title>Lacak Kriminal</title>
     <desc>Lacak Kriminal</desc>
@@ -21479,58 +21370,111 @@
   <programme start="20270101195000 +0700" stop="20270101214500 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
   </programme>
-  <programme start="20270101214500 +0700" stop="20270101234500 +0700" channel="TransTV.id">
+  <programme start="20270101214500 +0700" stop="20270101220000 +0700" channel="TransTV.id">
+    <title>Perjalanan Tiga Wanita</title>
+    <desc>Perjalanan Tiga Wanita</desc>
+  </programme>
+  <programme start="20270101220000 +0700" stop="20270101234500 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
   </programme>
   <programme start="20270101234500 +0700" stop="20270102003000 +0700" channel="TransTV.id">
-    <title lang="id">Lacak Kriminal</title>
+    <title>Insert Pagi</title>
+    <desc>Insert Pagi</desc>
   </programme>
-  <programme start="20270102003000 +0700" stop="20270102050000 +0700" channel="TransTV.id">
-    <title lang="id">Progam Dini Hari</title>
+  <programme start="20270102003000 +0700" stop="20270102013000 +0700" channel="TransTV.id">
+    <title>CNN Indonesia Good Morning</title>
+    <desc>CNN Indonesia Good Morning</desc>
   </programme>
-  <programme start="20270102050000 +0700" stop="20270102063000 +0700" channel="TransTV.id">
+  <programme start="20270102013000 +0700" stop="20270102033000 +0700" channel="TransTV.id">
+    <title>Pagi Pagi Ambyar</title>
+    <desc>Pagi Pagi Ambyar</desc>
+  </programme>
+  <programme start="20270102033000 +0700" stop="20270102053000 +0700" channel="TransTV.id">
+    <title>Insert</title>
+    <desc>Insert</desc>
+  </programme>
+  <programme start="20270102053000 +0700" stop="20270102063000 +0700" channel="TransTV.id">
     <title lang="id">Islam Itu Indah</title>
   </programme>
-  <programme start="20270102063000 +0700" stop="20270102073000 +0700" channel="TransTV.id">
+  <programme start="20270102063000 +0700" stop="20270102070000 +0700" channel="TransTV.id">
+    <title>Brownis Obrolan Manis</title>
+    <desc>Brownis Obrolan Manis</desc>
+  </programme>
+  <programme start="20270102070000 +0700" stop="20270102073000 +0700" channel="TransTV.id">
     <title lang="id">Insert Pagi (L)</title>
   </programme>
-  <programme start="20270102073000 +0700" stop="20270102090000 +0700" channel="TransTV.id">
+  <programme start="20270102073000 +0700" stop="20270102080000 +0700" channel="TransTV.id">
+    <title>No Secret</title>
+    <desc>No Secret</desc>
+  </programme>
+  <programme start="20270102080000 +0700" stop="20270102090000 +0700" channel="TransTV.id">
     <title lang="id">Kajian Hati</title>
   </programme>
-  <programme start="20270102090000 +0700" stop="20270102100000 +0700" channel="TransTV.id">
-    <title lang="id">Arjuna Mencari Cinta</title>
+  <programme start="20270102090000 +0700" stop="20270102093000 +0700" channel="TransTV.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>CNN Indonesia News Update</desc>
   </programme>
-  <programme start="20270102100000 +0700" stop="20270102113000 +0700" channel="TransTV.id">
+  <programme start="20270102093000 +0700" stop="20270102103000 +0700" channel="TransTV.id">
+    <title>Insert Story</title>
+    <desc>Insert Story</desc>
+  </programme>
+  <programme start="20270102103000 +0700" stop="20270102113000 +0700" channel="TransTV.id">
     <title lang="id">Ambyar In Weekend</title>
   </programme>
-  <programme start="20270102113000 +0700" stop="20270102123000 +0700" channel="TransTV.id">
+  <programme start="20270102113000 +0700" stop="20270102114500 +0700" channel="TransTV.id">
+    <title>Bikin Laper</title>
+    <desc>Bikin Laper</desc>
+  </programme>
+  <programme start="20270102114500 +0700" stop="20270102123000 +0700" channel="TransTV.id">
     <title lang="id">Insert Siang</title>
   </programme>
-  <programme start="20270102123000 +0700" stop="20270102133000 +0700" channel="TransTV.id">
+  <programme start="20270102123000 +0700" stop="20270102124500 +0700" channel="TransTV.id">
+    <title>Kuis Digoda Digoyang Dangdut</title>
+    <desc>Kuis Digoda Digoyang Dangdut</desc>
+  </programme>
+  <programme start="20270102124500 +0700" stop="20270102133000 +0700" channel="TransTV.id">
     <title lang="id">The Little Talkchow</title>
   </programme>
-  <programme start="20270102133000 +0700" stop="20270102140000 +0700" channel="TransTV.id">
-    <title lang="id">Masak Anti Ribet</title>
+  <programme start="20270102133000 +0700" stop="20270102144500 +0700" channel="TransTV.id">
+    <title>Bioskop TransTV Bleeding Steel</title>
+    <desc>Bioskop TransTV Bleeding Steel</desc>
   </programme>
-  <programme start="20270102140000 +0700" stop="20270102150000 +0700" channel="TransTV.id">
+  <programme start="20270102144500 +0700" stop="20270102150000 +0700" channel="TransTV.id">
     <title lang="id">Brownis On The Weekend</title>
   </programme>
-  <programme start="20270102150000 +0700" stop="20270102160000 +0700" channel="TransTV.id">
-    <title lang="id">Insert Investigasi</title>
+  <programme start="20270102150000 +0700" stop="20270102164500 +0700" channel="TransTV.id">
+    <title>Bioskop TransTV 1911 Revolution</title>
+    <desc>Bioskop TransTV 1911 Revolution</desc>
   </programme>
-  <programme start="20270102160000 +0700" stop="20270102170000 +0700" channel="TransTV.id">
+  <programme start="20270102164500 +0700" stop="20270102170000 +0700" channel="TransTV.id">
     <title lang="id">Sehari Jadi Ratu</title>
   </programme>
-  <programme start="20270102170000 +0700" stop="20270102180000 +0700" channel="TransTV.id">
+  <programme start="20270102170000 +0700" stop="20270102172000 +0700" channel="TransTV.id">
+    <title>Lacak Kriminal</title>
+    <desc>Lacak Kriminal</desc>
+  </programme>
+  <programme start="20270102172000 +0700" stop="20270102180000 +0700" channel="TransTV.id">
     <title lang="id">Bikin Laper</title>
   </programme>
-  <programme start="20270102180000 +0700" stop="20270102190000 +0700" channel="TransTV.id">
+  <programme start="20270102180000 +0700" stop="20270102185000 +0700" channel="TransTV.id">
+    <title>CNN Indonesia Prime News</title>
+    <desc>CNN Indonesia Prime News</desc>
+  </programme>
+  <programme start="20270102185000 +0700" stop="20270102190000 +0700" channel="TransTV.id">
     <title lang="id">Insert Story</title>
   </programme>
-  <programme start="20270102190000 +0700" stop="20270102200000 +0700" channel="TransTV.id">
+  <programme start="20270102190000 +0700" stop="20270102195000 +0700" channel="TransTV.id">
+    <title>Berchandya</title>
+    <desc>Berchandya</desc>
+  </programme>
+  <programme start="20270102195000 +0700" stop="20270102200000 +0700" channel="TransTV.id">
     <title lang="id">Kejora Show</title>
   </programme>
-  <programme start="20270102200000 +0700" stop="20270102220000 +0700" channel="TransTV.id">
+  <programme start="20270102200000 +0700" stop="20270102213000 +0700" channel="TransTV.id">
+    <title>Bo Bo Ho</title>
+    <desc>Bo Bo Ho</desc>
+  </programme>
+  <programme start="20270102213000 +0700" stop="20270102220000 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
   </programme>
   <programme start="20270102220000 +0700" stop="20270103000000 +0700" channel="TransTV.id">
@@ -21734,92 +21678,6 @@
   <programme start="20270106231500 +0700" stop="20270107011500 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
   </programme>
-  <programme start="20261230004500 +0700" stop="20261230020000 +0700" channel="Trans7.id">
-    <title lang="id">Warkop Spesial Liburan : IQ JONGKOK</title>
-  </programme>
-  <programme start="20261230020000 +0700" stop="20261230023000 +0700" channel="Trans7.id">
-    <title lang="id">Best Fishing</title>
-  </programme>
-  <programme start="20261230023000 +0700" stop="20261230031500 +0700" channel="Trans7.id">
-    <title lang="id">Super Tawa</title>
-  </programme>
-  <programme start="20261230031500 +0700" stop="20261230040000 +0700" channel="Trans7.id">
-    <title lang="id">Lol Comediha!</title>
-  </programme>
-  <programme start="20261230040000 +0700" stop="20261230044500 +0700" channel="Trans7.id">
-    <title lang="id">LOL</title>
-  </programme>
-  <programme start="20261230044500 +0700" stop="20261230053000 +0700" channel="Trans7.id">
-    <title lang="id">Big Bang!</title>
-  </programme>
-  <programme start="20261230053000 +0700" stop="20261230063000 +0700" channel="Trans7.id">
-    <title lang="id">Redaksi Pagi</title>
-  </programme>
-  <programme start="20261230063000 +0700" stop="20261230073000 +0700" channel="Trans7.id">
-    <title lang="id">Spotlite</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/c4XIYk6pHeR7LxIfxiCXPrw9bGU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/380598/b22b21.jpg" />
-  </programme>
-  <programme start="20261230073000 +0700" stop="20261230083000 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Pagi</title>
-  </programme>
-  <programme start="20261230083000 +0700" stop="20261230093000 +0700" channel="Trans7.id">
-    <title lang="id">FYP (For Your Pagi)</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/fpJtxEn3usUhtkKrBW7lSuuNqgE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/392027/8e0fd8.png" />
-  </programme>
-  <programme start="20261230093000 +0700" stop="20261230101500 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Heits</title>
-  </programme>
-  <programme start="20261230101500 +0700" stop="20261230111500 +0700" channel="Trans7.id">
-    <title lang="id">Big Bang!</title>
-  </programme>
-  <programme start="20261230111500 +0700" stop="20261230120000 +0700" channel="Trans7.id">
-    <title lang="id">Enah Bikin Enak</title>
-  </programme>
-  <programme start="20261230120000 +0700" stop="20261230124500 +0700" channel="Trans7.id">
-    <title lang="id">Jejak Si Gundul</title>
-  </programme>
-  <programme start="20261230124500 +0700" stop="20261230133000 +0700" channel="Trans7.id">
-    <title lang="id">Bocah Petualang</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/frmYiRNKxHSenIbTEllTEhTRa7I=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/2608/16c86b.png" />
-  </programme>
-  <programme start="20261230133000 +0700" stop="20261230141500 +0700" channel="Trans7.id">
-    <title lang="id">Kepo</title>
-  </programme>
-  <programme start="20261230141500 +0700" stop="20261230144500 +0700" channel="Trans7.id">
-    <title lang="id">Redaksi</title>
-  </programme>
-  <programme start="20261230144500 +0700" stop="20261230151500 +0700" channel="Trans7.id">
-    <title lang="id">Spotlite Anti Kudet</title>
-  </programme>
-  <programme start="20261230151500 +0700" stop="20261230160000 +0700" channel="Trans7.id">
-    <title lang="id">Rejeki Keliling</title>
-  </programme>
-  <programme start="20261230160000 +0700" stop="20261230170000 +0700" channel="Trans7.id">
-    <title lang="id">Makan Receh</title>
-  </programme>
-  <programme start="20261230170000 +0700" stop="20261230180000 +0700" channel="Trans7.id">
-    <title lang="id">Selebrita Update</title>
-  </programme>
-  <programme start="20261230180000 +0700" stop="20261230184500 +0700" channel="Trans7.id">
-    <title lang="id">On The Spot</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/DSCHHhIPPneTBv9Lw91fR34g-n8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/109/2eb84d.png" />
-  </programme>
-  <programme start="20261230184500 +0700" stop="20261230191500 +0700" channel="Trans7.id">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261230191500 +0700" stop="20261230200000 +0700" channel="Trans7.id">
-    <title lang="id">POV (Pasti Obrolan Viral)</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/091MgdmRGzAL3bSghlchRq0APvM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/392026/99cc1c.jpg" />
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261230213000 +0700" channel="Trans7.id">
-    <title lang="id">Arisan</title>
-  </programme>
-  <programme start="20261230213000 +0700" stop="20261230224500 +0700" channel="Trans7.id">
-    <title lang="id">Lapor Pak!</title>
-  </programme>
-  <programme start="20261230224500 +0700" stop="20261231004500 +0700" channel="Trans7.id">
-    <title lang="id">Movivaganza Spesial Tahun Baru : SAKARATUL MAUT</title>
-  </programme>
   <programme start="20261231004500 +0700" stop="20261231020000 +0700" channel="Trans7.id">
     <title lang="id">Warkop Spesial Liburan : SETAN KREDIT</title>
   </programme>
@@ -21971,7 +21829,8 @@
     <desc lang="id">Drama komedi musikal Indonesia tahun 2017 yang menceritakan seorang nenek berusia 70 tahun bernama Fatmawati yang secara ajaib kembali ke wujud mudanya pada usia 20 tahun.</desc>
   </programme>
   <programme start="20270102153000 +0700" stop="20270102160000 +0700" channel="Trans7.id">
-    <title lang="id">Sweet 20</title>
+    <title>Sweet 20</title>
+    <desc>Adapted from Korean movie, Miss Granny, this movie tells a story of old woman that despise old age that suddenly transform to a pretty girl with all her youth problems.</desc>
   </programme>
   <programme start="20270102160000 +0700" stop="20270102170000 +0700" channel="Trans7.id">
     <title lang="id">Makan Receh</title>
@@ -21999,10 +21858,10 @@
   <programme start="20270102224500 +0700" stop="20270103004500 +0700" channel="Trans7.id">
     <title lang="id">Movievaganza Spesial Tahun Baru : SIKSA KUBUR</title>
   </programme>
-  <programme start="20270103004500 +0700" stop="20270103013000 +0700" channel="Trans7.id">
-    <title lang="id">Theater Malam</title>
+  <programme start="20270103004500 +0700" stop="20270103014500 +0700" channel="Trans7.id">
+    <title lang="id">Theater : TBA</title>
   </programme>
-  <programme start="20270103013000 +0700" stop="20270103020000 +0700" channel="Trans7.id">
+  <programme start="20270103014500 +0700" stop="20270103020000 +0700" channel="Trans7.id">
     <title lang="id">Program Trans 7</title>
   </programme>
   <programme start="20270103020000 +0700" stop="20270103023000 +0700" channel="Trans7.id">
@@ -22662,48 +22521,6 @@
   <programme start="20270103230000 +0700" stop="20270104010000 +0700" channel="GTV.id">
     <title lang="id">Take Me Out Indonesia</title>
   </programme>
-  <programme start="20261230013000 +0700" stop="20261230030000 +0700" channel="Indosiar.id">
-    <title lang="id">Moscow Mission</title>
-  </programme>
-  <programme start="20261230030000 +0700" stop="20261230040000 +0700" channel="Indosiar.id">
-    <title lang="id">Pendekar Hina Kelana</title>
-  </programme>
-  <programme start="20261230040000 +0700" stop="20261230043000 +0700" channel="Indosiar.id">
-    <title lang="id">Mukjizat Masih Ada</title>
-  </programme>
-  <programme start="20261230043000 +0700" stop="20261230060000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Pagi</title>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230080000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
-  </programme>
-  <programme start="20261230080000 +0700" stop="20261230100000 +0700" channel="Indosiar.id">
-    <title lang="id">Terperangkap Dusta Pernikahan</title>
-  </programme>
-  <programme start="20261230100000 +0700" stop="20261230110000 +0700" channel="Indosiar.id">
-    <title lang="id">Hot Kiss</title>
-  </programme>
-  <programme start="20261230110000 +0700" stop="20261230113000 +0700" channel="Indosiar.id">
-    <title lang="id">Patroli Siang</title>
-  </programme>
-  <programme start="20261230113000 +0700" stop="20261230120000 +0700" channel="Indosiar.id">
-    <title lang="id">Fokus Siang</title>
-  </programme>
-  <programme start="20261230120000 +0700" stop="20261230133000 +0700" channel="Indosiar.id">
-    <title lang="id">Petaka Dibalik Senyuman</title>
-  </programme>
-  <programme start="20261230133000 +0700" stop="20261230150000 +0700" channel="Indosiar.id">
-    <title lang="id">Siapa Peneror Hidupku?</title>
-  </programme>
-  <programme start="20261230150000 +0700" stop="20261230170000 +0700" channel="Indosiar.id">
-    <title lang="id">Terjebak Di Keluarga Penuh...</title>
-  </programme>
-  <programme start="20261230170000 +0700" stop="20261230200000 +0700" channel="Indosiar.id">
-    <title lang="id">Merangkai Kisah Indah</title>
-  </programme>
-  <programme start="20261230200000 +0700" stop="20261231000000 +0700" channel="Indosiar.id">
-    <title lang="id">D'Academy S8</title>
-  </programme>
   <programme start="20261231000000 +0700" stop="20261231021500 +0700" channel="Indosiar.id">
     <title lang="id">Rumble In The Bronx</title>
   </programme>
@@ -23007,10 +22824,6 @@
   <programme start="20270106210000 +0700" stop="20270107010000 +0700" channel="Indosiar.id">
     <title lang="id">Program Indosiar</title>
   </programme>
-  <programme start="20261230000000 +0700" stop="20261231000000 +0700" channel="NET.id">
-    <title lang="id">Jadwal belum tersedia</title>
-    <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
-  </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="NET.id">
     <title lang="id">Jadwal belum tersedia</title>
     <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
@@ -23024,6 +22837,10 @@
     <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
   </programme>
   <programme start="20270103000000 +0700" stop="20270104000000 +0700" channel="NET.id">
+    <title lang="id">Jadwal belum tersedia</title>
+    <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
+  </programme>
+  <programme start="20270104000000 +0700" stop="20270105000000 +0700" channel="NET.id">
     <title lang="id">Jadwal belum tersedia</title>
     <desc lang="id">EPG asli belum tersedia untuk channel ini. Channel dibuat agar tetap terbaca oleh IPTV player.</desc>
   </programme>
@@ -23588,45 +23405,6 @@
     <title lang="id">Asean Cup 2026</title>
     <desc lang="id">ASEAN CUP 2026.</desc>
   </programme>
-  <programme start="20261230000000 +0700" stop="20261230013000 +0700" channel="ANTV.id">
-    <title lang="id">Flaming Brothers</title>
-  </programme>
-  <programme start="20261230013000 +0700" stop="20261230023000 +0700" channel="ANTV.id">
-    <title lang="id">Garis Tangan</title>
-  </programme>
-  <programme start="20261230023000 +0700" stop="20261230033000 +0700" channel="ANTV.id">
-    <title lang="id">Karma</title>
-  </programme>
-  <programme start="20261230033000 +0700" stop="20261230043000 +0700" channel="ANTV.id">
-    <title lang="id">Bikin Mewek</title>
-  </programme>
-  <programme start="20261230043000 +0700" stop="20261230060000 +0700" channel="ANTV.id">
-    <title lang="id">Hati Ke Hati Bersama Mamah...</title>
-  </programme>
-  <programme start="20261230060000 +0700" stop="20261230093000 +0700" channel="ANTV.id">
-    <title lang="id">Radha Mohan</title>
-  </programme>
-  <programme start="20261230093000 +0700" stop="20261230130000 +0700" channel="ANTV.id">
-    <title lang="id">Mannat</title>
-  </programme>
-  <programme start="20261230130000 +0700" stop="20261230140000 +0700" channel="ANTV.id">
-    <title lang="id">Mannat</title>
-  </programme>
-  <programme start="20261230140000 +0700" stop="20261230153000 +0700" channel="ANTV.id">
-    <title lang="id">Jhanak</title>
-  </programme>
-  <programme start="20261230153000 +0700" stop="20261230191500 +0700" channel="ANTV.id">
-    <title lang="id">Chori Chori Chupke Chupke</title>
-  </programme>
-  <programme start="20261230191500 +0700" stop="20261230201500 +0700" channel="ANTV.id">
-    <title lang="id">Pursuit Of Jade</title>
-  </programme>
-  <programme start="20261230201500 +0700" stop="20261230220000 +0700" channel="ANTV.id">
-    <title lang="id">The Sacred Riana</title>
-  </programme>
-  <programme start="20261230220000 +0700" stop="20261231000000 +0700" channel="ANTV.id">
-    <title lang="id">The Impossible</title>
-  </programme>
   <programme start="20261231000000 +0700" stop="20261231013000 +0700" channel="ANTV.id">
     <title lang="id">Sworn Brothers</title>
   </programme>
@@ -23733,7 +23511,7 @@
     <title lang="id">Penjagal Iblis: Dosa Turunan</title>
   </programme>
   <programme start="20270102220000 +0700" stop="20270103000000 +0700" channel="ANTV.id">
-    <title lang="id">Anaconda</title>
+    <title lang="id">Piranha 3D</title>
   </programme>
   <programme start="20270103000000 +0700" stop="20270103020000 +0700" channel="ANTV.id">
     <title lang="id">Yes, Madam!</title>
